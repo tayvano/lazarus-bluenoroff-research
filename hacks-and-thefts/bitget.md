@@ -1,10 +1,10 @@
 # Bitget
 
-Date:: 2025-09-24
+Date:: 2026-09-24
 
 Time:: 18:31
 
-Amount Stolen:: $350,000,000
+Amount Stolen:: $387,500,000
 
 Tags:: 👛
 

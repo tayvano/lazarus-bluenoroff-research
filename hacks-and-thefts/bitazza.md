@@ -40,3 +40,5 @@ S:: 4620
 - 0xe408b576f08c7d8d6dfd01847af6a1b9d88ad3b1 - Theft / Consolidation (2026-09-06)
 
 - 0xe8c4d18499bd1c6c3da4174e32a2fc621a652fb4 - Theft / Dust (2026-09-06)
+
+- 0x4249852b107a44be56a8e98a70f66f56565543cd - Theft / to Tornado Cash (2026-10-13)

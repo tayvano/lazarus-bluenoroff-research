@@ -30,7 +30,7 @@ G:: 382634
 
 - To: [SOLOLABS THEFT](./sololabs.md) 0xb03eceb8ac5179d344f26b31c8377955200734e2
 
-
+- Txn: 0x9579b0afa8144b07c076b5e8777f6c50e9837dd569f2bf09900747ceaaea1d84
 
 
 ## Onchain

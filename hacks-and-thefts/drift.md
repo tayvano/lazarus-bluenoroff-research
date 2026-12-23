@@ -4,7 +4,7 @@ Date:: 2026-04-01
 
 Time:: 16:05 — 23:07
 
-Amount Stolen:: $267,100,000
+Amount Stolen:: $295,706,374
 
 Tags:: 🍎 
 
@@ -146,7 +146,11 @@ Tags:: 🍎
 - 0x9072e2966f941e18032acf37b4cc660f3aa7a0de - Dust
 - 0x5dd31bea90d75fbc4d6e7ec2fb142b6ef94ead07 - Dust
 
+## Addresses - to Tornado Cash
 
+- 0xbddae987fee930910fcc5aa403d5688fb440561b
+- 0xaa843ed65c1f061f111b5289169731351c5e57c1
+- 0xd3feed5da83d8e8c449d6cb96ff1eb06ed1cf6c7
 
 
 

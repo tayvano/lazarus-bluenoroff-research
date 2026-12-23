@@ -1,10 +1,10 @@
 # Bitgert - $BRISE
 
-Date:: August 7th, 2023
+Date:: 2023-08-07
 
 Amount Stolen:: $437,518 
 
-Tags:: 🎙️
+Tags:: 🎙️ Contagious Interview
 
 ---
 
