@@ -51,7 +51,7 @@ Tags:: 🔑
 
 —[Source](https://x.com/MehdiFarooq2/status/1935502598221533185)
 
-![](../images/2025-06-12_mehdi.jpeg)
+![](../images/2025-06-12_SQ_Fake-Mehdi.jpeg)
 
 
 Persona: Alex Lin 

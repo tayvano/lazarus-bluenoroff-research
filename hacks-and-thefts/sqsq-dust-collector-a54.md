@@ -16,10 +16,10 @@ G:: 386577
 | Address that sent to Dust Collector        | Notes                                                                  | Hack Date  | Dust Date  |
 | ------------------------------------------ | ---------------------------------------------------------------------- | ---------- | ---------- |
 | 0x9a5fc00f9aaa07817725fd38d7e73252f9f49e27 | Dust Collector 9a5                                                     |            | 2025-05-07 |
-| 0xb7f72028d9b502dc871c444363a7ac5a52546608 | [bZx Vesting Token: Deployer](./bzx)                                   | 2021-11-05 | 2025-05-05 |
-| 0xe7a78855f08e6f8094143a8a9d50fa890f02742b | [bZx Victim](./bzx)                                                    | 2021-11-05 | 2025-05-05 |
-| 0x813413997503e41173f210c908cdb3528835cd42 | [bZx Victim](./bzx)                                                    | 2021-11-05 | 2025-05-05 |
-| 0x01a5bea29de489847e1e4bed8bdfeb98e21219fa | [bZx Victim](./bzx)                                                    | 2021-11-05 | 2025-05-05 |
+| 0xb7f72028d9b502dc871c444363a7ac5a52546608 | [bZx Vesting Token: Deployer](./bZx.md)                                   | 2021-11-05 | 2025-05-05 |
+| 0xe7a78855f08e6f8094143a8a9d50fa890f02742b | [bZx Victim](./bZx.md)                                                    | 2021-11-05 | 2025-05-05 |
+| 0x813413997503e41173f210c908cdb3528835cd42 | [bZx Victim](./bZx.md)                                                    | 2021-11-05 | 2025-05-05 |
+| 0x01a5bea29de489847e1e4bed8bdfeb98e21219fa | [bZx Victim](./bZx.md)                                                    | 2021-11-05 | 2025-05-05 |
 | 0x1acfa308e78ee5ffec24044a314b3bce35e1c14f | GOLFF Finance Holder?                                                  |            | 2025-05-06 |
 | 0x5d6ee69a0fa1eaa0cd1f9cc58c5e221fc58457e3 | EasyFi? theft to 0x437147da920714fec4822f0666d940945f9c972b            | 2021-04-19 | 2025-05-06 |
 | 0x2df3c27529d972dae05152aa95e28dc17b3dade6 | EasyFi Victim?                                                         | 2021-04-19 | 2025-05-06 |

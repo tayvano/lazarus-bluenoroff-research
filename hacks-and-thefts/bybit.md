@@ -47,7 +47,7 @@ Tags:: 👛 TraderTraitor
 
 - https://x.com/dhkleung/status/1893073663391604753
 
-- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 
 ### Reports 
@@ -219,7 +219,7 @@ https://safe-transaction-mainnet.safe.global/api/v1/safes/0x509b1eDa8e9FFed34287
 
 ### Annex 6: Bitcoin Addresses Controlled by Hong Kong Trader
 
-[MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+[MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 > While DPRK cyber actors often facilitate the laundering process themselves, they also outsource laundering to third parties. According to blockchain intelligence company TRM labs and information provided by an MSMT Participating State, DPRK cyber actors likely outsourced some of the laundering of stolen funds from the Bybit heist to Chinese intermediaries, as they have done for prior thefts.
 > Outsourcing to third parties allows DPRK cyber actors to expand laundering operations and launder higher volumes of cryptocurrency.161 As of September 2025, all of the stolen funds from the Bybit heist have likely been cashed out.162

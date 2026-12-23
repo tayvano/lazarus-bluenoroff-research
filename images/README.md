@@ -207,7 +207,7 @@
 ![](./2026-01-22_Fake-Bernie_01.png)
 ![](./2026-01-22_Fake-Bernie_02.png)
 ![](./2026-01-22_Fake-Bernie_03.jpeg)
-![]((./2026-01-22_Fake-Bernie_04.jpeg)
+![](./2026-01-22_Fake-Bernie_04.jpeg)
 - [2026-01-20_Fake-Bernie](./2026-01-20_Fake-Bernie.jpeg)
 - [2026-01-22_Fake-Bernie_01](./2026-01-22_Fake-Bernie_01.png)
 - [2026-01-22_Fake-Bernie_02](./2026-01-22_Fake-Bernie_02.png)
@@ -1145,8 +1145,8 @@ Various Reports:
 
 # 📉 Charts and Shit
 
-![](./Dtex-2025-05-14_org-chart.png)
-- [2025 DTEX Org Chart](./Dtex-2025-05-14_org-chart.png)
+![](./2025-05-14_dtex-org-chart.png)
+- [2025 DTEX Org Chart](./2025-05-14_dtex-org-chart.png)
 
 ![](./mandiant-2023-dprk-cyber-org.jpg)
 - [2023 Mandiant Org Chart](./mandiant-2023-dprk-cyber-org.jpg)
@@ -1155,14 +1155,14 @@ Various Reports:
 
 ![](./chainalysis-2016_2024_01.png)
 
-![](./chainalysis-2016_2025_01.png)
+![](./chainalysis-2016_2025_01.jpg)
 
 ![](./chainalysis-2016_2025_02.png)
 
 ![](./chainalysis-2016_2025_03.png)
 - [Chainalysis 2023](./chainalysis-2016_2023_01.png)
 - [Chainalysis 2024](./chainalysis-2016_2024_01.png)
-- [Chainalysis 2025 1](./chainalysis-2016_2025_01.png)
+- [Chainalysis 2025 1](./chainalysis-2016_2025_01.jpg)
 - [Chainalysis 2025 2](./chainalysis-2016_2025_02.png)
 - [Chainalysis 2025 3](./chainalysis-2016_2025_03.png)
 

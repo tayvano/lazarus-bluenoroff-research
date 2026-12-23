@@ -66,7 +66,7 @@ Used for buying telegrams, hostwinds, testing exploits, etc
 - HDadSQPais9PGW9B5EB7qSZj3kZwsert5qZ5g6rgM42N - Staking Authority Update from 4JKD 2026-01-30 
 - bc1qw582hu8q06wqqtudjraynrurw8w8sp5x3jnr9j - Tried to bridge BTC -> SOL on 29th January via Relay but it refunded: 23480392eff2e9c0bc9d493fcff80333f5d2d0067ae7c2b8fcbdfd7e2f41b6df
  
-### Melania / [Step Finance](./step-finance) Shit 
+### Melania / [Step Finance](./step-finance.md) Shit 
  
  
 - 0x1becc5c72aaea74f3be02195f5a9293797614054 - from XMR (direct) 

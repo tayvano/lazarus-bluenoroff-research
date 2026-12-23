@@ -32,7 +32,7 @@ However there has not (yet) been any indication of them being used to do anythin
 
 - https://x.com/truflation/status/1839071754196759002
 
-- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 
 

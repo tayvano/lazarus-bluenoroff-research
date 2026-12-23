@@ -1022,7 +1022,7 @@
 
 - ![](./kazune-jenson-kAsky-02.png)
 
-- ![](./jenson-naoki-01.png)
+- ![](./jenson-naoki-keisuke-kazune-1.png)
 
 - ![](./keisuke-resume.jpeg)
 
@@ -1334,7 +1334,7 @@
 
 - https://rocketreach.co/jikun-liao-email_233286867
 
-- 0xC43B1f4E7E47bE5D5663C3B26E4FB3fE7e217f90 - See More: [Metaplay Theft](../hacks-and-thefts/metaplay.md)
+- 0xC43B1f4E7E47bE5D5663C3B26E4FB3fE7e217f90 - See More: [Metaplay Theft](../hacks-and-thefts/metaplay-it.md)
 
 - ![](./jikun-liao.png)
 
@@ -2694,7 +2694,7 @@ Chiko Nakamura
 
 - https://x.com/browsercookies/status/1933591202550723029
 
-- ![](./wdev733-chris-yon)
+- ![](./wdev733-chris-yon.jpg)
 
 - ![](./1933591202550723029-4.png)
 
@@ -5976,7 +5976,7 @@ bc1qsad5na8wj7q7jjw8zujt7ml7jev9fcdk3elkqm         - 1 Hop from Vitaliy - $96k -
 
 
 
-# [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+# [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 
 

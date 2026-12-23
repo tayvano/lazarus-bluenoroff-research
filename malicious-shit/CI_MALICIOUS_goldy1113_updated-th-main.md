@@ -31,7 +31,7 @@ done
 
 🚨🚨🚨🚨🚨🚨🚨🚨🚨
 
-🚨🚨🚨🚨🚨🚨 [Malicious repo that was cloned, renamed, zipped.](./MALICIOUS_DO_NOT_RUN_updated-th-main.zip) (zip is fine, running the code instead will rekt you. Don't do it.) 🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
+🚨🚨🚨🚨🚨🚨 [Malicious repo that was cloned, renamed, zipped.](./CI_MALICIOUS_goldy1113_updated-th-main.zip) (zip is fine, running the code instead will rekt you. Don't do it.) 🚨🚨🚨🚨🚨🚨🚨🚨🚨🚨
 
 🚨🚨🚨🚨🚨🚨🚨🚨🚨
 

@@ -12,7 +12,7 @@ G:: 399685
 
 ## Notes
 
-Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 I've got nothing to say it is or isn't DPRK. It sat dormant from June 2024 all the way to March 2025.
 

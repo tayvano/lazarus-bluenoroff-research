@@ -10,7 +10,7 @@ Tags:: ❓DPRK (Unidentified)
 
 ## Notes
 
-Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 
 This was also attributed by bro Whitestream (lol)

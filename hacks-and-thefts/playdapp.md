@@ -61,7 +61,7 @@ PlayDapp sent on-chain messages to the attacker, offering a bounty, but the offe
 
 - https://x.com/playdapp_io/status/1756060784692736038
 
-- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 
 

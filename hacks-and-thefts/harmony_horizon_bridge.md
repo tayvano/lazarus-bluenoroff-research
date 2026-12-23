@@ -130,10 +130,10 @@ The group added Railgun, a privacy system, to their arsenal to obfuscate stolen 
 
 
 ## October 2024 Forfeiture
-- August 2021 - $90m - COMPANY-1, a Japan-based virtual currency exchange. ([Liquid Global aka Quoine Pte Ltd](./hacks-and-thefts/liquid_global.md))
-- March 2022 - $615m - foreign-based COMPANY-2 ([Ronin Bridge](./hacks-and-thefts/ronin_bridge.md))
-- June 2022 - $105m - COMPANY-3, a U.S.-based company ([Harmony Bridge](./hacks-and-thefts/harmony_horizon_bridge.md))
-- September 4, 2023 - $41m from COMPANY-4 ([Stake](./hacks-and-thefts/stake.md))
+- August 2021 - $90m - COMPANY-1, a Japan-based virtual currency exchange. ([Liquid Global aka Quoine Pte Ltd](./liquid_global.md))
+- March 2022 - $615m - foreign-based COMPANY-2 ([Ronin Bridge](./ronin_bridge.md))
+- June 2022 - $105m - COMPANY-3, a U.S.-based company ([Harmony Bridge](./harmony_horizon_bridge.md))
+- September 4, 2023 - $41m from COMPANY-4 ([Stake](./stake.md))
 - [US Forfeiture - Oct 4 2024](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)
 
 ## Onchain

@@ -25,7 +25,7 @@ Github Usernames:
 
 - Super1114
 
-- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](./pdfs/2025-10-22_MSMT-Report.pdf)
+- Attributed in [MSMT: The DPRK’s Violation and Evasion of UN Sanctions through Cyber and Information Technology Worker Activities](../pdfs/2025-10-22_MSMT-Report.pdf)
 
 > The Munchables case is unusual, as probable DPRK IT workers stole and ultimately returned cryptocurrency due to operational impediments they faced in the laundering process. On March 26, 2024, according to a private sector partner, DPRK IT workers appeared to exploit the blockchain-based NFT game Munchables on the Blast blockchain, leading to the theft of approximately 17,413.96 ETH, valued at $62.5 million at the time of the attack. 
 

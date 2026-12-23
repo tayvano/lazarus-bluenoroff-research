@@ -52,7 +52,7 @@ Tags:: 🔑 MATES MESSYMESS
 
 ## Connections
 
-### [JP Thor](./jpthor)
+### [JP Thor](./jpthor.md)
 
 - Fake-Rena Later went on to hack [JP Thor](./jpthor.md)
 - Timing of onchain also lines up

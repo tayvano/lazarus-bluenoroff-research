@@ -125,6 +125,6 @@ These withdrawals were co-mingled with the Coinshift theft from August 16, 2023 
 
 - Page 540 of [The 2023 UN Report](https://documents.un.org/doc/undoc/gen/n24/032/68/pdf/n2403268.pdf?token=Lnb4xBoncpFwgtMIpl&fe=true)
 
-![](../images/steadefi01.png)
+![](../images/2023-08-01_SQ_Fake-Spirit_01.png)
 
-![](../images/steadefi02.png)
+![](../images/2023-08-01_SQ_Fake-Spirit_02.png)

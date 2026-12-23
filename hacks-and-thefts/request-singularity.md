@@ -16,7 +16,7 @@ Tags:: 🍆
 
 - Extension onchain testing as well as testing via their own application, including logins.
 
-- BRO HAD HIS KEYS REKT IN AUGUST 2020: [Request CEO Hack #1](./hacks-and-thefts/request.md)
+- BRO HAD HIS KEYS REKT IN AUGUST 2020: [Request CEO Hack #1](./request.md)
 
 - They then collected dust in 2025:
 

@@ -22,7 +22,7 @@ G:: 382634
 
 - Overlaps a fuckload with [OlaXBT](./olaxbt.md)
 
-- And the [1900 BTC Theft](./huge_march-2025_theft.md)
+- And the [1900 BTC Theft](./huge_march_2025_theft-1900-btc.md)
 
 2025-09-10: 
 

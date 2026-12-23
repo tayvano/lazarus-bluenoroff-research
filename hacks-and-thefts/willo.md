@@ -250,25 +250,25 @@ Tags:: 🎙️ Contagious Interview
 ## Images
 
 
-![](../images/2024-12-10_01_CI_Willo.png)
+![](../images/2024-12-10_CI_Willo_01.png)
 
-![](../images/2024-12-12_01_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_01.png)
 
-![](../images/2024-12-12_02_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_02.png)
 
-![](../images/2024-12-12_03_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_03.png)
 
-![](../images/2024-12-12_04_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_04.png)
 
-![](../images/2024-12-12_05_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_05.png)
 
-![](../images/2024-12-12_06_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_06.png)
 
-![](../images/2024-12-12_07_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_07.png)
 
-![](../images/2024-12-12_08_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_08.png)
 
-![](../images/2024-12-12_09_CI_Willo.png)
+![](../images/2024-12-12_CI_Willo_09.png)
 
 ![](../images/2024-12-13_CI_Willo_01.png)
 

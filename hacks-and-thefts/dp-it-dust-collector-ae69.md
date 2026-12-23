@@ -93,7 +93,7 @@ Tags:: 🔐 💼
 
 - 0x78e4a0c307fc2c979fa65dcf8bf4d376f30c3b8e - DOONT BUY Deployer
 
-- 0xb41d7de2af854c17965c277feb5b55ecc596ccd8 - Kuma INU Related, known DPRK IT Workers - See [2025 Complaint](./pdf/2025-06-05-DPRK-IT_complaint_25cv1769_0.pdf)
+- 0xb41d7de2af854c17965c277feb5b55ecc596ccd8 - Kuma INU Related, known DPRK IT Workers - See [2025 Complaint](../pdfs/2025-06-05-DPRK-IT_complaint_25cv1769_0.pdf)
 
 - 0x22f20e51d3492fd4483d2c8ce9db64da2902c43a - Kuma INU Inu Admin EOA #2
 
@@ -139,7 +139,7 @@ Tags:: 🔐 💼
 
 ## Yet another rainbow graph that honestly shouldn't exist and I apologize in advance
 
-![](../images/dust-collector-0xae69.png)
+![](../images/dp-it-dust-collector-ae69.png)
 
 
 

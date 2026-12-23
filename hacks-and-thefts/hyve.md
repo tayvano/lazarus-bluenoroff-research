@@ -75,13 +75,13 @@ The Technical Lead's device was compromised via this malicious github repo and v
 
 ## Conversations
 
-![](../images/hyve1.jpg)
+![](../images/2024-06-01_CI_hyve_01.jpg)
 
-![](../images/hyve2.jpg)
+![](../images/2024-06-01_CI_hyve_02.jpg)
 
-![](../images/hyve3.jpg)
+![](../images/2024-06-01_CI_hyve_03.jpg)
 
-![](../images/hyve4.jpg)
+![](../images/2024-06-01_CI_hyve_04.jpg)
 
 
 
