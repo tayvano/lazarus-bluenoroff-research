@@ -589,7 +589,6 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2020-12-14    | [Hugh Karp / Nexus Mutual](./hacks-and-thefts/hugh_karp_nexus_mutual.md)           | $8,000,000       |
 |    | **2020**      | **TOTAL**                                                                          | **$11,113,000**  |
 |    |               |                                                                                    |                  |
-| 🔑 | 2017-07-01    | [Korbit](./hacks-and-thefts/korbit.md)                                             | $Unknown         |
 | 🔑 | 2017-09-23    | [Coinis](./hacks-and-thefts/coinis.md)                                             | $2,190,000       |
 | 🔑 | 2017-12-06    | [NiceHash](./hacks-and-thefts/nicehash.md)                                         | $65,000,000      |
 | 🔑 | 2018-03-18    | [Cypherium](./hacks-and-thefts/cypherium.md)                                       | $8,500,000       |
