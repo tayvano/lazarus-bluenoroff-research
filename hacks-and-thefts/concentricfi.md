@@ -2,7 +2,7 @@
 
 Date:: 2024-01-22
 
-Amount Stolen: $1,720,000 (715.7 ETH)
+Amount Stolen:: $1,720,000 (715.7 ETH)
 
 Tags:: 🎙️ Contagious Interview
 

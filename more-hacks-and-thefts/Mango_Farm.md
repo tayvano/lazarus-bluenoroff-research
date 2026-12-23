@@ -2,7 +2,7 @@
 
 Date: January 6th, 2024
 
-Amount Stolen: $1,000,000+
+Amount Stolen:: $1,000,000+
 
 Frontend Attack / Rug Pull
 

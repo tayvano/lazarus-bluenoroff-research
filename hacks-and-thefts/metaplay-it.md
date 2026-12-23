@@ -2,7 +2,7 @@
 
 Date:: 2022-01-11
 
-Amount Stolen: $2,700,000
+Amount Stolen:: $2,700,000
 
 Tags:: 💼 DPRK IT
 

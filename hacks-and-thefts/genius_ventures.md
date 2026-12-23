@@ -1,6 +1,8 @@
 # Genius Ventures / GNUS Token
 
-Toke Exploit Date:: May 5, 2024
+Date:: 2024-05-05
+
+Token Exploit Date:: May 5, 2024
 
 Original Key Compromise Date:: January 25th, 2024
 

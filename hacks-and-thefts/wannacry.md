@@ -4,7 +4,7 @@ Date:: 2017-05-12
 
 Tags:: Ransomware, ShapeShift, Monero
 
-Amount Stolen:: $200,000 (52+ BTC)
+Amount Stolen:: $144,000 (52+ BTC)
 
 ---
 

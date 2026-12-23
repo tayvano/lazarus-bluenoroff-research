@@ -2,7 +2,7 @@
 
 Date:: October 16, 2020
 
-Amt Stolen: $50k? (4.5m LEAD + 257k ENJ)
+Amount Stolen:: $50,000 (4.5m LEAD + 257k ENJ)
 
 
 

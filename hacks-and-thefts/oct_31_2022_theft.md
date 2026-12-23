@@ -12,7 +12,7 @@ Tags:: 🔑
 
 Receives from Feb 10 2022 Victim 0xffd1ba573d6e7baf3369e1fe013ea6c3d6faa7df
 
-Amount Stolen: $183,000
+Amount Stolen:: $183,000
 
 - 14,550,395.447336975  JPEG’d Governance Token (JPEG)
 

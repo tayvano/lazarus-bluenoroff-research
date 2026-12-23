@@ -2,7 +2,7 @@
 
 Date:: November 28th, 2024
 
-Amount Stolen: $1,700,000
+Amount Stolen:: $1,700,000
 
 Tags:: 👛 TraderTraitor
 

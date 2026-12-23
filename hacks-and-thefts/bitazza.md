@@ -4,7 +4,7 @@ Date:: 2026-08-12
 
 Time:: 05:25 UTC
 
-Amount:: $9,706,617
+Amount Stolen:: $9,706,617
 
 Tags:: 🍆 / Dangerous Interview / GraphAlgo
 

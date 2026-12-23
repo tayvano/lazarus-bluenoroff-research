@@ -2,7 +2,7 @@
 
 Date:: June 24th, 2022
 
-Amount Stolen: $100,000,000
+Amount Stolen:: $100,000,000
 
 Time:: 11:06 UTC 
 

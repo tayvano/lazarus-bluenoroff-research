@@ -1,6 +1,6 @@
 # DMM Bitcoin
 
-Date:: 2024-05-30
+Date:: 2024-05-31
 
 Amount Stolen:: $305,000,000 (4,502.9 BTC)
 

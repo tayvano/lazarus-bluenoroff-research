@@ -4,7 +4,7 @@
 
 Date:: April 22nd, 2017
 
-Amount Stolen:: $4,800,000 (3831 BTC) + "17% of assets"
+Amount Stolen:: $7,450,000 ($4,800,000 on 2017-04-22 + $2,650,000 on 2017-12-19)
 
 ## Incident 2
 

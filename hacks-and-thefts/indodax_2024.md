@@ -4,7 +4,7 @@ Date:: 2024-09-10
 
 Time:: 19:43 UTC — 23:47 UTC
 
-Amount Stolen:: $20,000,000
+Amount Stolen:: $22,000,000
 
 
 ---

@@ -2,7 +2,7 @@
 
 Date:: March 20th, 2024
 
-Amt Stolen:: $90,000,000
+Amount Stolen:: $90,000,000
 
 Tags:: 🔑
 

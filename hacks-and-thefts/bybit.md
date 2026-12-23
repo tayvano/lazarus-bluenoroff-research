@@ -4,7 +4,7 @@ Date:: 2025-02-21
 
 Time:: 14:16 UTC
 
-Amount Stolen: $1,500,000,000
+Amount Stolen:: $1,500,000,000
 
 Tags:: 👛 TraderTraitor
 

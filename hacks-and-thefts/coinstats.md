@@ -2,7 +2,7 @@
 
 Date:: 2024-06-22
 
-Anount Stolen:: $2,300,000
+Amount Stolen:: $2,300,000
 
 Tags:: 👛
 

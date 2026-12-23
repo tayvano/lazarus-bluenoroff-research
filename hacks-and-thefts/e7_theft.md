@@ -2,7 +2,7 @@
 
 Date:: April 19th, 2018
 
-Amount Stolen: $5,000,000 (8,346 ETH)
+Amount Stolen:: $5,000,000 (8,346 ETH)
 
 ## Onchain
 

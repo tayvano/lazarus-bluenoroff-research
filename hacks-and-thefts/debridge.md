@@ -2,6 +2,8 @@
 
 Date:: August 5, 2022
 
+Amount Stolen:: $0
+
 Tags:: 🔑 - Google Docs Phishing
 
 

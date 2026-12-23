@@ -2,7 +2,7 @@
 
 Date:: 2020-09-11
 
-Amount Stolen:: ?
+Amount Stolen:: $400,000
 
 Tags:: 🔑
 

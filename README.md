@@ -46,17 +46,17 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 |      | Tay's Totals       | Tay's Count | Chain's Totals     | Chain's Count | TRM's Totals       | TRM's Counts | UN Totals          | UN Counts |
 | ---- | ------------------ | ----------- | ------------------ | ------------- | ------------------ | ------------ | ------------------ | --------- |
 | 2016 | $      1,500,000   |     1       | $     1,500,000    |     1         | 0                  | n/a          | 0                  |  0        |
-| 2017 | $     88,790,000   |     6       | $    29,200,000    |     4         | $100,000,000       | n/a          | $ 88,640,000       |  6        |
+| 2017 | $     88,784,000   |     6       | $    29,200,000    |     4         | $100,000,000       | n/a          | $ 88,640,000       |  6        |
 | 2018 | $    456,265,000   |    18       | $   522,300,000    |    10         | $400,000,000       | n/a          | $447,600,000       | 11        |
 | 2019 | $    207,814,000   |    11       | $   271,100,000    |     9         | $200,000,000       | n/a          | $209,272,000       |  8        |
-| 2020 | $    313,713,000   |    14       | $   300,900,000    |     5         | $290,000,000       | n/a          | $300,200,000       |  4        |
-| 2021 | $    551,142,751   |    23       | $   506,000,000    |    11         | $250,000,000       | n/a          | $175,600,000       |  6        |
-| 2022 | $    810,222,860   |    16       | $ 1,100,000,000    |    14         | $850,000,000       | n/a          | $991,700,000       |  5        |
-| 2023 | $    646,804,332   |    27       | $   660,000,000    |    20         | $600,000,000       | n/a          | $753,019,000       | 17        |
-| 2024 | $    997,840,667   |    62       | $ 1,300,000,000    |    49         |                    |              |                    |           |
-| 2025 | $  2,057,209,413   |    82       | $ 2,020,000,000    |               |                    |              |                    |           |
+| 2020 | $    327,443,000   |    15       | $   300,900,000    |     5         | $290,000,000       | n/a          | $300,200,000       |  4        |
+| 2021 | $    534,565,330   |    22       | $   506,000,000    |    11         | $250,000,000       | n/a          | $175,600,000       |  6        |
+| 2022 | $    805,068,882   |    16       | $ 1,100,000,000    |    14         | $850,000,000       | n/a          | $991,700,000       |  5        |
+| 2023 | $    647,242,180   |    27       | $   660,000,000    |    20         | $600,000,000       | n/a          | $753,019,000       | 17        |
+| 2024 | $    990,531,667   |    61       | $ 1,300,000,000    |    49         |                    |              |                    |           |
+| 2025 | $  2,057,395,756   |    82       | $ 2,020,000,000    |               |                    |              |                    |           |
 | 2026 | $  7,603,439,472   |    41       | $ 8,000,000,000    |    41         |                    |              |                    |           |
-|      |**$13,734,741,495** | **301**     | **$6,711,000,000** | **123**       | **$2,690,000,000** | n/a          | **$2,966,031,000** | **57**    |
+|      |**$13,720,049,287** | **300**     | **$6,711,000,000** | **123**       | **$2,690,000,000** | n/a          | **$2,966,031,000** | **57**    |
 
 
 
@@ -87,7 +87,7 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 👛 | 2026-04-18 | [KelpDAO / Layer Zero](./hacks-and-thefts/layerzero-kelpdao.md)                                  |   $293,720,000     |
 | 🔑 | 2026-04-23 | [Apr 23 2026 Theft](./hacks-and-thefts/2026-04-23_michel.md)                                     |     $1,950,000     |
 | 🎙️ | 2026-04-27 | [PolinRider](./hacks-and-thefts/polinrider.md)                                                   |       $435,000     |
-| 🔑 | 2026-05-05 | [May 1 2026 Theft](./hacks-and-thefts/2026-05-01_unknown.md)                                     |    $41,297,094     |
+| 🔑 | 2026-05-01 | [May 1 2026 Theft](./hacks-and-thefts/2026-05-01_unknown.md)                                     |    $41,297,094     |
 | 🔑 | 2026-05-05 | [May 5 2026 Theft](./hacks-and-thefts/2026-05-05_xmr.md)                                         |    $16,219,375     |
 | 🍆 | 2026-05-24 | [Stablr](./hacks-and-thefts/stablr.md)                                                           |    $13,500,000     |
 | 🔑 | 2026-06-01 | [Korporatio](./hacks-and-thefts/korporatio.md)                                                   |       $550,000     |
@@ -113,13 +113,13 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2025-01-20 | [Unknown Jan 2025](./hacks-and-thefts/2025-01-20_unknown.md)                                     | $1,700,000         |
 | 🔑 | 2025-01-26 | [Dimitra Token](./hacks-and-thefts/dimitra.md)                                                   | $6,910,484         |
 | 👛 | 2025-01-23 | [Phemex](./hacks-and-thefts/phemex.md)                                                           | $85,085,704        |
-| 🔑 | 2025-02-05 | [Russell](./hacks-and-thefts/russell.md)                                                         | $1,125,700         |
-| 🔑 | 2025-02-05 | [Unknown Feb 2025](./hacks-and-thefts/feb2025.md)                                                | $610,000           |
+| 🔑 | 2025-02-04 | [Russell](./hacks-and-thefts/russell.md)                                                         | $1,125,700         |
+| 🔑 | 2025-02-05 | [Unknown Feb 2025](./hacks-and-thefts/feb2025.md)                                                | $800,000           |
 | 🎙️ | 2025-02-15 | [Misc CI Thefts](./hacks-and-thefts/misc-ci-2025.md)                                             | $Unknown           |
 | 🔐 | 2025-02-17 | [Ripio](./hacks-and-thefts/ripio.md)                                                             | $9,400,000         |
 | 🔑 | 2025-02-18 | [Individual 0xpeet](./hacks-and-thefts/0xpeet.md)                                                | $1,334,230         | 
 | 👛 | 2025-02-21 | [Bybit](./hacks-and-thefts/bybit.md)                                                             | $1,500,000,000     |
-| 🔑 | 2025-02-28 | [Founder/CEO of A6](./hacks-and-thefts/a6.md)                                                    | $410,000           |
+| 🔑 | 2025-02-28 | [Founder/CEO of A6](./hacks-and-thefts/a6.md)                                                    | $406,343           |
 | 🔑 | 2025-02-28 | [Fantom Reuse Address](./hacks-and-thefts/fantom_reuse_address.md)                               | $3,200,000         |
 | 🔑 | 2025-03-07 | [Founder/CEO of B3](./hacks-and-thefts/b3.md)                                                    | $3,186,200         |
 | 🔑 | 2025-03-14 | [Huge March 2025 Theft](./hacks-and-thefts/huge_march_2025_theft-1900-btc.md)                    | $171,000,000       |
@@ -133,12 +133,12 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | ❓ | 2025-05-09 | [BitoPro](./hacks-and-thefts/bitopro.md)                                                         | $12,300,000        |
 | 🔑 | 2025-05-16 | [JUP Holder](./hacks-and-thefts/jup-holder.md)                                                   | $3,480,880         |
 | 🔑 | 2025-05-19 | [MarketAcross](./hacks-and-thefts/marketacross.md)                                               | $560,000           |
-| 🔑 | 2025-05-20 | [Individual M6](./hacks-and-thefts/m6.md)                                                        | $1,200,000         |
+| 🔑 | 2025-05-19 | [Individual M6](./hacks-and-thefts/m6.md)                                                        | $1,200,000         |
 | 🔑 | 2025-05-24 | [TAO Founder](./hacks-and-thefts/tao-founder.md)                                                 | $5,116,358         |
 | 🎙️ | 2025-06-03 | [SpaceM](./hacks-and-thefts/spacem.md)                                                           | $187,090           |
 | 🔑 | 2025-06-12 | [Medhi](./hacks-and-thefts/mehdi.md)                                                             | $230,000           |
 | 🔑 | 2025-06-12 | [June 12 2025 Theft](./hacks-and-thefts/2025-06-12_unknown.md)                                   | $330,388           |
-| 🔑 | 2025-06-14 | [Clober](./hacks-and-thefts/clober.md)                                                           | $1,391,963         |
+| 🔑 | 2025-06-13 | [Clober](./hacks-and-thefts/clober.md)                                                           | $1,391,963         |
 | 💼 | 2025-06-18 | [Chainsaw](./hacks-and-thefts/chainsaw.md)                                                       | $350,000           |
 | 💼 | 2025-06-19 | [Bunzz](./hacks-and-thefts/bunzz.md)                                                             | $5,500             |
 | 🔑 | 2025-06-21 | [June 21 2025 Theft](./hacks-and-thefts/2025-06-21_viking.md)                                    | $54,000            |
@@ -180,7 +180,7 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2025-10-01 | [October 1 2025 Theft](./hacks-and-thefts/2025-10-01_unknown.md)                                 | $180,000           |
 | 🎙️ | 2025-10-18 | [Unknown Oct 18 2025 Theft](./hacks-and-thefts/ci-2025-oct.md)                                   | $120,000           |
 | 🎙️ | 2025-10-20 | [MetaMask Horse](./hacks-and-thefts/metamask-horse.md)                                           | $16,500            |
-| 🎙️ | 2025-10-21 | [YourCryptoFren](./hacks-and-thefts/yourcryptofren.md)                                           | $300,000           |
+| 🎙️ | 2025-10-20 | [YourCryptoFren](./hacks-and-thefts/yourcryptofren.md)                                           | $300,000           |
 | 🎙️ | 2025-10-27 | [Capital DAO](./hacks-and-thefts/capital-dao.md)                                                 | $320,000           |
 | 🍆 | 2025-10-30 | [Garden Finance](./hacks-and-thefts/garden-finance.md)                                           | $12,371,369        |
 | 🔑 | 2025-10-31 | [Individual Laura66](./hacks-and-thefts/2025-10-31_laura.md)                                     | $504,800           | 
@@ -188,13 +188,13 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2025-12-08 | [December 8 2025](./hacks-and-thefts/2025-12-08_unknown.md)                                      | $125,000           |
 | 🔑 | 2025-12-09 | [Fake Ken Theft](./hacks-and-thefts/2025-12-09_fake-ken.md)                                      | $446,000           |
 | 🔑 | 2025-12-10 | [December 10 2025 (Overlaps JUP)](./hacks-and-thefts/2025-12-10_unknown.md)                      | $1,100,000         |
-| 🔑 | 2025-12-11 | [December 10 2025 (Overlaps Sololabs)](./hacks-and-thefts/2025-12-10_messy.md)                   | $9,100,000         |
+| 🔑 | 2025-12-10 | [December 10 2025 (Overlaps Sololabs)](./hacks-and-thefts/2025-12-10_messy.md)                   | $9,100,000         |
 | 🔑 | 2025-12-13 | [Fake Teams Meet](./hacks-and-thefts/2025-12-13_fake-teams.md)                                   | $1,700,000         |
 | 🔑 | 2025-12-16 | [Fake Lionel Theft](./hacks-and-thefts/2025-12-16_fake-lionel.md)                                | $170,000           |
-|    | **2025**   | **TOTAL**                                                                                        | **$2,057,209,413** |
+|    | **2025**   | **TOTAL**                                                                                        | **$2,057,395,756** |
 |    |            |                                                                                                  |                    |
 | 🎙️ | 2024-01-22 | [ConcentricFi](./hacks-and-thefts/concentricfi.md)                                               | $1,720,000         |
-| 🎙️ | 2024-01-25 | [Wall Street Memes](./hacks-and-thefts/wsm.md)                                                   | $2,500,000         |
+| 🎙️ | 2024-01-25 | [Wall Street Memes](./hacks-and-thefts/wsm.md)                                                   | $3,580,000         |
 | 🎙️ | 2024-02-01 | [Linkedin Job Dev Scam](./hacks-and-thefts/linkedin_dev_job_scam.md)                             | $200,000           |
 | 🔑 | 2024-02-09 | [PlayDapp](./hacks-and-thefts/playdapp.md)                                                       | $36,000,000        |
 | 🔐 | 2024-02-13 | [Duelbits](./hacks-and-thefts/duelbits.md)                                                       | $4,600,000         |
@@ -205,18 +205,18 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🎙️ | 2024-03-13 | [CloudAI](./hacks-and-thefts/cloudai.md)                                                         | $309,400           |
 | 🎙️ | 2024-03-16 | [Wilder World](./hacks-and-thefts/wilder_world.md)                                               | $2,314,583         |
 | 🔑 | 2024-03-20 | [Huge March 2024 Theft](./hacks-and-thefts/huge_march_2024_theft.md)                             | $90,000,000        |
-| 💼 | 2024-03-26 | [Munchables](./hacks-and-thefts/munchables.md)                                                   | $62,000,000        |
+| 💼 | 2024-03-26 | [Munchables](./hacks-and-thefts/munchables.md)                                                   | $62,500,000        |
 | 💼 | 2024-03-29 | [Solareum](./hacks-and-thefts/solareum.md)                                                       | $1,114,813         |
 | 🎙️ | 2024-04-02 | [Unknown Apr Victim](./hacks-and-thefts/april-2024-ci.md)                                        | $815,000           |
 | 🎙️ | 2024-04-11 | [Endblock](./hacks-and-thefts/endblock.md)                                                       | $72,000            |
-| 🔐 | 2024-04-29 | [Rain](./hacks-and-thefts/rain.md)                                                               | $16,300,000        |
-| 🎙️ | 2024-05-06 | [Genius / GNUS Token](./hacks-and-thefts/genius_ventures.md)                                     | $1,262,630         |
+| 🔐 | 2024-04-29 | [Rain](./hacks-and-thefts/rain.md)                                                               | $16,130,000        |
+| 🎙️ | 2024-05-05 | [Genius / GNUS Token](./hacks-and-thefts/genius_ventures.md)                                     | $1,262,630         |
 | 🔑 | 2024-05-15 | [ALEX Labs](./hacks-and-thefts/alex_labs.md)                                                     | $27,400,000        |
 | 🎙️ | 2024-05-22 | [Exclusible Penthouse](./hacks-and-thefts/exclusible-penthouse.md)                               | $820,000           |
-| 🎙️ | 2024-05-28 | [HYVE](./hacks-and-thefts/hyve.md)                                                               | $100,000           |
+| 🎙️ | 2024-05-29 | [HYVE](./hacks-and-thefts/hyve.md)                                                               | $100,000           |
 | 🎙️ | 2024-05-29 | [SpaceCatch](./hacks-and-thefts/spacecatch.md)                                                   | $200,000           |
-| 👛 | 2024-05-31 | [Bitcoin DMM](./hacks-and-thefts/bitcoin_dmm.md)                                                 | $305,800,000       |
-| 🔑 | 2024-06-11 | [Theft from Individual C7](./hacks-and-thefts/c7.md)                                             | $4,200,000         |
+| 👛 | 2024-05-31 | [Bitcoin DMM](./hacks-and-thefts/bitcoin_dmm.md)                                                 | $305,000,000       |
+| 🔑 | 2024-06-11 | [Theft from Individual C7](./hacks-and-thefts/c7.md)                                             | $4,640,000         |
 | 👛 | 2024-06-22 | [CoinStats](./hacks-and-thefts/coinstats.md)                                                     | $2,300,000         |
 | 🔑 | 2024-06-28 | [Theft from Individual C4](./hacks-and-thefts/c4.md)                                             | $400,000           |
 | 👛 | 2024-07-01 | [Kyrrex](./hacks-and-thefts/kyrrex.md)                                                           | $13,500,000        |
@@ -224,26 +224,25 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2024-07-22 | [Founder/CEO of I4](./hacks-and-thefts/i4.md)                                                    | $1,500,000         |
 | 🔐 | 2024-07-24 | [T6](./hacks-and-thefts/t6.md)                                                                   | $400,000           |
 | 🔑 | 2024-07-24 | [Bmer01915811](./hacks-and-thefts/bmer01915811.md)                                               | $465,636           |
-| 🎙️ | 2024-08-07 | [Bitgert / BRISE](./hacks-and-thefts/bitgert.md)                                                 | $437,000           |
 | 🎙️ | 2024-08-07 | [Nexera](./hacks-and-thefts/nexera.md)                                                           | $1,900,000         |
 | 🔑 | 2024-08-16 | [Theft from Individual A4](./hacks-and-thefts/a4.md)                                             | $2,500,000         |
 | 🔑 | 2024-08-30 | [Metaschool](./hacks-and-thefts/metaschool.md)                                                   | $212,182           |
 | 👛 | 2024-09-10 | [Indodax](./hacks-and-thefts/indodax_2024.md)                                                    | $22,000,000        |
-| 🔑 | 2024-09-13 | [Adot](./hacks-and-thefts/adot.md)                                                               | $300,000           |
+| 🔑 | 2024-09-13 | [Adot](./hacks-and-thefts/adot.md)                                                               | $336,000           |
 | 🎙️ | 2024-09-13 | [HODL Token](./hacks-and-thefts/hodl-token.md)                                                   | $160,000           |
 | 🎙️ | 2024-09-19 | [NiiFi](./hacks-and-thefts/NiiFi.md)                                                             | $Unknown           |
 | 👛 | 2024-09-19 | [BingX](./hacks-and-thefts/bingx.md)                                                             | $45,000,000        |
 | 🎙️ | 2024-09-20 | [Masa](./hacks-and-thefts/masa.md)                                                               | $175,000           |
 | 🔑 | 2024-09-20 | [Dexnet](./hacks-and-thefts/dexnet.md)                                                           | $459,484           |
 | 🔑 | 2024-09-25 | [Truflation](./hacks-and-thefts/Truflation.md)                                                   | $5,125,000         |
-| 🍎 | 2024-10-16 | [Radiant](./hacks-and-thefts/radiant.md)                                                         | $58,000,000        |
+| 🍎 | 2024-10-16 | [Radiant](./hacks-and-thefts/radiant.md)                                                         | $50,000,000        |
 | 🎙️ | 2024-10-18 | [Tapioca](./hacks-and-thefts/tapioca.md)                                                         | $4,700,000         |
 | 🔑 | 2024-10-18 | [Fake Hack VC Thefts](./hacks-and-thefts/hack-vc.md)                                             | $372,000           |
 | 🔑 | 2024-10-23 | [Theft from Individual M4](./hacks-and-thefts/m4.md)                                             | $1,400,000         |
 | 🎙️ | 2024-10-30 | [Bitbucket Dev Scam](./hacks-and-thefts/gglab-mvp.md)                                            | $Unknown           |
 | 🎙️ | 2024-10-31 | [Scallop](./hacks-and-thefts/scallop.md)                                                         | $165,000           |
 | 🔐 | 2024-10-31 | [M2](./hacks-and-thefts/m2.md)                                                                   | $13,000,000        |
-| 🎙️ | 2024-11-15 | [Nov 15 Contagious Interview](./hacks-and-thefts/nov-15-2024-ci-theft.md)                        | $Unknown           |
+| 🎙️ | 2024-11-15 | [Nov 15 Contagious Interview](./hacks-and-thefts/nov-15-2024-ci-theft.md)                        | $42,000            |
 | 🔑 | 2024-11-25 | [TON Dude](./hacks-and-thefts/ton-dude.md)                                                       | $14,000,000        |
 | 👛 | 2024-11-28 | [XT](./hacks-and-thefts/xt.md)                                                                   | $1,700,000         |
 | 🔑 | 2024-11-29 | [MAK / Metacene](./hacks-and-thefts/metacene.md)                                                 | $2,056,995         |
@@ -255,7 +254,7 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2024-12-17 | [Zigcoin](./hacks-and-thefts/zigcoin.md)                                                         | $400,000           |
 | 🔑 | 2024-12-18 | [Rainfi](./hacks-and-thefts/rainfi.md)                                                           | $2,009,331         |
 | 🔑 | 2024-12-30 | [Napier Founder](./hacks-and-thefts/napier.md)                                                   | $500,000           |
-|    | **2024**   | **TOTAL**                                                                                        | **$997,840,667**   |
+|    | **2024**   | **TOTAL**                                                                                        | **$990,531,667**   |
 |    |            |                                                                                                  |                    |
 | 💼 | 2023-01-01 | [Various 2023 Rug Pulls](./hacks-and-thefts/various_2023_rug_pulls.md)                           | $350,000           |
 | 💼 | 2023-04-10 | [Terraport](./hacks-and-thefts/terraport.md)                                                     | $3,900,000         |
@@ -265,11 +264,12 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🍎 | 2023-07-01 | [PolyNetwork](./hacks-and-thefts/polynetwork-2023.md)                                            | $10,000,000        |
 | 👛 | 2023-07-22 | [Alphapo + Coinspaid](./hacks-and-thefts/alphapo_coinspaid.md)                                   | $97,000,000        |
 | 🔑 | 2023-08-07 | [Steadefi](./hacks-and-thefts/steadefi.md)                                                       | $1,140,000         |
-| 🔑 | 2023-08-16 | [Coinshift](./hacks-and-thefts/coinshift.md)                                                     | $2,900,000         |
-| 🎙️ | 2023-08-17 | [SPooCK](./hacks-and-thefts/spoock.md)                                                           | $38,032            |
+| 🎙️ | 2023-08-07 | [Bitgert / BRISE](./hacks-and-thefts/bitgert.md)                                                 | $437,518           |
+| 🔑 | 2023-08-16 | [Coinshift](./hacks-and-thefts/Coinshift.md)                                                     | $2,900,000         |
+| 🎙️ | 2023-08-17 | [SPooCK](./hacks-and-thefts/spoock.md)                                                           | $38,362            |
 | 👛 | 2023-09-04 | [Stake](./hacks-and-thefts/stake.md)                                                             | $41,000,000        |
 | 👛 | 2023-09-12 | [CoinEx](./hacks-and-thefts/coinex.md)                                                           | $54,000,000        |
-| ❓ | 2023-09-28 | [Unidentified Company](./hacks-and-thefts/unidentified_company.md)                               | $3,000,000         |
+| ❓ | 2023-09-28 | [Unidentified Company](./hacks-and-thefts/unidentified_company_2023.md)                               | $3,000,000         |
 | 💼 | 2023-10-05 | [Blockbusters Tech](./hacks-and-thefts/blockbusters.md)                                          | $Unknown           |
 | 🔑 | 2023-10-17 | [Fantom Foundation](./hacks-and-thefts/fantom_foundation.md)                                     | $7,624,588         |
 | 🔑 | 2023-10-26 | [Maverick](./hacks-and-thefts/maverick.md)                                                       | $8,300,000         |
@@ -283,25 +283,25 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2023-12-10 | [Degen Reborn](./hacks-and-thefts/degen_reborn.md)                                               | $164,000           |
 | 🎙️ | 2023-12-12 | [OKX Dex](./hacks-and-thefts/okx_dex.md)                                                         | $2,390,976         |
 | 🎙️ | 2023-12-28 | [Upwork Developer Jobs Scams](./hacks-and-thefts/upwork_job_scams.md)                            | $550               |
-|    | **2023**   | **TOTAL**                                                                                        | **$646,804,332**   |
+|    | **2023**   | **TOTAL**                                                                                        | **$647,242,180**   |
 |    |            |                                                                                                  |                    |
 | 💼 | 2022-01-11 | [MetaPlay ITW Theft](./hacks-and-thefts/metaplay-it.md)                                          | $2,700,000         |
 | 🔑 | 2022-01-27 | [ANKR founder](./hacks-and-thefts/ankr-founder.md)                                               | $1,799,228         |
 | 💼 | 2022-02-04 | [DEPO ITW Theft](./hacks-and-thefts/depo.md)                                                     | $1,723,632         |
-| 🔑 | 2022-02-10 | [Feb 10 2022 Theft](./hacks-and-thefts/feb_10_2022_theft.md)                                     | $300,000           |
+| 🔑 | 2022-02-10 | [Feb 10 2022 Theft](./hacks-and-thefts/feb_10_2022_theft.md)                                     | $300,022           |
 | 🔑 | 2022-03-22 | [Arthur_0x](./hacks-and-thefts/arthur_0x.md)                                                     | $1,700,000         |
 | 👛 | 2022-03-23 | [Ronin Bridge](./hacks-and-thefts/ronin_bridge.md)                                               | $620,000,000       |
 | 🔑 | 2022-04-07 | [Wonderhero](./hacks-and-thefts/wonderhero.md)                                                   | $1,025,000         |
-| 👛 | 2022-06-24 | [Harmony Horizon Bridge](./hacks-and-thefts/harmony_horizon_bridge.md)                           | $105,000,000       |
+| 👛 | 2022-06-24 | [Harmony Horizon Bridge](./hacks-and-thefts/harmony_horizon_bridge.md)                           | $100,000,000       |
 | 🔑 | 2022-08-05 | [deBridge (Attempt)](./hacks-and-thefts/debridge.md)                                             | $0                 |
-| 🔑 | 2022-09-07 | [GERA Coin](./hacks-and-thefts/gera_coin.md)                                                     | $142,000           |
+| 🔑 | 2022-09-07 | [GERA Coin](./hacks-and-thefts/gera_coin.md)                                                     | $122,000           |
 | 🍎 | 2022-09-22 | [DWF Labs](./hacks-and-thefts/dwf.md)                                                            | $45,150,000        |
-| 🔑 | 2022-10-11 | [Algorand](./hacks-and-thefts/algorand.md)                                                       | $750,000           |
+| 🔑 | 2022-10-11 | [Algorand](./hacks-and-thefts/algorand.md)                                                       | $616,000           |
 | 🔑 | 2022-10-17 | [Darshan](./hacks-and-thefts/darshan.md)                                                         | $1,750,000         |
 | 🔑 | 2022-10-31 | [Oct 31 2022 Theft](./hacks-and-thefts/oct_31_2022_theft.md)                                     | $183,000           |
 | 🍎 | 2022-11-02 | [Deribit](./hacks-and-thefts/deribit.md)                                                         | $28,000,000        |
 | 💼 | 2022-12-01 | [Pixelcraft Potential IT Worker](./hacks-and-thefts/pixelcraft_potential_it_worker.md)           | $0                 |
-|    | **2022**   | **TOTAL**                                                                                        | **$810,222,860**   |
+|    | **2022**   | **TOTAL**                                                                                        | **$805,068,882**   |
 |    |            |                                                                                                  |                    |
 | 🍎 | 2021-01-22 | [Indodax ATO](./hacks-and-thefts/indodax_ato.md)                                                 | $2,830,000         |
 | 🔑 | 2021-02-18 | [BOLT Token Holder](./hacks-and-thefts/bolt-holder.md)                                           | $42,000            |
@@ -309,15 +309,14 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2021-03-16 | [GaijinEagle](./hacks-and-thefts/gaijineagle.md)                                                 | $446,898           |
 | 🔑 | 2021-04-02 | [Mudge / Etna / Mokens Deployer](./hacks-and-thefts/mudge_etna_mokens_deployer.md)               | $1,000,000         |
 | 🔑 | 2021-04-19 | [EasyFi Founder](./hacks-and-thefts/easyfi.md)                                                   | $81,000,000        |
-| 🍎 | 2021-05-12 | [990.1 BTC](./hacks-and-thefts/990_btc.md)                                                       | $55,600,000        |
+| 🍎 | 2021-05-12 | [990.1 BTC](./hacks-and-thefts/990_btc.md)                                                       | $55,622,579        |
 | 🔑 | 2021-05-17 | [FinNexus](./hacks-and-thefts/finnexus.md)                                                       | $7,000,000         |
 | 🔑 | 2021-06-03 | [NAOs Finance](./hacks-and-thefts/naos_finance.md)                                               | $750,000           |
 | 🔑 | 2021-06-07 | [Fetch AI](./hacks-and-thefts/fetchai.md)                                                        | $2,600,000         |
 | 🔑 | 2021-06-21 | [Market Maker](./hacks-and-thefts/market-maker.md)                                               | $13,682,000        |
 | 👛 | 2021-06-23 | [Coinsquare](./hacks-and-thefts/coinsquare.md)                                                   | $22,620,000        |
 | 🍎 | 2021-07-13 | [Tower Capital](./hacks-and-thefts/tower_capital.md)                                             | $Unknown           |
-| 🍎 | 2021-07-13 | [Advcash](./hacks-and-thefts/advcash.md)                                                         | $14,000,000        |
-| 🔑 | 2021-07-14 | [Bondly Finance](./hacks-and-thefts/bondly_finance.md)                                           | $8,500,000         |
+| 🔑 | 2021-07-14 | [Bondly Finance](./hacks-and-thefts/bondly_finance.md)                                           | $5,900,000         |
 | 🔑 | 2021-08-01 | [Aug Sept Oct 2021 Hacks](./hacks-and-thefts/2021-sept.md)                                       | $2,000,000         |
 | 💼 | 2021-08-12 | [DAO Maker](./hacks-and-thefts/dao_maker.md)                                                     | $7,000,000         |
 | 👛 | 2021-08-18 | [Liquid Global](./hacks-and-thefts/liquid_global.md)                                             | $91,000,000        |
@@ -326,23 +325,24 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2021-11-01 | [YFETH Admin Key](./hacks-and-thefts/yfeth_admin_key.md)                                         | $200,000           |
 | 🔑 | 2021-11-03 | [bZx](./hacks-and-thefts/bzx.md)                                                                 | $55,000,000        |
 | 🔑 | 2021-11-26 | [SCC](./hacks-and-thefts/scc.md)                                                                 | $60,862            |
-|    | **2021**   | **TOTAL**                                                                                        | **$551,142,751**   |
+|    | **2021**   | **TOTAL**                                                                                        | **$534,565,330**   |
 |    |            |                                                                                                  |                    |
 | ❓ | 2020-01-01 | [BTC Changers](./hacks-and-thefts/btc_changers.md)                                               | $Unknown           |
 | 👛 | 2020-08-07 | [New York Financial Services Company](./hacks-and-thefts/new_york_financial_services_company.md) | $11,800,000        |
 | 🔑 | 2020-08-18 | [Hobocrypt](./hacks-and-thefts/hobocrypt.md)                                                     | $134,000           |
 | 🔑 | 2020-08-19 | [Request CEO Hack #1](./hacks-and-thefts/request.md)                                             | $326,000           |
-| 🔑 | 2020-08-24 | [Coinberry](./hacks-and-thefts/coinberry.md)                                                     | $370,000           |
+| 🔑 | 2020-08-24 | [Coinberry](./hacks-and-thefts/coinberry.md)                                                     | $200,000           |
 | 🔑 | 2020-08-29 | [Tap Global](./hacks-and-thefts/tap_global.md)                                                   | $Unknown           |
 | 👛 | 2020-09-07 | [Eterbase](./hacks-and-thefts/eterbase.md)                                                       | $5,400,000         |
-| 🔑 | 2020-09-11 | [Unibright](./hacks-and-thefts/unibright.md)                                                     | $500,000           |
+| 🔑 | 2020-09-11 | [Unibright](./hacks-and-thefts/unibright.md)                                                     | $400,000           |
 | 👛 | 2020-09-26 | [Kucoin](./hacks-and-thefts/kucoin.md)                                                           | $275,000,000       |
 | 🔑 | 2020-10-06 | [CoinMetro](./hacks-and-thefts/coinmetro.md)                                                     | $740,000           |
 | 🔑 | 2020-10-16 | [LEAD Wallet Token](./hacks-and-thefts/lead_wallet_token.md)                                     | $50,000            |
 | 🔑 | 2020-11-13 | [L2 Theft](./hacks-and-thefts/l2_theft.md)                                                       | $893,000           |
 | 🔑 | 2020-12-14 | [Hugh Karp / Nexus Mutual](./hacks-and-thefts/hugh_karp_nexus_mutual.md)                         | $8,000,000         |
+| 🍎 | 2020-12-16 | [Advcash](./hacks-and-thefts/advcash.md)                                                         | $14,000,000        |
 | 👛 | 2020-12-21 | [Exmo](./hacks-and-thefts/exmo.md)                                                               | $10,500,000        |
-|    | **2020**   | **TOTAL**                                                                                        | **$313,713,000**   |
+|    | **2020**   | **TOTAL**                                                                                        | **$327,443,000**   |
 |    |            |                                                                                                  |                    |
 | 🔑 | 2019-01-14 | [Cryptopia](./hacks-and-thefts/cryptopia.md)                                                     | $16,000,000        |
 | 👛 | 2019-03-23 | [Etbox](./hacks-and-thefts/etbox.md)                                                             | $132,000           |
@@ -377,13 +377,13 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 |    | 2018-08-?? | [Unidentified Company](./hacks-and-thefts/unidentified_company.md)                               | $13,000,000        |
 |    | **2018**   | **TOTAL**                                                                                        | **$456,265,000**   |
 |    |            |                                                                                                  |                    |
-| 👛 | 2017-01-01 | [Youbit aka Yapizon aka Coinbin](./hacks-and-thefts/youbit_aka_yapizon_aka_coinbin.md)           | $7,450,000         |
+| 👛 | 2017-04-22 | [Youbit aka Yapizon aka Coinbin](./hacks-and-thefts/youbit_aka_yapizon_aka_coinbin.md)           | $7,450,000         |
 | 👛 | 2017-01-01 | [Bithumb](./hacks-and-thefts/bithumb.md)                                                         | $14,000,000        |
-| 👛 | 2017-05-12 | [Wannacry](./hacks-and-thefts/wannacry.md)                                                       | $150,000           |
+| 👛 | 2017-05-12 | [Wannacry](./hacks-and-thefts/wannacry.md)                                                       | $144,000           |
 | 👛 | 2017-07-15 | [2017 Cryptojacking Incidents](./hacks-and-thefts/2017_cryptojackings.md)                        | $Unknown           |
 | 🔑 | 2017-09-23 | [Coinis](./hacks-and-thefts/coinis.md)                                                           | $2,190,000         |
 | 🔑 | 2017-12-06 | [NiceHash](./hacks-and-thefts/nicehash.md)                                                       | $65,000,000        |
-|    | **2017**   | **TOTAL**                                                                                        | **$88,790,000**    |
+|    | **2017**   | **TOTAL**                                                                                        | **$88,784,000**    |
 |    |            |                                                                                                  |                    |
 | 👛 | 2016-10-13 | [Bitcurex](./hacks-and-thefts/bitcurex.md)                                                       | $1,500,000         |
 |    | **2016**   | **TOTAL**                                                                                        | **$1,500,000**     |
@@ -458,7 +458,7 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2026-03-20    | [March 20 2026 Theft](./hacks-and-thefts/2026-03-20_dust.md)                       |     $1,062,067   |
 | 🔑 | 2026-04-09    | [April 9 2026 Theft](./hacks-and-thefts/2026-04-09_toshi.md)                       |     $5,914,982   |
 | 🔑 | 2026-04-23    | [Apr 23 2026 Theft](./hacks-and-thefts/2026-04-23_michel.md)                       |     $1,950,000   |
-| 🔑 | 2026-05-05    | [May 1 2026 Theft](./hacks-and-thefts/2026-05-01_unknown.md)                       |    $41,297,094   |
+| 🔑 | 2026-05-01    | [May 1 2026 Theft](./hacks-and-thefts/2026-05-01_unknown.md)                       |    $41,297,094   |
 | 🔑 | 2026-05-05    | [May 5 2026 Theft](./hacks-and-thefts/2026-05-05_xmr.md)                           |    $16,219,375   |
 | 🔑 | 2026-06-01    | [Korporatio](./hacks-and-thefts/korporatio.md)                                     |       $550,000   |
 | 🔑 | 2026-06-20    | [Jun 20 2026 Theft](./hacks-and-thefts/2026-06-20_elliott.md)                      |       $788,000   |
@@ -471,22 +471,22 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 |    |               |                                                                                    |                  |
 | 🔑 | 2025-01-20    | [Unknown Jan 2025](./hacks-and-thefts/2025-01-20_unknown.md)                       | $1,700,000       | 
 | 🔑 | 2025-01-26    | [Dimitra Token](./hacks-and-thefts/dimitra.md)                                     | $6,910,484       |
-| 🔑 | 2025-02-05    | [Russell](./hacks-and-thefts/russell.md)                                           | $1,125,700       | 
-| 🔑 | 2025-02-05    | [Unknown Feb 2025](./hacks-and-thefts/feb2025.md)                                  | $610,000         | 
+| 🔑 | 2025-02-04    | [Russell](./hacks-and-thefts/russell.md)                                           | $1,125,700       | 
+| 🔑 | 2025-02-05    | [Unknown Feb 2025](./hacks-and-thefts/feb2025.md)                                  | $800,000         | 
 | 🔑 | 2025-02-18    | [Individual 0xpeet](./hacks-and-thefts/0xpeet.md)                                  | $1,334,230       | 
 | 🔑 | 2025-02-28    | [Fantom Reuse Address](./hacks-and-thefts/fantom_reuse_address.md)                 | $3,200,000       | 
-| 🔑 | 2025-02-28    | [Founder/CEO of A6](./hacks-and-thefts/a6.md)                                      | $410,000         | 
+| 🔑 | 2025-02-28    | [Founder/CEO of A6](./hacks-and-thefts/a6.md)                                      | $406,343         | 
 | 🔑 | 2025-03-07    | [Founder/CEO of B3](./hacks-and-thefts/b3.md)                                      | $3,186,200       | 
 | 🔑 | 2025-03-14    | [Huge March 2025 Theft](./hacks-and-thefts/huge_march_2025_theft-1900-btc.md)      | $171,000,000     | 
 | 🔑 | 2025-03-21    | [Zoth](./hacks-and-thefts/zoth.md)                                                 | $8,361,915       | 
 | 🔑 | 2025-04-23    | [April 2025 Theft](./hacks-and-thefts/2025-04-23_unknown.md)                       | $525,000         | 
 | 🔑 | 2025-05-16    | [JUP Holder](./hacks-and-thefts/jup-holder.md)                                     | $3,480,880       | 
 | 🔑 | 2025-05-19    | [MarketAcross](./hacks-and-thefts/marketacross.md)                                 | $560,000         | 
-| 🔑 | 2025-05-20    | [Individual M6](./hacks-and-thefts/m6.md)                                          | $1,200,000       | 
+| 🔑 | 2025-05-19    | [Individual M6](./hacks-and-thefts/m6.md)                                          | $1,200,000       | 
 | 🔑 | 2025-05-24    | [TAO Founder](./hacks-and-thefts/tao-founder.md)                                   | $5,116,358       | 
 | 🔑 | 2025-06-12    | [June 12 2025 Theft](./hacks-and-thefts/2025-06-12_unknown.md)                     | $330,388         | 
 | 🔑 | 2025-06-12    | [Medhi](./hacks-and-thefts/mehdi.md)                                               | $230,000         | 
-| 🔑 | 2025-06-14    | [Clober](./hacks-and-thefts/clober.md)                                             | $1,391,963       | 
+| 🔑 | 2025-06-13    | [Clober](./hacks-and-thefts/clober.md)                                             | $1,391,963       | 
 | 🔑 | 2025-06-21    | [June 21 2025 Theft](./hacks-and-thefts/2025-06-21_viking.md)                      | $54,000          | 
 | 🔑 | 2025-06-22    | [Sololabs](./hacks-and-thefts/sololabs.md)                                         | $963,000         | 
 | 🔑 | 2025-06-26    | [June 26 2025 Theft](./hacks-and-thefts/2025-06-26_unknown.md)                     | $1,316,809       | 
@@ -512,22 +512,22 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2025-12-08    | [December 8 2025](./hacks-and-thefts/2025-12-08_unknown.md)                        | $125,000         |
 | 🔑 | 2025-12-09    | [Fake Ken Theft](./hacks-and-thefts/2025-12-09_fake-ken.md)                        | $446,000         |
 | 🔑 | 2025-12-10    | [December 10 2025 (Overlaps JUP)](./hacks-and-thefts/2025-12-10_unknown.md)        | $1,100,000       |
-| 🔑 | 2025-12-11    | [December 10 2025 (Overlaps Sololabs)](./hacks-and-thefts/2025-12-10_messy.md)     | $9,100,000       |
+| 🔑 | 2025-12-10    | [December 10 2025 (Overlaps Sololabs)](./hacks-and-thefts/2025-12-10_messy.md)     | $9,100,000       |
 | 🔑 | 2025-12-13    | [Fake Teams Meet](./hacks-and-thefts/2025-12-13_fake-teams.md)                     | $1,700,000       |
 | 🔑 | 2025-12-16    | [Fake Lionel Theft](./hacks-and-thefts/2025-12-16_fake-lionel.md)                  | $170,000         |
-|    | **2025**      | **TOTAL**                                                                          | **$330,453,854** | 
+|    | **2025**      | **TOTAL**                                                                          | **$330,640,197** | 
 |    |               |                                                                                    |                  |
 | 🔑 | 2024-02-09    | [PlayDapp](./hacks-and-thefts/playdapp.md)                                         | $36,000,000      |
 | 🔑 | 2024-03-13    | [NFPrompt](./hacks-and-thefts/nfprompt.md)                                         | $10,400,000      |
 | 🔑 | 2024-03-20    | [Huge March 2024 Theft](./hacks-and-thefts/huge_march_2024_theft.md)               | $90,000,000      |
 | 🔑 | 2024-05-15    | [ALEX Labs](./hacks-and-thefts/alex_labs.md)                                       | $27,400,000      |
-| 🔑 | 2024-06-11    | [Theft from Individual C7](./hacks-and-thefts/c7.md)                               | $4,200,000       |
+| 🔑 | 2024-06-11    | [Theft from Individual C7](./hacks-and-thefts/c7.md)                               | $4,640,000       |
 | 🔑 | 2024-06-28    | [Theft from Individual C4](./hacks-and-thefts/c4.md)                               | $400,000         |
 | 🔑 | 2024-07-22    | [Founder/CEO of I4](./hacks-and-thefts/i4.md)                                      | $1,500,000       |
 | 🔑 | 2024-07-24    | [Bmer01915811](./hacks-and-thefts/bmer01915811.md)                                 | $465,636         |
 | 🔑 | 2024-08-16    | [Theft from Individual A4](./hacks-and-thefts/a4.md)                               | $2,500,000       |
 | 🔑 | 2024-08-30    | [Metaschool](./hacks-and-thefts/metaschool.md)                                     | $212,182         |
-| 🔑 | 2024-09-13    | [Adot](./hacks-and-thefts/adot.md)                                                 | $300,000         |
+| 🔑 | 2024-09-13    | [Adot](./hacks-and-thefts/adot.md)                                                 | $336,000         |
 | 🔑 | 2024-09-20    | [Dexnet](./hacks-and-thefts/dexnet.md)                                             | $459,484         |
 | 🔑 | 2024-09-25    | [Truflation](./hacks-and-thefts/Truflation.md)                                     | $5,125,000       |
 | 🔑 | 2024-10-18    | [Fake Hack VC Thefts](./hacks-and-thefts/hack-vc.md)                               | $372,000         |
@@ -540,10 +540,10 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2024-12-17    | [Zigcoin](./hacks-and-thefts/zigcoin.md)                                           | $400,000         |
 | 🔑 | 2024-12-18    | [Rainfi](./hacks-and-thefts/rainfi.md)                                             | $2,009,331       |
 | 🔑 | 2024-12-30    | [Napier Founder](./hacks-and-thefts/napier.md)                                     | $500,000         |
-|    | **2024**      | **TOTAL**                                                                          | **$203,137,221** |
+|    | **2024**      | **TOTAL**                                                                          | **$203,613,221** |
 |    |               |                                                                                    |                  |
 | 🔑 | 2023-08-07    | [Steadefi](./hacks-and-thefts/steadefi.md)                                         | $1,140,000       |
-| 🔑 | 2023-08-16    | [Coinshift](./hacks-and-thefts/coinshift.md)                                       | $2,900,000       |
+| 🔑 | 2023-08-16    | [Coinshift](./hacks-and-thefts/Coinshift.md)                                       | $2,900,000       |
 | 🔑 | 2023-10-17    | [Fantom Foundation](./hacks-and-thefts/fantom_foundation.md)                       | $7,624,588       |
 | 🔑 | 2023-10-26    | [Maverick](./hacks-and-thefts/maverick.md)                                         | $8,300,000       |
 | 🔑 | 2023-11-10    | [Samudai](./hacks-and-thefts/samudai.md)                                           | $1,100,000       |
@@ -551,15 +551,15 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 |    | **2023**      | **TOTAL**                                                                          | **$21,228,588**  |
 |    |               |                                                                                    |                  |
 | 🔑 | 2022-01-27    | [ANKR founder](./hacks-and-thefts/ankr-founder.md)                                 | $1,799,228       |
-| 🔑 | 2022-02-10    | [Feb 10 2022 Theft](./hacks-and-thefts/feb_10_2022_theft.md)                       | $300,000         |
+| 🔑 | 2022-02-10    | [Feb 10 2022 Theft](./hacks-and-thefts/feb_10_2022_theft.md)                       | $300,022         |
 | 🔑 | 2022-03-22    | [Arthur_0x](./hacks-and-thefts/arthur_0x.md)                                       | $1,700,000       |
 | 🔑 | 2022-04-07    | [Wonderhero](./hacks-and-thefts/wonderhero.md)                                     | $1,025,000       |
 | 🔑 | 2022-08-05    | [deBridge (Attempt)](./hacks-and-thefts/debridge.md)                               | $0               |
-| 🔑 | 2022-09-07    | [GERA Coin](./hacks-and-thefts/gera_coin.md)                                       | $142,000         |
-| 🔑 | 2022-10-11    | [Algorand](./hacks-and-thefts/algorand.md)                                         | $750,000         |
+| 🔑 | 2022-09-07    | [GERA Coin](./hacks-and-thefts/gera_coin.md)                                       | $122,000         |
+| 🔑 | 2022-10-11    | [Algorand](./hacks-and-thefts/algorand.md)                                         | $616,000         |
 | 🔑 | 2022-10-17    | [Darshan](./hacks-and-thefts/darshan.md)                                           | $1,750,000       |
 | 🔑 | 2022-10-31    | [Oct 31 2022 Theft](./hacks-and-thefts/oct_31_2022_theft.md)                       | $183,000         |
-|    | **2022**      | **TOTAL**                                                                          | **$7,649,228**   |
+|    | **2022**      | **TOTAL**                                                                          | **$7,495,250**   |
 |    |               |                                                                                    |                  |
 | 🔑 | 2021-02-18    | [BOLT Token Holder](./hacks-and-thefts/bolt-holder.md)                             | $42,000          |
 | 🔑 | 2021-03-16    | [GaijinEagle](./hacks-and-thefts/gaijineagle.md)                                   | $446,898         |
@@ -569,25 +569,25 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2021-06-03    | [NAOs Finance](./hacks-and-thefts/naos_finance.md)                                 | $750,000         |
 | 🔑 | 2021-06-07    | [Fetch AI](./hacks-and-thefts/fetchai.md)                                          | $2,600,000       |
 | 🔑 | 2021-06-21    | [Market Maker](./hacks-and-thefts/market-maker.md)                                 | $13,682,000      |
-| 🔑 | 2021-07-14    | [Bondly Finance](./hacks-and-thefts/bondly_finance.md)                             | $8,500,000       |
+| 🔑 | 2021-07-14    | [Bondly Finance](./hacks-and-thefts/bondly_finance.md)                             | $5,900,000       |
 | 🔑 | 2021-08-01    | [Aug Sept Oct 2021 Hacks](./hacks-and-thefts/2021-sept.md)                         | $2,000,000       |
 | 🔑 | 2021-10-08    | [MGNR](./hacks-and-thefts/mgnr.md)                                                 | $24,100,000      |
 | 🔑 | 2021-10-28    | [Metaplay / Polyplay](./hacks-and-thefts/metaplay-sq.md)                           | $1,710,991       |
 | 🔑 | 2021-11-01    | [YFETH Admin Key](./hacks-and-thefts/yfeth_admin_key.md)                           | $200,000         |
 | 🔑 | 2021-11-03    | [bZx](./hacks-and-thefts/bzx.md)                                                   | $55,000,000      |
 | 🔑 | 2021-11-26    | [SCC](./hacks-and-thefts/scc.md)                                                   | $60,862          |
-|    | **2021**      | **TOTAL**                                                                          | **$198,092,751** |
+|    | **2021**      | **TOTAL**                                                                          | **$195,492,751** |
 |    |               |                                                                                    |                  |
 | 🔑 | 2020-08-18    | [Hobocrypt](./hacks-and-thefts/hobocrypt.md)                                       | $134,000         |
 | 🔑 | 2020-08-19    | [Request CEO Hack #1](./hacks-and-thefts/request.md)                               | $326,000         |
-| 🔑 | 2020-08-24    | [Coinberry](./hacks-and-thefts/coinberry.md)                                       | $370,000         |
+| 🔑 | 2020-08-24    | [Coinberry](./hacks-and-thefts/coinberry.md)                                       | $200,000         |
 | 🔑 | 2020-08-29    | [Tap Global](./hacks-and-thefts/tap_global.md)                                     | $Unknown         |
-| 🔑 | 2020-09-11    | [Unibright](./hacks-and-thefts/unibright.md)                                       | $500,000         |
+| 🔑 | 2020-09-11    | [Unibright](./hacks-and-thefts/unibright.md)                                       | $400,000         |
 | 🔑 | 2020-10-06    | [CoinMetro](./hacks-and-thefts/coinmetro.md)                                       | $740,000         |
 | 🔑 | 2020-10-16    | [LEAD Wallet Token](./hacks-and-thefts/lead_wallet_token.md)                       | $50,000          |
 | 🔑 | 2020-11-13    | [L2 Theft](./hacks-and-thefts/l2_theft.md)                                         | $893,000         |
 | 🔑 | 2020-12-14    | [Hugh Karp / Nexus Mutual](./hacks-and-thefts/hugh_karp_nexus_mutual.md)           | $8,000,000       |
-|    | **2020**      | **TOTAL**                                                                          | **$11,113,000**  |
+|    | **2020**      | **TOTAL**                                                                          | **$10,743,000**  |
 |    |               |                                                                                    |                  |
 | 🔑 | 2017-09-23    | [Coinis](./hacks-and-thefts/coinis.md)                                             | $2,190,000       |
 | 🔑 | 2017-12-06    | [NiceHash](./hacks-and-thefts/nicehash.md)                                         | $65,000,000      |
@@ -638,13 +638,13 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 |    | **2025**      | **TOTAL**                                                                 |  **$37,171,369** |
 |    |               |                                                                           |                  |
 | 🔐 | 2024-02-13    | [Duelbits](./hacks-and-thefts/duelbits.md)                                |     $4,600,000   |
-| 🔐 | 2024-04-29    | [Rain](./hacks-and-thefts/rain.md)                                        |    $16,300,000   |
+| 🔐 | 2024-04-29    | [Rain](./hacks-and-thefts/rain.md)                                        |    $16,130,000   |
 | 🔐 | 2024-07-24    | [T6](./hacks-and-thefts/t6.md)                                            |       $400,000   |
 | 🔐 | 2024-10-31    | [M2](./hacks-and-thefts/m2.md)                                            |    $13,000,000   |
-|    | **2024**      | **TOTAL**                                                                 |  **$34,300,000** |
+|    | **2024**      | **TOTAL**                                                                 |  **$34,130,000** |
 |    |               |                                                                           |                  |
 | ❓ | 2023-06-11    | [A Large Theft / Investment Platform](./hacks-and-thefts/a_large_theft.md)|    $17,600,000   |
-| ❓ | 2023-09-28    | [Unidentified Company](./hacks-and-thefts/unidentified_company.md)        |     $3,000,000   |
+| ❓ | 2023-09-28    | [Unidentified Company](./hacks-and-thefts/unidentified_company_2023.md)        |     $3,000,000   |
 | ❓ | 2023-11-07    | [NFT Phishing](./hacks-and-thefts/nft-phishing.md)                        |     $1,077,186   |
 | 🔐 | 2023-11-19    | [Kronos](./hacks-and-thefts/kronos.md)                                    |    $26,000,000   |
 |    | **2023**      | **TOTAL**                                                                 |  **$47,677,186** |
@@ -673,14 +673,14 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 👛 | 2025-08-14    | [BTCTurk](./hacks-and-thefts/btcturk.md)                                                         | $55,000,000        |
 |    | **2025**      | **TOTAL**                                                                                        | **$1,681,123,770** |
 |    |               |                                                                                                  |                    |
-| 👛 | 2024-05-31    | [Bitcoin DMM](./hacks-and-thefts/bitcoin_dmm.md)                                                 | $305,800,000       |
+| 👛 | 2024-05-31    | [Bitcoin DMM](./hacks-and-thefts/bitcoin_dmm.md)                                                 | $305,000,000       |
 | 👛 | 2024-06-22    | [CoinStats](./hacks-and-thefts/coinstats.md)                                                     | $2,300,000         |
 | 👛 | 2024-07-01    | [Kyrrex](./hacks-and-thefts/kyrrex.md)                                                           | $13,500,000        |
 | 👛 | 2024-07-18    | [Wazirx](./hacks-and-thefts/wazirx.md)                                                           | $230,000,000       |
 | 👛 | 2024-09-10    | [Indodax](./hacks-and-thefts/indodax_2024.md)                                                    | $22,000,000        |
 | 👛 | 2024-09-19    | [BingX](./hacks-and-thefts/bingx.md)                                                             | $45,000,000        |
 | 👛 | 2024-11-28    | [XT](./hacks-and-thefts/xt.md)                                                                   | $1,700,000         |
-|    | **2024**      | **TOTAL**                                                                                        | **$620,300,000**   |
+|    | **2024**      | **TOTAL**                                                                                        | **$619,500,000**   |
 |    |               |                                                                                                  |                    |
 | 👛 | 2023-06-03    | [Atomic Wallet](./hacks-and-thefts/atomic_wallet.md)                                             | $121,000,000       |
 | 👛 | 2023-07-22    | [Alphapo + Coinspaid](./hacks-and-thefts/alphapo_coinspaid.md)                                   | $97,000,000        |
@@ -691,8 +691,8 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 |    | **2023**      | TOTAL                                                                                            | **$559,000,000**   |
 |    |               |                                                                                                  |                    |
 | 👛 | 2022-03-23    | [Ronin Bridge](./hacks-and-thefts/ronin_bridge.md)                                               | $620,000,000       |
-| 👛 | 2022-06-24    | [Harmony Horizon Bridge](./hacks-and-thefts/harmony_horizon_bridge.md)                           | $105,000,000       |
-|    | **2022**      | **TOTAL**                                                                                        | **$725,000,000**   |
+| 👛 | 2022-06-24    | [Harmony Horizon Bridge](./hacks-and-thefts/harmony_horizon_bridge.md)                           | $100,000,000       |
+|    | **2022**      | **TOTAL**                                                                                        | **$720,000,000**   |
 |    |               |                                                                                                  |                    |
 | 👛 | 2021-06-23    | [Coinsquare](./hacks-and-thefts/coinsquare.md)                                                   | $22,620,000        |
 | 👛 | 2021-08-18    | [Liquid Global](./hacks-and-thefts/liquid_global.md)                                             | $91,000,000        |
@@ -706,8 +706,8 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 |    |               |                                                                                                  |                    |
 | 👛 | 2016-10-13    | [Bitcurex](./hacks-and-thefts/bitcurex.md)                                                       | $1,500,000         |
 | 👛 | 2017-01-01    | [Bithumb](./hacks-and-thefts/bithumb.md)                                                         | $14,000,000        |
-| 👛 | 2017-01-01    | [Youbit aka Yapizon aka Coinbin](./hacks-and-thefts/youbit_aka_yapizon_aka_coinbin.md)           | $7,450,000         |
-| 👛 | 2017-05-12    | [Wannacry](./hacks-and-thefts/wannacry.md)                                                       | $Unknown           |
+| 👛 | 2017-04-22    | [Youbit aka Yapizon aka Coinbin](./hacks-and-thefts/youbit_aka_yapizon_aka_coinbin.md)           | $7,450,000         |
+| 👛 | 2017-05-12    | [Wannacry](./hacks-and-thefts/wannacry.md)                                                       | $144,000           |
 | 👛 | 2017-07-15    | [2017 Cryptojacking Incidents](./hacks-and-thefts/2017_cryptojackings.md)                        | $Unknown           |
 | 👛 | 2018-04-12    | [Coinsecure](./hacks-and-thefts/coinsecure.md)                                                   | $3,500,000         |
 | 👛 | 2018-06-09    | [Coinrail](./hacks-and-thefts/coinrail.md)                                                       | $37,000,000        |
@@ -719,7 +719,7 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 👛 | 2019-06-30    | [Bitcoin Norway (AlphaPoint)](./hacks-and-thefts/bitcoin_norway_alphapoint.md)                   | $500,000           |
 | 👛 | 2019-11-27    | [Upbit](./hacks-and-thefts/upbit.md)                                                             | $48,500,000        |
 | 👛 | 2019-Mar-??   | [Bithumb](./hacks-and-thefts/bithumb.md)                                                         | $16,000,000        |
-|    | **2019-2016** | **TOTAL**                                                                                        | **$256,282,000**   |
+|    | **2019-2016** | **TOTAL**                                                                                        | **$256,426,000**   |
 
 
 ## 🍎 Applejeus - Citrine Sleet / Gleaming Pisces / UNC4736
@@ -732,16 +732,16 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | -- | ------------- | ----------------------------------------------------- | ---------------- |
 | 🍎 | 2018-04-21    | [Gate.io](./hacks-and-thefts/gate.md)                 | $234,000,000     |
 | 🍎 | 2019-03-24    | [DragonEx](./hacks-and-thefts/dragonex.md)            | $7,090,000       |
+| 🍎 | 2020-12-16    | [Advcash](./hacks-and-thefts/advcash.md)              | $14,000,000      |
 | 🍎 | 2021-01-22    | [Indodax ATO](./hacks-and-thefts/indodax_ato.md)      | $2,830,000       |
-| 🍎 | 2021-05-12    | [990.1 BTC](./hacks-and-thefts/990_btc.md)            | $55,600,000      |
-| 🍎 | 2021-07-13    | [Advcash](./hacks-and-thefts/advcash.md)              | $14,000,000      |
+| 🍎 | 2021-05-12    | [990.1 BTC](./hacks-and-thefts/990_btc.md)            | $55,622,579      |
 | 🍎 | 2021-07-13    | [Tower Capital](./hacks-and-thefts/tower_capital.md)  | $Unknown         |
 | 🍎 | 2022-09-22    | [DWF Labs](./hacks-and-thefts/dwf.md)                 | $45,150,000      |
 | 🍎 | 2022-11-02    | [Deribit](./hacks-and-thefts/deribit.md)              | $28,000,000      |
 | 🍎 | 2023-07-01    | [PolyNetwork](./hacks-and-thefts/polynetwork-2023.md) | $10,000,000      |
-| 🍎 | 2024-10-16    | [Radiant](./hacks-and-thefts/radiant.md)              | $58,000,000      |
-| 🍎 | 2026-02-11    | [Drift Protocol](./hacks-and-thefts/drift.md)         | $295,706,374     |
-|    | **2018-2026** | **TOTAL**                                             | **$750,376,374** |
+| 🍎 | 2024-10-16    | [Radiant](./hacks-and-thefts/radiant.md)              | $50,000,000      |
+| 🍎 | 2026-04-01    | [Drift Protocol](./hacks-and-thefts/drift.md)         | $295,706,374     |
+|    | **2018-2026** | **TOTAL**                                             | **$742,398,953** |
 
 
 
@@ -766,9 +766,9 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 💼 | 2025-09-11 | [Shibarium](./hacks-and-thefts/shibarium.md)                                           | $2,000,000       |
 |    | **2025**   | **TOTAL**                                                                              | **$4,105,500**   |
 |    |            |                                                                                        |                  |
-| 💼 | 2024-03-26 | [Munchables](./hacks-and-thefts/munchables.md)                                         | $62,000,000      |
+| 💼 | 2024-03-26 | [Munchables](./hacks-and-thefts/munchables.md)                                         | $62,500,000      |
 | 💼 | 2024-03-29 | [Solareum](./hacks-and-thefts/solareum.md)                                             | $1,114,813       |
-|    | **2024**   | **TOTAL**                                                                              | **$63,114,813**  |
+|    | **2024**   | **TOTAL**                                                                              | **$63,614,813**  |
 |    |            |                                                                                        |                  |
 | 💼 | 2023-01-01 | [Various 2023 Rug Pulls](./hacks-and-thefts/various_2023_rug_pulls.md)                 | $350,000         |
 | 💼 | 2023-04-10 | [Terraport](./hacks-and-thefts/terraport.md)                                           | $3,900,000       |
@@ -820,12 +820,12 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🎙️ | 2025-09-23 | [Seedify](./hacks-and-thefts/seedify.md)                                  | $1,700,000      |
 | 🎙️ | 2025-10-18 | [Unknown Oct 18 2025 Theft](./hacks-and-thefts/ci-2025-oct.md)            | $120,000        |
 | 🎙️ | 2025-10-20 | [MetaMask Horse](./hacks-and-thefts/metamask-horse.md)                    | $16,500         |
-| 🎙️ | 2025-10-21 | [YourCryptoFren](./hacks-and-thefts/yourcryptofren.md)                    | $300,000        |
+| 🎙️ | 2025-10-20 | [YourCryptoFren](./hacks-and-thefts/yourcryptofren.md)                    | $300,000        |
 | 🎙️ | 2025-10-27 | [Capital DAO](./hacks-and-thefts/capital-dao.md)                          | $320,000        |
 |    | **2025**   | **TOTAL**                                                                 | **$4,354,920**  |
 |    |            |                                                                           |                 |
 | 🎙️ | 2024-01-22 | [ConcentricFi](./hacks-and-thefts/concentricfi.md)                        | $1,720,000      |
-| 🎙️ | 2024-01-25 | [Wall Street Memes](./hacks-and-thefts/wsm.md)                            | $2,500,000      |
+| 🎙️ | 2024-01-25 | [Wall Street Memes](./hacks-and-thefts/wsm.md)                            | $3,580,000      |
 | 🎙️ | 2024-02-01 | [Linkedin Job Dev Scam](./hacks-and-thefts/linkedin_dev_job_scam.md)      | $200,000        |
 | 🎙️ | 2024-02-27 | [Serenity Shield](./hacks-and-thefts/serenity_shield.md)                  | $586,000        |
 | 🎙️ | 2024-02-28 | [Braintrust Job Dev Scam](./hacks-and-thefts/braintrust_job_dev_scam.md)  | $100,000        |
@@ -834,11 +834,10 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🎙️ | 2024-03-16 | [Wilder World](./hacks-and-thefts/wilder_world.md)                        | $2,314,583      |
 | 🎙️ | 2024-04-02 | [Unknown Apr Victim](./hacks-and-thefts/april-2024-ci.md)                 | $815,000        |
 | 🎙️ | 2024-04-11 | [Endblock](./hacks-and-thefts/endblock.md)                                | $72,000         |
-| 🎙️ | 2024-05-06 | [Genius / GNUS Token](./hacks-and-thefts/genius_ventures.md)              | $1,262,630      |
+| 🎙️ | 2024-05-05 | [Genius / GNUS Token](./hacks-and-thefts/genius_ventures.md)              | $1,262,630      |
 | 🎙️ | 2024-05-22 | [Exclusible Penthouse](./hacks-and-thefts/exclusible-penthouse.md)        | $820,000        |
-| 🎙️ | 2024-05-28 | [HYVE](./hacks-and-thefts/hyve.md)                                        | $100,000        |
+| 🎙️ | 2024-05-29 | [HYVE](./hacks-and-thefts/hyve.md)                                        | $100,000        |
 | 🎙️ | 2024-05-29 | [SpaceCatch](./hacks-and-thefts/spacecatch.md)                            | $200,000        |
-| 🎙️ | 2024-08-07 | [Bitgert / BRISE](./hacks-and-thefts/bitgert.md)                          | $437,000        |
 | 🎙️ | 2024-08-07 | [Nexera](./hacks-and-thefts/nexera.md)                                    | $1,900,000      |
 | 🎙️ | 2024-09-13 | [HODL Token](./hacks-and-thefts/hodl-token.md)                            | $160,000        |
 | 🎙️ | 2024-09-19 | [NiiFi](./hacks-and-thefts/NiiFi.md)                                      | $Unknown        |
@@ -846,17 +845,18 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🎙️ | 2024-10-18 | [Tapioca](./hacks-and-thefts/tapioca.md)                                  | $4,700,000      |
 | 🎙️ | 2024-10-30 | [Bitbucket Dev Scam](./hacks-and-thefts/gglab-mvp.md)                     | $Unknown        |
 | 🎙️ | 2024-10-31 | [Scallop](./hacks-and-thefts/scallop.md)                                  | $165,000        |
-| 🎙️ | 2024-11-15 | [Nov 15 Contagious Interview](./hacks-and-thefts/nov-15-2024-ci-theft.md) | $Unknown        |
+| 🎙️ | 2024-11-15 | [Nov 15 Contagious Interview](./hacks-and-thefts/nov-15-2024-ci-theft.md) | $42,000         |
 | 🎙️ | 2024-12-05 | [Fake UltraX Dex Job Scam](./hacks-and-thefts/ultrax-dex.md)              | $110,000        |
 | 🎙️ | 2024-12-12 | [Willo Campaign](./hacks-and-thefts/willo.md)                             | $64,020         |
-|    | **2024**   | **TOTAL**                                                                 | **$18,988,633** |
+|    | **2024**   | **TOTAL**                                                                 | **$19,673,633** |
 |    |            |                                                                           |                 |
-| 🎙️ | 2023-08-17 | [SPooCK](./hacks-and-thefts/spoock.md)                                    | $38,032         |
+| 🎙️ | 2023-08-07 | [Bitgert / BRISE](./hacks-and-thefts/bitgert.md)                          | $437,518        |
+| 🎙️ | 2023-08-17 | [SPooCK](./hacks-and-thefts/spoock.md)                                    | $38,362         |
 | 🎙️ | 2023-11-10 | [Waygate](./hacks-and-thefts/waygate.md)                                  | $200,000        |
 | 🎙️ | 2023-11-14 | [UnoRe DAO](./hacks-and-thefts/unoredao.md)                               | $219,000        |
 | 🎙️ | 2023-12-12 | [OKX Dex](./hacks-and-thefts/okx_dex.md)                                  | $2,390,976      |
 | 🎙️ | 2023-12-28 | [Upwork Developer Jobs Scams](./hacks-and-thefts/upwork_job_scams.md)     | $550            |
-|    | **2023**   | **TOTAL**                                                                 | **$2,848,558**  |
+|    | **2023**   | **TOTAL**                                                                 | **$3,286,406**  |
 
 
 

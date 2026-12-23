@@ -4,7 +4,7 @@ Date:: 2024-07-01
 
 Time::  10:23 (TRON), 10:24 UTC (ETH), 10:30 UTC (BTC)
 
-Amount Stolen: $13,500,000
+Amount Stolen:: $13,500,000
 
 Tags:: 👛 TraderTraitor
 

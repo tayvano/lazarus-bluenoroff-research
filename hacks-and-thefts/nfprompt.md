@@ -2,7 +2,7 @@
 
 Date:: 2024-03-13
 
-Amount Stolen:: $17,000,000
+Amount Stolen:: $10,400,000
 
 Tags:: 🔑
 

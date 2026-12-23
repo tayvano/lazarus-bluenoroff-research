@@ -2,6 +2,8 @@
 
 Date:: March 26th, 2024
 
+Amount Stolen:: $62,500,000
+
 Tags:: 💼 IT Workers
 
 ---

@@ -6,7 +6,7 @@ Time:: 17:14–19:51 UTC (Tuesday)
 
 Time:: 02:14–04:51 KST (Wednesday)
 
-Amount Stolen: $27,000,000
+Amount Stolen:: $27,000,000
 
 Tags:: 👛
 

@@ -2,7 +2,7 @@
 
 Date:: October 11, 2022
 
-Amount Stolen: $616,000
+Amount Stolen:: $616,000
 
 
 
