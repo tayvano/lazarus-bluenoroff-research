@@ -122,8 +122,17 @@ Yours,
 
 ORO
 
+- Lure matches what the FBI calls "FaceStealer" (Sapphire Sleet / UNC1069 / BlueNoroff). The FBI doesn't name this incident.
+
+- [Source: FBI](https://www.ic3.gov/CSA/2026/261112.pdf), 2026-11-12
+
+
 
 ## Further Reading
+
+- https://www.ic3.gov/CSA/2026/261112.pdf
+
+- https://www.justice.gov/usao-cdca/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency
 
 - https://x.com/oroagents/status/2079371018880041257
 

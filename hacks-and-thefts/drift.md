@@ -11,6 +11,14 @@ Tags:: 🍎
 
 ---
 
+# Attribution Note
+
+- SEAL + Tay + Elliptic attribute as Applejeus / UNC4736 due to direct onchain connections to [Radiant](./radiant.md)
+
+- Mandiant attributes as UNC6862 which appears to be a new cluster thats only mentioned by Drift (as of Dec 2026)
+
+
+# Onchain
 
 ## Addresses - Signers
 
@@ -366,6 +374,7 @@ then launderer transferred funds to an eth address via @wormhole which was funde
 - https://x.com/tanuki42_/status/1905256574773321913
 - https://x.com/TheSoftwareJedi/status/2039464884371652852
 - https://x.com/trentdotsol/status/2039573012069150992
+- https://www.drift.trade/updates/drift-recovery-update-june-3-2026
 
 
 
