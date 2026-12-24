@@ -4,7 +4,7 @@ Date:: 2024-05-31
 
 Amount Stolen:: $305,000,000 (4,502.9 BTC)
 
-Tags:: 👛 Trader Traitor
+Tags:: 👛 TraderTraitor
 
 ---
 
@@ -40,7 +40,7 @@ The weirdest thing that points to maybe not your classic key / system compromise
 
 ### Looking at the theft txn and prior transactions:
 
-- That big April 4, 2024 txn was probably the transfer that gave the attacker an idea of what the balance was on the wallet. 
+- That big 2024-04-04 txn was probably the transfer that gave the attacker an idea of what the balance was on the wallet. 
 
 - The theft transaction could’ve been pre-constructed based on the assumption that the wallet balance would be at least 4500 BTC and each input could be as much as 500 BTC.
 

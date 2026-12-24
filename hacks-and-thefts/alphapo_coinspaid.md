@@ -1,8 +1,8 @@
 # Alphapo + Coinspaid
 
-Date:: July 22nd, 2023
+Date:: 2023-07-22
 
-Amount Stolen:: $37,000,000 from Coinspaid, $60,000,000 from Alphapo?
+Amount Stolen:: $37,000,000 (Coinspaid) + $60,000,000 (Alphapo, unconfirmed)
 
 Tags:: 👛
 

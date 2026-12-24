@@ -1,10 +1,10 @@
 # Binance
 
-Amount Stolen:: $6,360,000,000
-
 Date:: 2026-10-29
 
 Time:: 20:05 (EVM 20:20)
+
+Amount Stolen:: $6,360,000,000
 
 ---
 

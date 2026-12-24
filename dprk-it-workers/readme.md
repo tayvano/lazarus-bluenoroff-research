@@ -1302,7 +1302,7 @@
 
 #### Jikun Liao - The OG
 
-- MetaPlay (Jan 11, 2022), Gameswap, Obytes, Iotex.io
+- MetaPlay (2022-01-11), Gameswap, Obytes, Iotex.io
 
 - "We have filed cybercrime report in the US and working on private investigation to see if we can recover the money from the dev @altp! - Jikun Liao"
 
@@ -4742,97 +4742,97 @@ Chiko Nakamura
 
 #### Addresses in the Forfeiture Action
 
-- 0x21a2cf2b1e84d9e9a38389f797f6087d94ed3d86 - Seized Jun 08 2022 (22-sz-13) halfmooneye.eth  
+- 0x21a2cf2b1e84d9e9a38389f797f6087d94ed3d86 - Seized 2022-06-08 (22-sz-13) halfmooneye.eth  
 
-- 0xa184f953376a3c76a72a37849591ac6d8e148083 - Seized Jun 08 2022 (22-sz-13)  
+- 0xa184f953376a3c76a72a37849591ac6d8e148083 - Seized 2022-06-08 (22-sz-13)  
 
-- 0xf7bc1f442d436afe5754b565bff030c281c9aa90 - Seized Jun 08 2022 (22-sz-13) vhurryharry.eth  
+- 0xf7bc1f442d436afe5754b565bff030c281c9aa90 - Seized 2022-06-08 (22-sz-13) vhurryharry.eth  
 
-- 0x7492fbbb52e58a0c3e1315f9b77a6b24e6414835 - Seized Jun 08 2022 (22-sz-13)  
+- 0x7492fbbb52e58a0c3e1315f9b77a6b24e6414835 - Seized 2022-06-08 (22-sz-13)  
 
-- 0x44a9dac239201def01b55dc8122ce1dc8bd55c72 - Seized Jun 08 2022 (22-sz-13) injoker.eth  
+- 0x44a9dac239201def01b55dc8122ce1dc8bd55c72 - Seized 2022-06-08 (22-sz-13) injoker.eth  
 
-- 0x864c8ef839dd3859820bc6bce450aee43f938178 - Seized Jun 08 2022 (22-sz-13)  
+- 0x864c8ef839dd3859820bc6bce450aee43f938178 - Seized 2022-06-08 (22-sz-13)  
 
-- 0xf17cd87f477ace0bbb6fe452bb50619c42ab4d97 - Seized Jun 08 2022 (22-sz-13) arthlino  
+- 0xf17cd87f477ace0bbb6fe452bb50619c42ab4d97 - Seized 2022-06-08 (22-sz-13) arthlino  
 
-- 0x3709d736f2615ae8e2f429e63aa3e1494b353d94 - Seized Jun 08 2022 (22-sz-13) animealine  
+- 0x3709d736f2615ae8e2f429e63aa3e1494b353d94 - Seized 2022-06-08 (22-sz-13) animealine  
 
-- 0xa7d2cf62487aa87ddba211d1e8dc7259be2a9a70 - Seized Mar 28 2022 (22-sz-6)  
+- 0xa7d2cf62487aa87ddba211d1e8dc7259be2a9a70 - Seized 2022-03-28 (22-sz-6)  
 
-- 0x95d179fb2f017faadd0013f730d949ac0ac739b6 - Seized Mar 28 2022 (22-sz-6)  
+- 0x95d179fb2f017faadd0013f730d949ac0ac739b6 - Seized 2022-03-28 (22-sz-6)  
 
-- 0xfce7c3c7717f93389577972485142e928f231dad - Seized Mar 28 2022 (22-sz-6) 
+- 0xfce7c3c7717f93389577972485142e928f231dad - Seized 2022-03-28 (22-sz-6) 
 
-- 0xf3F2e9391b440526D538E904C0252421eeB4B61C - Seized Mar 28 2022 (22-sz-6) 0xninjadev.eth   
+- 0xf3F2e9391b440526D538E904C0252421eeB4B61C - Seized 2022-03-28 (22-sz-6) 0xninjadev.eth   
 
-- 0x7066d17c140a64e770c7286def08c611a9cc78d4 - Seized Mar 28 2022 (22-sz-6)  
+- 0x7066d17c140a64e770c7286def08c611a9cc78d4 - Seized 2022-03-28 (22-sz-6)  
 
-- 0x50e7f5d0f2ba91e002c7094d844d3a8ff187e204 - Seized Mar 28 2022 (22-sz-6) elonamusk  
+- 0x50e7f5d0f2ba91e002c7094d844d3a8ff187e204 - Seized 2022-03-28 (22-sz-6) elonamusk  
 
-- 0x3269c4c05356e511bc447da5c722e63f682243c9 - Seized Mar 28 2022 (22-sz-6) sl4rk.eth  
+- 0x3269c4c05356e511bc447da5c722e63f682243c9 - Seized 2022-03-28 (22-sz-6) sl4rk.eth  
 
-- 0x53c64ec686f8235954d1df08cd975c337a8f24b2 - Seized Mar 28 2022 (22-sz-6)  
+- 0x53c64ec686f8235954d1df08cd975c337a8f24b2 - Seized 2022-03-28 (22-sz-6)  
 
-- 0xfe035df35c6fe5578ede6267883638db7634de82 - Seized Mar 28 2022 (22-sz-6) zdao1.eth  
+- 0xfe035df35c6fe5578ede6267883638db7634de82 - Seized 2022-03-28 (22-sz-6) zdao1.eth  
 
-- 0x67624c4c72b8989143510f9ac09a58007bf79676 - Seized Mar 28 2022 (22-sz-6)  
+- 0x67624c4c72b8989143510f9ac09a58007bf79676 - Seized 2022-03-28 (22-sz-6)  
 
-- 0xdd344126c52478e8e1e7aad583e2332567afd730 - Seized Mar 28 2022 (22-sz-6)  
+- 0xdd344126c52478e8e1e7aad583e2332567afd730 - Seized 2022-03-28 (22-sz-6)  
 
-- 0x6c90b98b8c5c41d615300b9ed774f85b29078ca2 - Seized Mar 28 2022 (22-sz-6) ifeel.eth, Kuma Inu Airdrop Receiver 
+- 0x6c90b98b8c5c41d615300b9ed774f85b29078ca2 - Seized 2022-03-28 (22-sz-6) ifeel.eth, Kuma Inu Airdrop Receiver 
 
-- 0xa6ee3542b6ab3115be7e6445268161e0293ed7cf - Seized Mar 28 2022 (22-sz-6) Kuma Inu Airdrop Receiver 
+- 0xa6ee3542b6ab3115be7e6445268161e0293ed7cf - Seized 2022-03-28 (22-sz-6) Kuma Inu Airdrop Receiver 
 
-- 0xb6bb7be73d453ed6d1141a08e444dac1356f0766 - Seized Mar 28 2022 (22-sz-6) Kuma Inu Airdrop Receiver 
+- 0xb6bb7be73d453ed6d1141a08e444dac1356f0766 - Seized 2022-03-28 (22-sz-6) Kuma Inu Airdrop Receiver 
 
-- 0xb41d7de2af854c17965c277feb5b55ecc596ccd8 - Seized Mar 28 2022 (22-sz-6) Kuma Inu Airdrop Receiver, Sends to Gate 0x90ba7da18600639e5ef6ac9679eb824bb2f73782
+- 0xb41d7de2af854c17965c277feb5b55ecc596ccd8 - Seized 2022-03-28 (22-sz-6) Kuma Inu Airdrop Receiver, Sends to Gate 0x90ba7da18600639e5ef6ac9679eb824bb2f73782
 
-- 0x0a9afe0b6e04fd212ad7547e9798e0a7ca2ee370 - Seized Mar 28 2022 (22-sz-6) Kuma Inu Airdrop Receiver   
+- 0x0a9afe0b6e04fd212ad7547e9798e0a7ca2ee370 - Seized 2022-03-28 (22-sz-6) Kuma Inu Airdrop Receiver   
 
-- 0x1690c80f392a8ba83e2f755b1e53dd4503738698 - Seized Mar 28 2022 (22-sz-6) dontsmile.eth, Kuma Inu Airdrop Receiver   
+- 0x1690c80f392a8ba83e2f755b1e53dd4503738698 - Seized 2022-03-28 (22-sz-6) dontsmile.eth, Kuma Inu Airdrop Receiver   
 
-- 0x5a297599c4bd1c3ef00b277f8a7369cb5b9bd157 - Seized Mar 28 2022 (22-sz-6) Kuma, Bone
+- 0x5a297599c4bd1c3ef00b277f8a7369cb5b9bd157 - Seized 2022-03-28 (22-sz-6) Kuma, Bone
 
-- 0x6a643519520b875bd9ce7e882c218a6e38d8dc41 - Seized Mar 28 2022 (22-sz-6) 0xJun, jun.eth  
+- 0x6a643519520b875bd9ce7e882c218a6e38d8dc41 - Seized 2022-03-28 (22-sz-6) 0xJun, jun.eth  
 
-- 0x294662cca316061a5942c7be3191b96318606781 - Seized Mar 28 2022 (22-sz-6)  
+- 0x294662cca316061a5942c7be3191b96318606781 - Seized 2022-03-28 (22-sz-6)  
 
-- 0xd4004f07d7b746103f2d9b4e5b5a540864526bec - Seized Mar 28 2022 (22-sz-6) 0xcno.eth, Kuma Inu Airdrop Receiver 
+- 0xd4004f07d7b746103f2d9b4e5b5a540864526bec - Seized 2022-03-28 (22-sz-6) 0xcno.eth, Kuma Inu Airdrop Receiver 
 
-- 0xa09a934BA4440CFCbD0C2937a263351926919565 - Seized Mar 28 2022 (22-sz-6) 
+- 0xa09a934BA4440CFCbD0C2937a263351926919565 - Seized 2022-03-28 (22-sz-6) 
 
-- bc1qrzxvnl8lr4te4hgmz2e0nn97ypq2nyvvev2ges - Seized Mar 28 2022 (22-sz-6) 
+- bc1qrzxvnl8lr4te4hgmz2e0nn97ypq2nyvvev2ges - Seized 2022-03-28 (22-sz-6) 
 
-- LKm8pewKd68MN9Rk6mAeNqSNFovvsLtCz8 - Seized Mar 28 2022 (22-sz-6) 
+- LKm8pewKd68MN9Rk6mAeNqSNFovvsLtCz8 - Seized 2022-03-28 (22-sz-6) 
 
-- 0x81c4d8816b29147c542dDE87485608204690Acf2 - Frozen Tether Aug 30 2022 (22-sz-19) 
+- 0x81c4d8816b29147c542dDE87485608204690Acf2 - Frozen Tether 2022-08-30 (22-sz-19) 
 
-- 0x815F335f976301f496167bfeF237f0622F92ac38 - Frozen Tether Aug 30 2022 Seized (22-sz-19) 
+- 0x815F335f976301f496167bfeF237f0622F92ac38 - Frozen Tether 2022-08-30 Seized (22-sz-19) 
 
 - 0x511b9ed0b7ef9dfad519f398fdfbdf6af8356780 - Lu Huaying (OTC 1) 
 
 - 0x2ad9790b5116ce19b9cc59C7982A64dF0FeA84bc - OTC 2  
 
-- 0x4F47Bc496083C727c5fbe3CE9CDf2B0f6496270c - Hyon Sop Sim, Frozen Tether Mar 6 2023  
+- 0x4F47Bc496083C727c5fbe3CE9CDf2B0f6496270c - Hyon Sop Sim, Frozen Tether 2023-03-06  
 
-- 0xb389b4b4a8a6e267ca0712321cdca5c856ef8a72 - Hyon Sop Sim, Frozen Tether Mar 6 2023 
+- 0xb389b4b4a8a6e267ca0712321cdca5c856ef8a72 - Hyon Sop Sim, Frozen Tether 2023-03-06 
 
-- 0x5707aa6944e357cea1a25ff991fb3a2e60268ab5 - Hyon Sop Sim, Frozen Tether Mar 6 2023 
+- 0x5707aa6944e357cea1a25ff991fb3a2e60268ab5 - Hyon Sop Sim, Frozen Tether 2023-03-06 
 
-- 0x15824de78A61a8B493CCd8A48e58463536B17028 - Frozen Tether Mar 31 2023, Consolidation  
+- 0x15824de78A61a8B493CCd8A48e58463536B17028 - Frozen Tether 2023-03-31, Consolidation  
 
-- 0x6E2F0deAB1C358547b353342524489e32640D530 - Frozen Tether Mar 31 2023, Consolidation  
+- 0x6E2F0deAB1C358547b353342524489e32640D530 - Frozen Tether 2023-03-31, Consolidation  
 
-- 0x3E24F610639e105173003EF1c47dC4DbAa33f8D7 - Frozen Tether Mar 31 2023, Consolidation  
+- 0x3E24F610639e105173003EF1c47dC4DbAa33f8D7 - Frozen Tether 2023-03-31, Consolidation  
 
-- 0x1c097e02bCd6cD69946663ace4bc0B115e256bAc - Frozen Tether Mar 31 2023, Consolidation  
+- 0x1c097e02bCd6cD69946663ace4bc0B115e256bAc - Frozen Tether 2023-03-31, Consolidation  
 
 ## Additional Information / Research
 
-- 0xdc421b1ee121dd8cc7f3a4fab9d1a4d000a5d67c - Govt Controlled Mar 28 2022
+- 0xdc421b1ee121dd8cc7f3a4fab9d1a4d000a5d67c - Govt Controlled 2022-03-28
 
-- 0x8e21b2bdcf4e6ac7fc5a3679b27fe6903b8dca04 - Govt Controlled Jun 08 2022
+- 0x8e21b2bdcf4e6ac7fc5a3679b27fe6903b8dca04 - Govt Controlled 2022-06-08
 
 - 0xeabeb8d76e27248ec35333badaad9219d8f57973 - Ikeda Okura Payroll Address (FAVRR)
 
@@ -5114,7 +5114,7 @@ Chiko Nakamura
 
 
 
-# August 27 2025 Sanctions
+# 2025-08-27 Sanctions
 
 https://home.treasury.gov/news/press-releases/sb0230
 

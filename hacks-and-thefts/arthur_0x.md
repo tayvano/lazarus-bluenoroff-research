@@ -4,7 +4,7 @@ Date:: 2022-03-22
 
 Amount Stolen:: $1,700,000
 
-Laundered Via:: Tornado Cash - 2022-03-24 - 5x100 8x10 8x1 
+Laundered Via:: Tornado Cash - 2022-03-24 - 5x100 8x10 8x1
 
 Tags:: 🔑 (Protected)
 

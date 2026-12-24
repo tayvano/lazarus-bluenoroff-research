@@ -1,8 +1,8 @@
 # Swamp
 
-Amount Stolen:: $490,000
+Date:: 2024-05-22
 
-Date:: May 22, 2024
+Amount Stolen:: $490,000
 
 ---
 

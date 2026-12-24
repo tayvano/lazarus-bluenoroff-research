@@ -1,6 +1,6 @@
 # 2017 Cryptojacking Incidents
 
-Date:: July 15, 2017
+Date:: 2017-07-15
 
 Tags:: Andariel
 

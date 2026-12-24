@@ -1,6 +1,6 @@
 # Qubit Finance
 
-Date:: Janauary 27, 2022
+Date:: 2022-01-27
 
 Amount Stolen:: $80,000,000
 

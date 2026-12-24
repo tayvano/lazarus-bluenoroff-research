@@ -1,6 +1,6 @@
 # Malicious Blackbaud Moon Monkey Repo
 
-Date:: July 23, 2025
+Date:: 2025-07-23
 
 Amount Stolen:: $120,000
 

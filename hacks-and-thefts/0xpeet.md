@@ -2,7 +2,7 @@
 
 Date:: 2025-02-18
 
-Amount Stolen:: 1,334,230
+Amount Stolen:: $1,334,230
 
 Tags:: 🔑 XMR
 

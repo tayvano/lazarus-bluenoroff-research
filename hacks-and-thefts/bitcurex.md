@@ -1,6 +1,6 @@
 # Bitcurex
 
-Date:: October 13, 2016
+Date:: 2016-10-13
 
 Amount Stolen:: $1,500,000 (2405.37 BTC)
 

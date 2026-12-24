@@ -4,7 +4,7 @@ Date:: 2024-01-15
 
 Amount Stolen:: $2,700,000
 
-Tags: Unknown, DPRK IT Workers?
+Tags:: ❓ IT Workers
 
 
 ---
@@ -96,10 +96,10 @@ Tags: Unknown, DPRK IT Workers?
 - 0xcfe4b727ec0fd00a5b38c792780fd2375005c951 - MATIC
 - 0xe73e83163d6722a0e9637c321daf0124631d72ce - MATIC
 - 0x0b8b53e39d0fe509da4ec3fb29a118137f51745f - Hector Network Incident
-- 0x0c1c649d08f854116a9c312e22faf15699544d21 - ETH, Dormant July 31 2024
-- 0x9acbd465a0601d23c55bc1aa729ca4529d8ecf07 - ETH, Dormant July 31 2024
-- 0xa86025ef7155767b6a854bdc77d499de7abe62ef - ETH, Dormant July 31 2024
-- 0xbd0e12d458dbd4a34bac71502519ee27d46f1708 - ETH, Dormant July 30 2024
+- 0x0c1c649d08f854116a9c312e22faf15699544d21 - ETH, Dormant 2024-07-31
+- 0x9acbd465a0601d23c55bc1aa729ca4529d8ecf07 - ETH, Dormant 2024-07-31
+- 0xa86025ef7155767b6a854bdc77d499de7abe62ef - ETH, Dormant 2024-07-31
+- 0xbd0e12d458dbd4a34bac71502519ee27d46f1708 - ETH, Dormant 2024-07-30
 
 
 

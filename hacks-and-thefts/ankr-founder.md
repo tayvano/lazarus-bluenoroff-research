@@ -30,17 +30,17 @@ Amount Stolen:: $555,000 (167 ETH)
 
 
 
-# January 27, 2022
+# 2022-01-27
 
 - Receives from fantomecosystem.eth https://etherscan.io/tx/0xdd090c865d036ee42e7151b66bb30425392a8f6b8848081645b43bfff17f70da
 
 - 0x9c1b3c73f0113ebffeb3c7f18429bee66232a059 - Victim
 
-- 0x95a94af4418a23b06f029af55e7c2fb06b9a2ad7 - Theft - Also receives from Jan 15 2022
+- 0x95a94af4418a23b06f029af55e7c2fb06b9a2ad7 - Theft - Also receives from 2022-01-15
 
 - 0xbc18578cb9dceab30f75d4e9d1a25d776f346c7f - Theft - 521 ETH - Sends 7x100 to Tornado Cash
 
-- 0xa1ae8d19cc6adc3b0bc701013cdc459b8831ba27 - Dust Collector (Was used in Jan 15 2022 Theft. Also sends to Dust Collector)
+- 0xa1ae8d19cc6adc3b0bc701013cdc459b8831ba27 - Dust Collector (Was used in 2022-01-15 Theft. Also sends to Dust Collector)
 
 - 0x0b43e585894afdd781eb7216fea510c2f9a096ea - Fantom Dust Collector
 

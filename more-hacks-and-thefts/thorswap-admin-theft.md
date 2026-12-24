@@ -1,6 +1,6 @@
 # Thorswap Admin Theft
 
-Tags:: 💼 DPRK IT?
+Tags:: 💼 IT Workers?
 
 ---
 

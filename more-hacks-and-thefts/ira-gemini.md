@@ -1,6 +1,6 @@
 # IRA/Gemini Hack
 
-Date:: February 8, 2022
+Date:: 2022-02-08
 
 Amount Stolen:: $16,500,000 (5097 ETH)
 

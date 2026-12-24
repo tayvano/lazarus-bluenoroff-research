@@ -2,7 +2,7 @@
 
 Date:: 2024-05-15
 
-Time:: 
+Time::
 
 Amount Stolen:: $27,400,000
 
@@ -296,8 +296,8 @@ The exploiter had also tried, and failed, to steal assets notionally worth aroun
 #### July 2024: Paying for something via Bybit, WazirX, Coingate, Cryptomus
 
 #### 2024-06-03: sends to 0x5b70ef457f1ffcd5b1c9566725f23c23cb8c4ced
-- 0x5b70ef457f1ffcd5b1c9566725f23c23cb8c4ced receives dust from 0x3b7c7f075c597ad2aa763526b32fbc285432dd73 on June 27 2024
-- 0x3b7c7f075c597ad2aa763526b32fbc285432dd73 received launderd STX from Bitget on June 17 2024
+- 0x5b70ef457f1ffcd5b1c9566725f23c23cb8c4ced receives dust from 0x3b7c7f075c597ad2aa763526b32fbc285432dd73 on 2024-06-27
+- 0x3b7c7f075c597ad2aa763526b32fbc285432dd73 received launderd STX from Bitget on 2024-06-17
 - 0x3b7c7f075c597ad2aa763526b32fbc285432dd73 also sends to 0x4927f5848a85738210f08262fd04e568e0a34fab, which is another peronsal wallet 
 - 0xc51d1237dc91f4d844d69b80e1ed52a2612f3e05 sends to 0x4927f5848a85738210f08262fd04e568e0a34fab
 - 0x76b30d808e98ab6f896c449d1a8f677231d40f0c sends to 0x4927f5848a85738210f08262fd04e568e0a34fab

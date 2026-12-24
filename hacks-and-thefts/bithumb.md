@@ -4,19 +4,19 @@ Tags:: "Inside Job", South Korea, CEX Hack, Spear-Phishing
 
 The best I have ever been able to parse out, the four separate hacks are as follows:
 
-- February 7th, 2017: ~$7 million or more. Or maybe 30k PII records - Attributed to DPRK in 2023 UN Report
+- 2017-02-07: ~$7 million or more. Or maybe 30k PII records - Attributed to DPRK in 2023 UN Report
 
-- June 29th, 2017: ~$7 million or more. Or maybe 30k PII records - Attributed to DPRK in 2023 UN Report
+- 2017-06-29: ~$7 million or more. Or maybe 30k PII records - Attributed to DPRK in 2023 UN Report
 
 - December 2017: the South Korean government attributed the attack(s) to DPRK. 
 
-- January 16th, 2018: Recorded Future, a security firm known for analyzing state-sponsored attacks, attributed the attack to the Lazarus Group 
+- 2018-01-16: Recorded Future, a security firm known for analyzing state-sponsored attacks, attributed the attack to the Lazarus Group 
 
-- June 19th, 2018 - $31 million - ~2000 BTC - goes to YoBit
+- 2018-06-19 - $31 million - ~2000 BTC - goes to YoBit
 
 - "The proceeds of the third attack on Bithumb in June 2018 were transferred through YoBit. 36 By August 2018, less than two months after the attack, the funds were sent to YoBit in a complex series of hundreds of transactions with the aim of converting and cashing out the entirety of the stolen cryptocurrency (as opposed to spending the acquired cryptocurrency directly on goods and services). The above-mentioned cases show a clear evolution from the earlier Democratic People’s Republic of Korea cyberattack on the customers of a Republic of Korea online shopping mall, Interpark, which was designed to generate foreign currency."
 
-- March 29th, 2019 - $20 million
+- 2019-03-29 - $20 million
 
 
 ---
@@ -38,15 +38,15 @@ The [UN Security Council's 2019 Midterm Report](../pdfs/2019-08-30_UN-Security-C
 
 | Date      | Incident   | Details                                                                                                                                                                                                                                                                                                                                                                                        |
 | --------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Feb 2017  | Bithumb #1 | Theft of $7M USD in first attack on Bithumb                                                                                                                                                                                                                                                                                                                                                    |
-| Jul 2017  | Bithumb #2 | Reported theft of more than $7M USD in second attack on Bithumb including: 870,000 USD in Bitcoin and [$7M USD in Bitcoin and Ethereum](https://coindesk.com/report-north-korea-targets-south-koreas-bitcoin-exchanges-cyber-attacks). [National Intelligence Services attributed to the DPRK.](https://coindesk.com/police-confirm-north-korean-connection-bitcoin-exchange-phishing) |
-| June 2018 | Bithumb #3 | Third attack on Bithumb. Bithumb announced in a since deleted tweet that hackers stole approximately $31 million. Proceeds were laundered through a separate crypto-currency exchange called YoBit.                                                                                                                                                                                            |
-| Mar 2019  | Bithumb #4 | Reported theft of 20M USD in fourth attack on Bithumb (3M EOS and 20 million Ripple coins stolen worth $13.4M USD and 6M USD, respectively)                                                                                                                                                                                                                                                    |
+| 2017-02   | Bithumb #1 | Theft of $7M USD in first attack on Bithumb                                                                                                                                                                                                                                                                                                                                                    |
+| 2017-07   | Bithumb #2 | Reported theft of more than $7M USD in second attack on Bithumb including: 870,000 USD in Bitcoin and [$7M USD in Bitcoin and Ethereum](https://coindesk.com/report-north-korea-targets-south-koreas-bitcoin-exchanges-cyber-attacks). [National Intelligence Services attributed to the DPRK.](https://coindesk.com/police-confirm-north-korean-connection-bitcoin-exchange-phishing) |
+| 2018-06   | Bithumb #3 | Third attack on Bithumb. Bithumb announced in a since deleted tweet that hackers stole approximately $31 million. Proceeds were laundered through a separate crypto-currency exchange called YoBit.                                                                                                                                                                                            |
+| 2019-03   | Bithumb #4 | Reported theft of 20M USD in fourth attack on Bithumb (3M EOS and 20 million Ripple coins stolen worth $13.4M USD and 6M USD, respectively)                                                                                                                                                                                                                                                    |
 
 
 
 
-# June 19th, 2018 - Bithumb CEX Hack - $31m
+# 2018-06-19 - Bithumb CEX Hack - $31m
 
 Laundered Via:: YoBit
 
@@ -106,9 +106,9 @@ https://news.bitcoin.com/north-korean-hackers-threatened-bithumb-16m-ransom-amid
 
 
 
-# March 29th, 2019 - Bithumb - CEX Hack - $19.4M
+# 2019-03-29 - Bithumb - CEX Hack - $19.4M
 
-Attribution:: UN Security Council 
+Attribution:: UN Security Council
 
 ## Details
 

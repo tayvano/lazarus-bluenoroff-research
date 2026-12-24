@@ -1,10 +1,10 @@
 # Bitrefill
 
-Amount Stolen:: $2,500,000
-
 Date:: 2026-03-01
 
 Time:: 06:09
+
+Amount Stolen:: $2,500,000
 
 Tags:: 🍆
 

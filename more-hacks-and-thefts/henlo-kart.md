@@ -2,9 +2,9 @@
 
 Date:: 2025-03-14
 
-Amount Stolen::
+Amount Stolen:: Unknown
 
-Tags:: 💼 DPRK IT Workers
+Tags:: 💼 IT Workers
 
 ---
 

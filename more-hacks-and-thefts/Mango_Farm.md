@@ -1,8 +1,8 @@
 # MangoFarm
 
-Date: January 6th, 2024
+Date:: 2024-01-06
 
-Amount Stolen:: $1,000,000+
+Amount Stolen:: $1,000,000 (at least)
 
 Frontend Attack / Rug Pull
 

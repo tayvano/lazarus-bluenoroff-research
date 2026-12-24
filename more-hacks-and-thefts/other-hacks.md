@@ -88,12 +88,12 @@ Well...maybe some are. 🫠
 ### 2019-Feb: Coinmama - CEX Hack - 450,000 User Emails & Passwords
 - This is a slightly less conventional hack, because instead of stealing money the hackers just stole information. Coinmama is one of the largest cryptocurrency brokers with over a million active users. There appears to have been little fallout from this hack, as Coinmama informed users rapidly once they learned that user data was being leaked on the dark web. To date, no cryptocurrency has been stolen.
 
-### 2019-May-30: Coinbase Responding to Firefox 0-days in the wild - CVE-2019–11707 & CVE-2019–11708 - HYDSEVEN
+### 2019-05-30: Coinbase Responding to Firefox 0-days in the wild - CVE-2019–11707 & CVE-2019–11708 - HYDSEVEN
 - CRYPTO-3
 - https://blog.coinbase.com/responding-to-firefox-0-days-in-the-wild-d9c85a57f15b
 - https://twitter.com/5aelo/status/1143548622530895873
 
-### 2019-Sep-28: Fusion Foundation - Private Key Compromise - $5.2M  
+### 2019-09-28: Fusion Foundation - Private Key Compromise - $5.2M  
 - The Fusion swap wallet 0x8e6bDa71f3f0F49dDD29969De79aFCFac4457379 was compromised, resulting in theft of 10 million native FSN and 3.5 million ERC20 FSN token.
 - https://fusionprotocol.medium.com/fusion-foundation-update-28-9-6479cd0a982d 
 
@@ -114,7 +114,7 @@ Well...maybe some are. 🫠
 
 ## 2020
 
-### 2020-Nov-13: Liquid DNS Hijack Data Leak - $0 
+### 2020-11-13: Liquid DNS Hijack Data Leak - $0 
 
 ## 2021
 
@@ -227,10 +227,10 @@ Well...maybe some are. 🫠
 
 ## 2022
 
-### 2022-Jan-08: LCX - $7,940,000  
+### 2022-01-08: LCX - $7,940,000  
 - https://rekt.news/lcx-rekt/
 
-### 2022-Feb-09: Dego Finance - $10,000,000
+### 2022-02-09: Dego Finance - $10,000,000
 - https://rekt.news/dego-finance-rekt/
 
 ### 2022-Mar: Pirate X Pirate - Private Key Compromised - $83k  
@@ -238,7 +238,7 @@ Well...maybe some are. 🫠
 
 ## 2023
 
-### 2023-Dec-16: NFT Trader - Reentrancy - NFTs - $3,000,000
+### 2023-12-16: NFT Trader - Reentrancy - NFTs - $3,000,000
 - https://twitter.com/zachxbt/status/1736017520769864174
 - https://twitter.com/punk9059/status/1735995998969991532
 - https://twitter.com/dingalingts/status/1735994403422928972
@@ -248,7 +248,7 @@ Users told to revoke approvals to:
 - 0x13d8faf4a690f5ae52e2d2c52938d1167057b9af
 - 0xc310e760778ecbca4c65b6c559874757a4c4ece0
 
-### 2023-Dec-17: Flooring Protocol - NFTs - $1,600,000
+### 2023-12-17: Flooring Protocol - NFTs - $1,600,000
 - Railgun Dec 17
 - https://twitter.com/0xfoobar/status/1736190355257627064
 - 0x7E5433F02F4bf07C4f2a2D341C450E07d7531428

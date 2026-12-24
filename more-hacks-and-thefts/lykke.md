@@ -4,7 +4,7 @@ Date:: 2024-06-04
 
 Amount Stolen:: $23,000,000
 
-Tags:: ❓DPRK (Unidentified) 
+Tags:: ❓ DPRK (Unidentified)
 
 ---
 

@@ -1,8 +1,8 @@
 # Bitcoin Norway (AlphaPoint)
 
-Date:: June 30th, 2019
+Date:: 2019-06-30
 
-Amount Stolen:: $500,000?
+Amount Stolen:: $500,000 (unconfirmed)
 
 Tags:: Sim Swap
 

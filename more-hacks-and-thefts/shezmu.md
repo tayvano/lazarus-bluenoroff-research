@@ -1,6 +1,6 @@
 # Shezmu
 
-Date:: September 20, 2024
+Date:: 2024-09-20
 
 Amount Stolen:: $4,900,000
 

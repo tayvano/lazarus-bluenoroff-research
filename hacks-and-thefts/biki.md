@@ -1,10 +1,10 @@
 # BiKi
 
-Date:: March 26th, 2019
-
-Amount Stolen:: $12,300,000
+Date:: 2019-03-26
 
 Time:: 00:08:23
+
+Amount Stolen:: $12,300,000
 
 Tags:: CEX Hack, Sim Swap
 

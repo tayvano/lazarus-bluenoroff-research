@@ -1,6 +1,6 @@
 # JumpCloud
 
-Date:: July 20, 2023
+Date:: 2023-07-20
 
 Attribution:: [TraderTraitor / Jade Sleet](https://github.blog/security/vulnerability-research/security-alert-social-engineering-campaign-targets-technology-industry-employees/)
 

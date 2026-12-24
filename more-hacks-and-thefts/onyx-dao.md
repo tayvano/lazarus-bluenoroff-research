@@ -2,7 +2,7 @@
 
 Date:: 2024-09-26
 
-Tags:: ❓DPRK IT Workers 
+Tags:: ❓ IT Workers
 
 ---
 

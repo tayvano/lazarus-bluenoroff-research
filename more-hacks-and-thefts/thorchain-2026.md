@@ -1,6 +1,6 @@
 # Thorchain TSS Exploit
 
-Date:: 2026-05-15 
+Date:: 2026-05-15
 
 Time:: 07:24
 
@@ -13,7 +13,7 @@ G:: 513994
 
 ## Details
 
-### Important Announcement (May 15, 2026 07:51 PDT)
+### Important Announcement (2026-05-15 07:51 PDT)
 
 - [https://x.com/THORChain/status/2055300162331742233](https://x.com/THORChain/status/2055300162331742233)
 - Trading on THORChain is currently halted after a vault was compromised. Initial indications are user funds are safe and only protocol owned funds are affected.
@@ -30,7 +30,7 @@ G:: 513994
 - We are asking all node operators to immediately review their infrastructure, hosts, key management systems, and operational security for any signs of compromise or abnormal behavior, and to report anything suspicious in Discord.
 - Node operators participating in the affected vault are requested to securely provide Bifrost logs to the dev team for analysis using 'make relay' .
 
-### THORChain incident update #1 (May 15, 2026 12:54 PDT)
+### THORChain incident update #1 (2026-05-15 12:54 PDT)
 
 - https://x.com/THORChain/status/2055376254514196749
 - THORChain contributors shared a new update in the dev discord regarding the ongoing incident.
@@ -59,7 +59,7 @@ G:: 513994
 - We will continue to provide updates as more information becomes available.
 - Finally, I want to thank the developers, node operators, security contributors, and the broader THORChain community for the enormous amount of work done today. One of THORChain’s greatest strengths has always been the community’s ability to come together under pressure, collaborate quickly, and solve difficult problems together.
 
-### THORChain incident update #2 (May 16, 2026 03:16 PDT)
+### THORChain incident update #2 (2026-05-16 03:16 PDT)
 
 - https://x.com/THORChain/status/2055593187922587697
 - We have become aware of multiple fake accounts and false information circulating regarding “refunds”, “airdrops”, compensation claims, and other alleged initiatives.
@@ -71,7 +71,7 @@ G:: 513994
 - THORChain contributors are still actively investigating the recent incident alongside THORSec and external security partners. More information will be shared as the investigation progresses.
 
 
-### THORChain incident update #3 (May 18, 2026 11:21 PDT)
+### THORChain incident update #3 (2026-05-18 11:21 PDT)
 
 - https://x.com/THORChain/status/2056439951697351150
 - The developers and THORSec teams have been hard at work throughout the weekend continuing the investigation to fully understand the events that took place, while also planning the road to recovery. It’s important to note that the investigation is still ongoing, and details may change in the coming days as we continue to gather information and adjust plans accordingly.
@@ -84,7 +84,7 @@ G:: 513994
 - We are proud of how both the developer team and community have handled this situation. Everything will get running again as soon as possible, but the process will not be rushed. THORChain has a strong roadmap ahead, and devs are excited to return their focus to continuing to push the envelope of what this project can achieve.
 
 
-### JPTHOR "True GG20 0-Day" (May 18, 2026 15:53 PDT)
+### JPTHOR "True GG20 0-Day" (2026-05-18 15:53 PDT)
 
 - https://x.com/jpthor/status/2056508607446048943
 - seems like a true GG20 0-day

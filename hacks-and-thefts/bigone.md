@@ -2,9 +2,9 @@
 
 Date:: 2025-07-15
 
-Time:: 17:14–19:51 UTC (Tuesday)
+Time:: 17:14 – 19:51 UTC (Tuesday)
 
-Time:: 02:14–04:51 KST (Wednesday)
+Time:: 02:14 – 04:51 KST (Wednesday)
 
 Amount Stolen:: $27,000,000
 

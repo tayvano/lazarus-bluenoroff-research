@@ -1,10 +1,10 @@
 # Algo Capital
 
-Date:: September 25th, 2019
+Date:: 2019-09-25
+
+Time:: 12:29 PDT
 
 Amount Stolen:: $2,000,000
-
-Time:: 12:29 p.m. PDT
 
 Tags:: Investment Fund, "Inside Job"
 

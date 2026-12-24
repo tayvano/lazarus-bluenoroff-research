@@ -1,6 +1,6 @@
 # Atomic Wallet
 
-Date:: June 3rd, 2023
+Date:: 2023-06-03
 
 Amount Stolen:: $121,000,000
 

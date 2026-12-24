@@ -1,8 +1,8 @@
 # Misc 2026 Contagious
 
-Tags:: 🎙️
-
 Amount Stolen:: $29,000
+
+Tags:: 🎙️
 
 ---
 
@@ -30,7 +30,7 @@ Amount Stolen:: $2,000
 
 # Report 2
 
-Date:: 2026-01-11 thru 2026-02-04
+Date:: 2026-01-11 – 2026-02-04
 
 Amount Stolen:: $10,000
 

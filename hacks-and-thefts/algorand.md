@@ -1,6 +1,6 @@
 # Algorand Hack
 
-Date:: October 11, 2022
+Date:: 2022-10-11
 
 Amount Stolen:: $616,000
 

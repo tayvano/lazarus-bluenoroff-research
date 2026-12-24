@@ -1,10 +1,10 @@
 # Advcash
 
+Date:: 2020-12-16
+
 Amount Stolen:: $14,000,000
 
-Date:: December 16th, 2020
-
-Laundered:: July 2021, May 2022
+Laundered:: 2021-07, 2022-05
 
 Tags:: 🍎 Applejeus
 

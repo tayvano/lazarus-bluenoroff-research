@@ -1,6 +1,6 @@
 # Bondly Finance
 
-Date:: July 14th, 2021
+Date:: 2021-07-14
 
 Amount Stolen:: $5,900,000
 

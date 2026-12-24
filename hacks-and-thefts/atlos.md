@@ -1,6 +1,6 @@
 # Atlos
 
-Date:: April 14th, 2025
+Date:: 2025-04-14
 
 Amount Stolen:: $10,000
 

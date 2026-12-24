@@ -2,13 +2,13 @@
 
 Date:: 2018-07-09
 
-Amount Stolen:: $23,500,000 (24,984 ETH + 229,356,645 NPXS + 3,200,000 BNT)
-
-Tags:: BNT, ETH, NPXS, Switzerland, Private Key Compromise, Admin Key Compromise
-
 Time:: 00:00 UTC
 
+Amount Stolen:: $23,500,000 (24,984 ETH + 229,356,645 NPXS + 3,200,000 BNT)
+
 Laundered Via:: Changelly
+
+Tags:: BNT, ETH, NPXS, Switzerland, Private Key Compromise, Admin Key Compromise
 
 
 ---

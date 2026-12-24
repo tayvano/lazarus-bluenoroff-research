@@ -148,7 +148,6 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 | 🔑 | 2025-06-26 | [June 26 2025 Theft](./hacks-and-thefts/2025-06-26_unknown.md)                                   | $1,316,809         |
 | 🎙️ | 2025-06-27 | [Noya AI](./hacks-and-thefts/noya-ai.md)                                                         | $236,000           |
 | 🍆 | 2025-06-29 | [VALR API Key Trade Extraction](./hacks-and-thefts/valr.md)                                      | $100,000           |
-| 🔑 | 2025-06-30 | [June 30 2025 Theft](./hacks-and-thefts/2025-06-30_swarm.md)                                     | $1,277,499         |
 | 🔑 | 2025-07-04 | [Individual DD](./hacks-and-thefts/dd.md)                                                        | $544,086           |
 | 🎙️ | 2025-07-10 | [Malicious Store-V Repo](./hacks-and-thefts/store-v.md)                                          | $44,000            |
 | 👛 | 2025-07-15 | [BigONE](./hacks-and-thefts/bigone.md)                                                           | $27,000,000        |

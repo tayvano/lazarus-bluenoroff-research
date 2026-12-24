@@ -1,10 +1,10 @@
 # Orbit Bridge
 
-Tags:: "Inside Job"
-
-Date:: December 31, 2023
+Date:: 2023-12-31
 
 Amount Stolen:: $81,000,000
+
+Tags:: "Inside Job"
 
 ---
 

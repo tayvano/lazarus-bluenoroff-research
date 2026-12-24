@@ -2,7 +2,7 @@
 
 Date:: 2026-02-20
 
-Amount Stolen:: $8.8m
+Amount Stolen:: $8,800,000
 
 ---
 

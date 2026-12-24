@@ -2,7 +2,7 @@
 
 Date:: 2023-08-07
 
-Amount Stolen:: $437,518 
+Amount Stolen:: $437,518
 
 Tags:: 🎙️ Contagious Interview
 
