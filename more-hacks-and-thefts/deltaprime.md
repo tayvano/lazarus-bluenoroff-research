@@ -8,53 +8,53 @@ Amount Stolen:: $7,000,000
 
 ## Onchain
 
-- 0xd550cfea0bffdc81b2dee7b6d915d9d9e31d83a2 - Theft 2024-Sep-16 04:14
+- 0xd550cfea0bffdc81b2dee7b6d915d9d9e31d83a2 - Theft 2024-09-16 04:14
 
-- 0x0bcf8b7e78b63e9f1f846748a13a78b9751b36c6 - 50/50 Split 2024-Sep-16 16:22
+- 0x0bcf8b7e78b63e9f1f846748a13a78b9751b36c6 - 50/50 Split 2024-09-16 16:22
 
-- 0xb151c4071bc8adb858535f92cdd2a3b77b9d481f - 50/50 Split 2024-Sep-16 11:53
+- 0xb151c4071bc8adb858535f92cdd2a3b77b9d481f - 50/50 Split 2024-09-16 11:53
 
-- 0x84ef98ef2a23edd5e568dcfba280142a3524b027 - 1 hop, .05 eth 2024-Sep-16 16:44
+- 0x84ef98ef2a23edd5e568dcfba280142a3524b027 - 1 hop, .05 eth 2024-09-16 16:44
 
-- 0xf3c6e9a4a234ada0711cef80a85888f264f193e3 - Kucoin Depo .05 eth 2024-Sep-16 16:49
+- 0xf3c6e9a4a234ada0711cef80a85888f264f193e3 - Kucoin Depo .05 eth 2024-09-16 16:49
 
-- 0x99bef118dd2b6efbb3f55394147670deef85ba6e - 1 hop, 100 eth 2024-Sep-16 17:05
+- 0x99bef118dd2b6efbb3f55394147670deef85ba6e - 1 hop, 100 eth 2024-09-16 17:05
 
-- 0xa455c1879883bcd6d36bf1dcd4c988293c43b0d9 - Kucoin Depo 2024-Sep-16 17:10
+- 0xa455c1879883bcd6d36bf1dcd4c988293c43b0d9 - Kucoin Depo 2024-09-16 17:10
 
-- 0x723161ed5371b2ce7b693aee3e84095dbd1dfe82 - Kucoin Depo 2024-Sep-16 17:29
+- 0x723161ed5371b2ce7b693aee3e84095dbd1dfe82 - Kucoin Depo 2024-09-16 17:29
 
-- 0xda67c7249de160f4256d568719d2c126ad02d066 - Kucoin Depo 2024-Sep-16 17:20
+- 0xda67c7249de160f4256d568719d2c126ad02d066 - Kucoin Depo 2024-09-16 17:20
 
-- TUE7PWFHZBndCLtKu4jYEqRLtcN6moMQVd - Kucoin WD 2024-Sep-16 17:32
+- TUE7PWFHZBndCLtKu4jYEqRLtcN6moMQVd - Kucoin WD 2024-09-16 17:32
 
-- TR1KwCTg2CNARYDb1uZq75TBf5DwD9Tgsk - Kucoin WD 2024-Sep-16 17:15
+- TR1KwCTg2CNARYDb1uZq75TBf5DwD9Tgsk - Kucoin WD 2024-09-16 17:15
 
-- TQTApU3HgrMRjieJ38Sg3RWGsmuZXx2reL - Kucoin WD 2024-Sep-16 17:23
+- TQTApU3HgrMRjieJ38Sg3RWGsmuZXx2reL - Kucoin WD 2024-09-16 17:23
 
-- TVzDQ5vCW6J8fgCjrKmhnhWBA6TZt9S3jv - OKX deposit 2024-Sep-16 11:22
+- TVzDQ5vCW6J8fgCjrKmhnhWBA6TZt9S3jv - OKX deposit 2024-09-16 11:22
 
-- 0x7f126fa66a110941ac88700701b970a76171a052 - OKX Withdrawal 2024-Sep-16 17:51
+- 0x7f126fa66a110941ac88700701b970a76171a052 - OKX Withdrawal 2024-09-16 17:51
 
-- 0xd543a50f67d6c60a82ba67ca1a5c701dcd7c896f - OKX Withdrawal 2024-Sep-16 17:38
+- 0xd543a50f67d6c60a82ba67ca1a5c701dcd7c896f - OKX Withdrawal 2024-09-16 17:38
 
-- 0x42a589717e9b544b23324c8b7f015eb4eab9ceb1 - OKX Withdrawal 2024-Sep-16 17:57
+- 0x42a589717e9b544b23324c8b7f015eb4eab9ceb1 - OKX Withdrawal 2024-09-16 17:57
 
-- 0x18c70e33ca882dfdd130b92d3ffe986a374b9437 - 1 hop from OKX 2024-Sep-16 18:04
+- 0x18c70e33ca882dfdd130b92d3ffe986a374b9437 - 1 hop from OKX 2024-09-16 18:04
 
-- 0xe769c1aee7ffb1af0c23937fb0d777aa50a69484 - 1 hop from OKX 2024-Sep-16 17:41
+- 0xe769c1aee7ffb1af0c23937fb0d777aa50a69484 - 1 hop from OKX 2024-09-16 17:41
 
-- 0x910e3badd04e3903af674f6ac8a13a27c72a2d5a - 1 hop from OKX 2024-Sep-16 20:41
+- 0x910e3badd04e3903af674f6ac8a13a27c72a2d5a - 1 hop from OKX 2024-09-16 20:41
 
-- 0x94908304ff60a8d3a763ec9de94f88221b86bd75 - Theft Funder (.2 eth) 2024-Sep-16 01:41
+- 0x94908304ff60a8d3a763ec9de94f88221b86bd75 - Theft Funder (.2 eth) 2024-09-16 01:41
 
-- 0x48364bdb4e18f286ee2933624ac4e06c659908fd - Theft Funder (.2 eth) 2024-Sep-16 01:41
+- 0x48364bdb4e18f286ee2933624ac4e06c659908fd - Theft Funder (.2 eth) 2024-09-16 01:41
 
-- 0xf13e5123e36b2ed56d9208fb8e6aef193e6bd7e5 - Kucoin Depo for Theft Funder 2024-Sep-15 17:15
+- 0xf13e5123e36b2ed56d9208fb8e6aef193e6bd7e5 - Kucoin Depo for Theft Funder 2024-09-15 17:15
 
-- 0x9aba4878912207238524e5c3498f44d7dbb014d6 - Unknown, something around the funder 2024-Sep-15 16:47 2024-Aug-24 15:38
+- 0x9aba4878912207238524e5c3498f44d7dbb014d6 - Unknown, something around the funder 2024-09-15 16:47 2024-08-24 15:38
 
-- 0xfe5344c28baddea50df64631e481eafbcabf2f45 - Sweeper Bot 2024-Sep-16 13:30 2024-Aug-24 18:45 chainabuse.com/report/fb3d7cc9-50ee-44aa-ae34-3768da416088
+- 0xfe5344c28baddea50df64631e481eafbcabf2f45 - Sweeper Bot 2024-09-16 13:30 2024-08-24 18:45 chainabuse.com/report/fb3d7cc9-50ee-44aa-ae34-3768da416088
 
 
 

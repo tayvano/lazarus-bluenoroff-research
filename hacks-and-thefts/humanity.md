@@ -1,8 +1,8 @@
 # Incident 1
 
-Amount Stolen:: $1,250,000
-
 Date:: 2026-03-17
+
+Amount Stolen:: $1,250,000
 
 Tags:: ✉️
 
@@ -30,9 +30,9 @@ G:: 492863
 
 # Incident 2: Humanity
 
-Amount Stolen:: $36,000,000
-
 Date:: 2026-06-09
+
+Amount Stolen:: $36,000,000
 
 Tags:: ✉️
 

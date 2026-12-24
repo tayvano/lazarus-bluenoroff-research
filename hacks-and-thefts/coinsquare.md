@@ -1,6 +1,6 @@
 # Coinsquare
 
-Date:: June 23, 2021
+Date:: 2021-06-23
 
 Amount Stolen:: $22,620,000
 

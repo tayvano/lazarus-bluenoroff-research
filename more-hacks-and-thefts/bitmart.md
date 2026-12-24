@@ -1,10 +1,10 @@
 # Bitmart Hack
 
+Date:: 2021-12-04
+
 Amount Stolen:: $240,000,000
 
-Date:: December 4th, 2021
-
-Tags:: Unknown
+Tags:: ❓
 
 ---
 

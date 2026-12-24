@@ -1,8 +1,8 @@
 # Coinsecure
 
-Amount Stolen:: $3,500,000 (438.318 BTC)
+Date:: 2018-04-12
 
-Date:: April 12th, 2018
+Amount Stolen:: $3,500,000 (438.318 BTC)
 
 Tags:: India, "Inside Job"
 

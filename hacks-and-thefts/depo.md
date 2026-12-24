@@ -4,9 +4,9 @@ Date:: 2022-02-04
 
 Amount Stolen:: $1,723,632
 
-Tags:: 💼 DPRK IT
-
 Laundered Via:: Tornado Cash
+
+Tags:: 💼 IT Workers
 
 --
 

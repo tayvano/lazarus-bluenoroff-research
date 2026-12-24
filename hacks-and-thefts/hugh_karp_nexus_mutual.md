@@ -6,7 +6,7 @@ Amount Stolen:: $8,000,000
 
 Theft via custom MetaMask to steal funds off Ledger
 
-Time:: 9:40am UTC
+Time:: 09:40 UTC
 
 Tags:: 🔑 Keys Not Compromised, Ledger
 

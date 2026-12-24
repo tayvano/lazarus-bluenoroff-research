@@ -1,10 +1,10 @@
 # DAO Maker
 
+Date:: 2021-08-12
+
 Amount Stolen:: $7,000,000
 
-Date:: August 12th, 2021
-
-Tags:: 💼 Admin Key Compromise 
+Tags:: 💼 Admin Key Compromise
 
 
 ---
@@ -92,7 +92,7 @@ DAO Maker, an encryption incubator, issued an announcement stating that at aroun
 
 # DAO Maker #2
 
-Date:: September 3rd, 2021
+Date:: 2021-09-03
 
 Amount Stolen:: $4,000,000
 

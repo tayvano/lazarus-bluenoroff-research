@@ -1,6 +1,6 @@
 # GERA Coin / Darshan Hack
 
-Date:: 2022-09-07 2022-10-17
+Date:: 2022-09-07, 2022-10-17
 
 Amount Stolen:: $122,000
 

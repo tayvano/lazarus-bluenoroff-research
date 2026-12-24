@@ -1,10 +1,10 @@
 # Harmony Bridge
 
-Date:: June 24th, 2022
+Date:: 2022-06-24
+
+Time:: 11:06 UTC
 
 Amount Stolen:: $100,000,000
-
-Time:: 11:06 UTC 
 
 Laundered Via:: Tornado Cash - All of the ETH was steadily sent into Tornado over the following six days.
 
@@ -93,25 +93,25 @@ The security of the bridge is currently predicated on a multisig wallet. It has 
 ## Tweets
 
 > The Harmony team has identified a theft occurring this morning on the Horizon bridge amounting to approx. $100MM. We have begun working with national authorities and forensic specialists to identify the culprit and retrieve the stolen funds.
-– Harmony on June 23rd, 2022 [🔗](https://twitter.com/harmonyprotocol/status/1540110924400324608) 
+– Harmony on 2022-06-23 [🔗](https://twitter.com/harmonyprotocol/status/1540110924400324608) 
 
 > A hacker stole $100 million from the bridge connecting Ethereum and @harmonyprotocol a few hours ago. Let's explore how the #Harmony bridge works and what allowed this to happen 1/9 pic.twitter.com/1JpV29g7tP 
-– ivo.eth on June 24th, 2022 [🔗](https://twitter.com/0xIvo/status/1540165571681128448) 
+– ivo.eth on 2022-06-24 [🔗](https://twitter.com/0xIvo/status/1540165571681128448) 
 
 > Hackers exploited a vulnerability to steal 85,837 ETH (appr. $100 million) from Harmony's Horizon Bridge.  All the tokens drained to this address https://t.co/cFUhLj6Z71 Bridge address:  0x2dccdb493827e15a5dc8f8b72147e6c4a5620857
-– SunSec on June 24th, 2022 [🔗](https://twitter.com/1nf0s3cpt/status/1540139812715261952) 
+– SunSec on 2022-06-24 [🔗](https://twitter.com/1nf0s3cpt/status/1540139812715261952) 
 
 > Wallets which confirmed that unlockTokens transaction: 0xf845A7ee8477AD1FB4446651E548901a2635A915 0x812d8622C6F3c45959439e7ede3C580dA06f8f25
-– Rugdoc.io on June 24th, 2022 [🔗](https://twitter.com/RugDocIO/status/1540151942214651904) 
+– Rugdoc.io on 2022-06-24 [🔗](https://twitter.com/RugDocIO/status/1540151942214651904) 
 
 > Details aren't public yet but here's my guess of what happened - The two addresses were likely hot wallets used to listen for and process legit bridging transactions. The attacker compromised the server(s) that these hot wallets were running on. 
-– Mudit Gupta on June 24th, 2022 [🔗](https://twitter.com/Mudit__Gupta/status/1540225237912010753) 
+– Mudit Gupta on 2022-06-24 [🔗](https://twitter.com/Mudit__Gupta/status/1540225237912010753) 
 
 > An incident response update on the Horizon bridge hack. Confidentiality is key to maintain integrity as part of this ongoing investigation. The omission of specific details is to protect sensitive data in the interest of our community. 
-– Stephen Tse on June 26th, 2022 [🔗](https://twitter.com/stse/status/1540896630320246785) 
+– Stephen Tse on 2022-06-26 [🔗](https://twitter.com/stse/status/1540896630320246785) 
 
 > Harmony Bridge hackers began moving funds into mixer Tornado Cash this morning quickly moving 6,000 ETH (~$7 million) in just a few hours reminiscent of DPRK's Lazarus' speed in Ronin attack. @trmlabs continues to track the funds and will provide updates. pic.twitter.com/8R0JISVOBV 
-– Ari Redbord on June 27th, 2022 [🔗](https://twitter.com/ARedbord/status/1541454713853542401)
+– Ari Redbord on 2022-06-27 [🔗](https://twitter.com/ARedbord/status/1541454713853542401)
 
 
 # January 2023 - Harmony Laundering
@@ -133,8 +133,8 @@ The group added Railgun, a privacy system, to their arsenal to obfuscate stolen 
 - August 2021 - $90m - COMPANY-1, a Japan-based virtual currency exchange. ([Liquid Global aka Quoine Pte Ltd](./liquid_global.md))
 - March 2022 - $615m - foreign-based COMPANY-2 ([Ronin Bridge](./ronin_bridge.md))
 - June 2022 - $105m - COMPANY-3, a U.S.-based company ([Harmony Bridge](./harmony_horizon_bridge.md))
-- September 4, 2023 - $41m from COMPANY-4 ([Stake](./stake.md))
-- [US Forfeiture - Oct 4 2024](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)
+- 2023-09-04 - $41m from COMPANY-4 ([Stake](./stake.md))
+- [US Forfeiture - 2024-10-04](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)
 
 ## Onchain
 

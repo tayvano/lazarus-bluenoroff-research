@@ -1,6 +1,6 @@
 # LEAD Wallet Token
 
-Date:: October 16, 2020
+Date:: 2020-10-16
 
 Amount Stolen:: $50,000 (4.5m LEAD + 257k ENJ)
 

@@ -1,8 +1,8 @@
 # Fantom Foundation Reuse Address
 
-Date:: February 28, 2025
+Date:: 2025-02-28
 
-Time:: 18:00-4:00, break, 10:00
+Time:: 18:00 – 04:00, break, 10:00
 
 Amount Stolen:: $3,200,000
 
@@ -130,19 +130,19 @@ The UI in question is likely related to this UI which various parties had been b
 - https://github.com/MetaMask/eth-phishing-detect/pull/14820
 
 
-### Jan 16 2025  (Confirmed to have used the above UI, PEPE Buyer)
+### 2025-01-16  (Confirmed to have used the above UI, PEPE Buyer)
 
 - 0xe6075ffdb3350771b6364941a725fec086643438 - Jan16 Input
 - 0x5d3a17a828aeb89729299ba5dd72200295b00df0 - Jan16 Output (Confirmed)
 
 
-### Feb 10 2025 (Suspected, PEPE Buyer)
+### 2025-02-10 (Suspected, PEPE Buyer)
 
 - 0xb20972d12a8bc96f63fda0243e73a961f9e4afc2 - Feb10 Input
 - 0x921213AB8cB18E0487B41DfFf18E39836FD19f04 - Feb10 Output
 
 
-### Mar 01 2025 - DPRK Inputs (Suspected, PEPE Buyer)
+### 2025-03-01 - DPRK Inputs (Suspected, PEPE Buyer)
 
 - 0x30288a7d4cfbcb4984f26f8adb66164115e027a2 - Mar01 Input + Original Fantom Foundation Theft Address
 - 0x1fe695ecae9100ff2cba4537b01413feb61393b5 - Mar01 Input
@@ -183,7 +183,7 @@ The UI in question is likely related to this UI which various parties had been b
 
 
 
-### March 05 2025 - Unknown, PEPE Buyer
+### 2025-03-05 - Unknown, PEPE Buyer
 
 - Input unknown
 

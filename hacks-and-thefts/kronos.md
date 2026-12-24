@@ -1,6 +1,6 @@
 # Kronos
 
-Date:: November 19th, 2023
+Date:: 2023-11-19
 
 Amount Stolen:: $26,000,000 (13,007 ETH)
 

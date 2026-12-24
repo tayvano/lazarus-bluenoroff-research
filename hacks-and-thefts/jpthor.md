@@ -2,7 +2,7 @@
 
 Date:: 2025-09-09
 
-Time:: 
+Time::
 
 Amount Stolen:: $2,435,000
 

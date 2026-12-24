@@ -1,10 +1,10 @@
 # Amped Finance 
 
+Date:: 2024-04-30
+
 Amount Stolen:: $370,000
 
-Date:: 2024-Apr-30
-
-Tags: UNKNOWN
+Tags:: ❓
 
 ---
 

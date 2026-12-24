@@ -198,7 +198,7 @@ Tags:: 🔑 MESSYMESS
 
 
 
-### Adjacent June 14 2025 Theft
+### Adjacent 2025-06-14 Theft
 
 - bc1psm8m6t0m4rnyv02l8dkk6z8hee6lcuwtv4djuev3lnzrnzc9xa6qzgqscs - 2025-06-14 Victim
 - bc1qs4xzka9tzqay4x73vnj46ryjdp32aunsntts6f - 2026-06-26

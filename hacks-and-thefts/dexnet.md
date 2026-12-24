@@ -1,12 +1,12 @@
 # DEXNET
 
-Amount Stolen:: $459,484
+Date:: 2024-09-20
 
-Date:: September 20th, 2024 
-
-Date of Laundry:: November 11th, 2024
+Date of Laundry:: 2024-11-11
 
 Time:: 01:48 UTC
+
+Amount Stolen:: $459,484
 
 Tags:: 🔑
 
@@ -49,7 +49,7 @@ kek.
 ## Onchain
 
 
-### Theft: September 20th, 2024 01:48—6:22 UTC
+### Theft: 2024-09-20 01:48—6:22 UTC
 
 - 0x70b0222fdb1180f93c43b83048f8c29db7527e4c - Victim
 - 0x05fd0d7d2b8f4e19048732bce0f94eb7cd296637 - Theft
@@ -58,7 +58,7 @@ kek.
 
 - 0x2f708ffd0a22f23e41587d8558bb97c4dd699104119c6a4e959924f2c7f5f519 - ChangeNOW Txn
 
-### Laundry to eXch: Nov 11, 2024 12:38—1:00 UTC
+### Laundry to eXch: 2024-11-11 12:38—1:00 UTC
 
 - 0xe33f0be4430896b0293da5e42637c6fd0a5357ee - Theft/Consolidation
 - 0xd94c6b23ba2de5aa3760b37f2c315a144fab3170 - eXch Depo 
@@ -77,6 +77,6 @@ kek.
 - bc1qluwxlppvunmxs3ymewt8akhpksepvnq7ar4v3r - eXch Output
 - bc1qrt09pqwk32ddu3cnqcdmsrnv2rxwpl8cfylhry - eXch Output
 
-- Nov 11, 2024 1:32:05 AM - to Jambler
-- Nov 11, 2024 7:50:14 AM - to Jambler
-- Nov 12, 2024 3:20:32 AM - to Jambler
+- 2024-11-11 1:32:05 AM - to Jambler
+- 2024-11-11 7:50:14 AM - to Jambler
+- 2024-11-12 3:20:32 AM - to Jambler

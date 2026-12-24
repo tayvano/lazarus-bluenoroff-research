@@ -2,13 +2,13 @@
 
 Date:: 2024-05-05
 
-Token Exploit Date:: May 5, 2024
+Token Exploit Date:: 2024-05-05
 
-Original Key Compromise Date:: January 25th, 2024
-
-Tags:: 🎙️ Contagious Interview
+Original Key Compromise Date:: 2024-01-25
 
 Amount Stolen:: $1,262,630
+
+Tags:: 🎙️ Contagious Interview
 
 ---
 
@@ -36,7 +36,7 @@ The Founder/CEO and project spoke about the exploit a bit on Twitter/X, though g
 > #GNUSes #CryptoSecurity 
 > cc: @axelarnetwork
 
-– [X:GnusAI - May 5, 2024 13:53 UTC](https://twitter.com/gnusai/status/1787118358862942361)
+– [X:GnusAI - 2024-05-05 13:53 UTC](https://twitter.com/gnusai/status/1787118358862942361)
 
 
 > We've figured out that the hackers got the devs 0x18 deployment wallet during a discord hack. Apparently the hackers can watch private messages on discord. 
@@ -46,7 +46,7 @@ The Founder/CEO and project spoke about the exploit a bit on Twitter/X, though g
 > There is also roughly another $500k in fees locked until February 2025. we can add back in.
 > We will then focus on bridging in the future and just work on the AI processing
 
-– [X:SuperGeniusEth (CEO/Founder) - May 5, 2024 17:07 UTC](https://twitter.com/SuperGeniusEth/status/1787167358706196758)
+– [X:SuperGeniusEth (CEO/Founder) - 2024-05-05 17:07 UTC](https://twitter.com/SuperGeniusEth/status/1787167358706196758)
 
 
 > It turns out that the https://GNUS.ai contract wasn't hacked/compromised.
@@ -55,7 +55,7 @@ The Founder/CEO and project spoke about the exploit a bit on Twitter/X, though g
 > https://medium.com/@solidity101/100daysofsolidity-081-deploying-different-contracts-at-the-same-address-a-solidity-deep-dive-3a954d0c3709#:~:text=To%20deploy%20different%20contracts%20at,address%20for%20multiple%20contract%20deployments. 
 > We've disabled the bridging on Polygon and Ethereum; the base, BSC liquidity, and contracts were not affected.
 
-– [X:SuperGeniusEth (CEO/Founder) - May 5, 2024 19:09 UTC](https://twitter.com/SuperGeniusEth/status/1787197943524810994 )
+– [X:SuperGeniusEth (CEO/Founder) - 2024-05-05 19:09 UTC](https://twitter.com/SuperGeniusEth/status/1787197943524810994 )
 
 
 
@@ -75,7 +75,7 @@ The Founder/CEO and project spoke about the exploit a bit on Twitter/X, though g
 - 0xe8dfa9c13cab87e38991961d51fa391aabb8ca9c - Safe address of supergnus.eth
 - 0x1db4d664d818d4c710d0aeb2d7d6b3ad885a8f19 - Direct Theft from Genius Ventures - Receives from OKX Exploiter 0 & 3
 
-## Onchain - May 5
+## Onchain - 2024-05-05
 
 - 0x1804deca63705e18edf04f242b325bcd54a8b463 - GNUS.ai: Deployer (Malicious)
 - 0x8c10c2867384c87d5a555e4f96c7036336b575c6 - TokenManagerProxy Contract (Malicious)

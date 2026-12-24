@@ -1,6 +1,6 @@
 # G13 - Theft from Individual
 
-Date:: June 16, 2018
+Date:: 2018-06-16
 
 Amount Stolen:: $275,000
 

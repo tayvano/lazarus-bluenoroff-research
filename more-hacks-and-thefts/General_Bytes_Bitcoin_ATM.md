@@ -1,8 +1,8 @@
 # General Bytes Bitcoin ATM Platform
 
-Date:: March 17th, 2023
+Date:: 2023-03-17
 
-Amount Stolen:: $1.8M
+Amount Stolen:: $1,800,000
 
 Compromised via 0-day to take over individual ATM machines 
 

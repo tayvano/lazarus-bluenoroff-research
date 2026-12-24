@@ -2,9 +2,9 @@
 
 Date:: 2021-04-19
 
-Amount Stolen:: $81,000,000
+Time:: 10:36:56 UTC
 
-Time:: 10:36:56 AM +UTC
+Amount Stolen:: $81,000,000
 
 Tags:: 🔑
 

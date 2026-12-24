@@ -1,14 +1,14 @@
 # DragonEx
 
-Date:: March 24th, 2019
+Date:: 2019-03-24
 
 Amount Stolen:: $7,090,000
 
-Tags:: 🍎 Applejeus
-
-Attribution:: UN Security Council 
-
 Laundered Via:: Wasabi
+
+Attribution:: UN Security Council
+
+Tags:: 🍎 Applejeus
 
 
 ---
@@ -90,8 +90,8 @@ Employing the HODL technique, these hackers waited to sell a large proportion of
 - 0xd7729e44b367d06214cc6072ee258302c90ae162 - Etheruem Laundry
 - 0x58ac65fd0c123e16ba7d23cc8f97dab178b7e500 - Etheruem Laundry
 - 0x535de5d89bd21fa91806054f018e2390db02142f - Etheruem Laundry
-- 0x518ef5d02f6edb5d58bd5539e79db6e0e9b62dfb - Etheruem Laundry - August 4, 2020
-- 0x5ad9a69ec21c1fa36688ba42acdfb0ffa6bc7793 - Etheruem Laundry - August 5, 2020
+- 0x518ef5d02f6edb5d58bd5539e79db6e0e9b62dfb - Etheruem Laundry - 2020-08-04
+- 0x5ad9a69ec21c1fa36688ba42acdfb0ffa6bc7793 - Etheruem Laundry - 2020-08-05
 
 
 ## Further Reading

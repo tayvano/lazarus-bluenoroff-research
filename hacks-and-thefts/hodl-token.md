@@ -1,6 +1,6 @@
 # HODL Token Theft
 
-Date:: September 13th, 2024
+Date:: 2024-09-13
 
 Amount Stolen:: $160,000 (305 BNB)
 

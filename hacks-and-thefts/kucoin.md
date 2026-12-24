@@ -1,14 +1,14 @@
 # Kucoin
 
-Date:: September 26th, 2020
+Date:: 2020-09-26
+
+Time:: 18:49:18 UTC
 
 Amount Stolen:: $275,000,000
 
-Time:: 06:49:18 PM +UTC
-
 Laundered Via:: Wasabi, Tornado Cash, ChipMixer
 
-Tags:: 👛 
+Tags:: 👛
 
 
 ---

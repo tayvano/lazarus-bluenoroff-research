@@ -1,6 +1,6 @@
 # Coinshift (aka "C8 theft")
 
-Date:: August 16th, 2023
+Date:: 2023-08-16
 
 Amount Stolen:: $2,900,000
 

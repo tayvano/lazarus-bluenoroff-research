@@ -1,8 +1,8 @@
 # EXMO
 
-Amount Stolen:: $10,500,000
+Date:: 2020-12-21
 
-Date:: December 21st, 2020
+Amount Stolen:: $10,500,000
 
 ---
 
@@ -15,7 +15,7 @@ Date:: December 21st, 2020
     - $600k to Poloniex 0x4ba6b2ff35055af5406923406442cd3ab29f50ce
 
 - BTC — 1A4PXZE5j8v7UuapYckq6fSegmY5i8uUyq
-    - Goes to CryptoMixer [[February 22nd, 2021]]
+    - Goes to CryptoMixer [[2021-02-22]]
 
 - BCH — qrfrw5q9gag2vp6jc5nlx0haplm2jlhx9vsvxd9u3e
     -  bridges via REN at one point 0x47e71f9225ec78cc860a75d5e6dc360980b40a04

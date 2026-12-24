@@ -34,7 +34,7 @@ Source: https://chainabuse.com/report/0494e103-1a74-4dd9-aa5b-a2354c33c100
 - Goes to Paxful/Noones shit
 
 
-# Also, another Fetch.ai theft? June 7, 2021? $2.6m???
+# Also, another Fetch.ai theft? 2021-06-07? $2.6m???
 
 - SDT, BNB, BTC and FET stolen from victim's Bianance account
 - Individuals obtained access to the First Applicant's accounts...on the Binance Exchange and carried out the transactions on 7 June 2021 as a result of which USDT, BNB, BTC and FET held in those accounts were transferred to other accounts; and (b) own or control the accounts into which USDT, BNB, BTC, FET or the traceable proceeds thereof are to be found.

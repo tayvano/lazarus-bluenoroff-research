@@ -4,7 +4,7 @@ Date:: 2025-06-25
 
 Amount Stolen:: $650,000
 
-Tags:: 💼 
+Tags:: 💼
 
 
 ---

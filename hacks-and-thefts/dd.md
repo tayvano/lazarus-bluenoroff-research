@@ -12,7 +12,7 @@ Tags:: 🔑 DUSTYDUST
 
 ## Details
 
-- On May 8th, 2025 received Zoom call invitation from Fake Dragonfly
+- On 2025-05-08 received Zoom call invitation from Fake Dragonfly
 
 - Need to update sdk for the zoom call. Clicked to run the script.
 
@@ -26,7 +26,7 @@ Tags:: 🔑 DUSTYDUST
 
 - Actual URL: `https://gbv.us05web-zoom.cc/j/3588102658%3Fpwd=gEbIdyyl2wSn9pHPYeOIbgUlo0XoYZ.1`
 
-- Theft was then on July 4 2025
+- Theft was then on 2025-07-04
 
 
 

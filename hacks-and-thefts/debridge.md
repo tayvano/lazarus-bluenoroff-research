@@ -1,6 +1,6 @@
 # deBridge (Attempt)
 
-Date:: August 5, 2022
+Date:: 2022-08-05
 
 Amount Stolen:: $0
 

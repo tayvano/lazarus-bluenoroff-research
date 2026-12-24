@@ -1,10 +1,10 @@
 # CoinDCX
 
-Date:: July 18th, 2024
+Date:: 2024-07-18
 
-Time:: 21:07–08:49 UTC (Thurs-Friday)
+Time:: 21:07 – 08:49 UTC (Thurs-Friday)
 
-Time:: 06:07–17:49 KST (Friday)
+Time:: 06:07 – 17:49 KST (Friday)
 
 Amount Stolen:: $44,500,000
 
@@ -33,14 +33,14 @@ $44m+ stolen.
 
 ## Timeline
 
-### Preparation - Wednesday July 16, 2025
+### Preparation - Wednesday 2025-07-16
 
 - 2025-07-16 01:43 - TC Withdrawal
 
 - 2025-07-16 02:14 - First SOL Transfer   (to 6peRRbTz28xofaJPJzEkxnpcpR5xhYsQcmJHQFdP22n)
 
 
-### Theft - Friday July 18, 2025 – Saturday July 19, 2025
+### Theft - Friday 2025-07-18 – Saturday 2025-07-19
 
 
 - 2025-07-18 21:07 - $1                (6peRRbTz28xofaJPJzEkxnpcpR5xhYsQcmJHQFdP22n)
@@ -57,7 +57,7 @@ $44m+ stolen.
 
 
 
-### Publicity - Saturday July 19, 2025
+### Publicity - Saturday 2025-07-19
 
 
 
@@ -65,7 +65,7 @@ $44m+ stolen.
 
 
 
-### Consolidation - Monday July 21, 2025
+### Consolidation - Monday 2025-07-21
 
 
 
@@ -234,7 +234,7 @@ We are committed to the future of Crypto in India!
 
 
 
-## Update - July 30, 2025
+## Update - 2025-07-30
 
 > Breaking : Coindcx employee Rahul Agarwal arrested in connection with the $44 Million Crypto theft reported by the company. 
 
@@ -264,7 +264,7 @@ We are committed to the future of Crypto in India!
 
 
 
-## IoCs (July 16 2025)
+## IoCs (2025-07-16)
 
 - 130.195.250.82 (ProtonVPN, Barcelona)
 

@@ -1,6 +1,6 @@
 # Gate.io
 
-Date:: April 21, 2018
+Date:: 2018-04-21
 
 Amount Stolen:: $234,000,000
 
@@ -42,7 +42,7 @@ While we saw automation and other obfuscation techniques such as peeling chains 
 
 "Exchange 1" in [US v 113](https://github.com/tayvano/lazarus-bluenoroff-research/blob/main/pdfs/2020-03-02_USA-v-113_yinyin_complaint-cv-606.pdf)
 
-- Apr 21, 2018 12:23:58 PM e.g. txn id 6caa60f997e5792a2766108b57fea451213b1b1f61607237b6e390836b760ba7
+- 2018-04-21 12:23:58 PM e.g. txn id 6caa60f997e5792a2766108b57fea451213b1b1f61607237b6e390836b760ba7
 
 > In late 2018, IRS-CI’s Cyber Crimes Unit learned that The Exchange 1 had been hacked. The perpetrators of the hack stole nearly $250 million worth of virtual currencies (as detailed below). The intrusion and subsequent laundering involved numerous electronic communications made in furtherance of the scheme, including e-mail messages and other wire communications related to the intrusion and the submission of false Know-Your-Customer information to various virtual currency exchanges. These communications include wire communications that transited through the United States.
 

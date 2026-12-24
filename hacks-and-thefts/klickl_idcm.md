@@ -1,8 +1,8 @@
 # Klickl / IDCM
 
-Amount Stolen:: $620,000 (1,725 ETH)
+Date:: 2018-08-09
 
-Date:: August 9th, 2018
+Amount Stolen:: $620,000 (1,725 ETH)
 
 Tags:: Unreported, Private Key Compromise, ICO Theft
 

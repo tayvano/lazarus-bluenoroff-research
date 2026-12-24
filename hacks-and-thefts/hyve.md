@@ -1,8 +1,8 @@
 # Hyve
 
-Date:: May 29, 2024
+Date:: 2024-05-29
 
-Amount Stolen::
+Amount Stolen:: $100,000
 
 Tags:: 🎙️ Contagious Interview
 

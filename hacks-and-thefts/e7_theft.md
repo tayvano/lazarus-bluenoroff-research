@@ -1,6 +1,6 @@
 # E7 Theft - Individual's Kraken Account
 
-Date:: April 19th, 2018
+Date:: 2018-04-19
 
 Amount Stolen:: $5,000,000 (8,346 ETH)
 

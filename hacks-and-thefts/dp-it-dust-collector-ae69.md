@@ -60,7 +60,7 @@ Tags:: 🔐 💼
 
 - 0xab5370e044428d775ad286b0dd928a52d232ef6f - 2017/2018 Coinbase User
 
-- 0x58f75ddacffb183a30f69fe58a67a0d0985fce0f - Trade.io Victim (Oct 20 2018)
+- 0x58f75ddacffb183a30f69fe58a67a0d0985fce0f - Trade.io Victim (2018-10-20)
 
 - 0x140bd8fbdc884f48da7cb1c09be8a2fadfea776e - Lido Chorus One Victim
 

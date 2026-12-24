@@ -1,6 +1,6 @@
 # Crypto Staker
 
-Date:: January 9th, 2025
+Date:: 2025-01-09
 
 Amount Stolen:: $13,000
 

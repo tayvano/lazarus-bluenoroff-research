@@ -1,6 +1,6 @@
 # Thefts via Hack VC Impersonations
 
-Date:: October-November 2024
+Date:: 2024-10 – 2024-11
 
 Amount Stolen:: $372,000
 
@@ -11,7 +11,7 @@ Tags:: 🔑
 
 ## Theft #1 - Hack VC
 
-Date:: October 18th, 2024
+Date:: 2024-10-18
 
 Time:: 00:16
 
@@ -28,10 +28,10 @@ Amount Stolen:: $94,000
 - bc1q2s80z6t7jvgqu4utczrnzxzwcpzpr6z4hul38k eXch Output
 - bc1qls865f45h2ff6cu92f5ewyxapkcdq8zu2kvcqj eXch Output
 
-- 2024-Oct-18 00:16 - Theft
-- 2024-Oct-18 10:45 - One more theft
-- 2024-Oct-19 07:31 - One more consolidation
-- 2024-Nov-11 00:42 - to eXch
+- 2024-10-18 00:16 - Theft
+- 2024-10-18 10:45 - One more theft
+- 2024-10-19 07:31 - One more consolidation
+- 2024-11-11 00:42 - to eXch
 
 
 ---
@@ -40,7 +40,7 @@ Amount Stolen:: $94,000
 
 ### Theft #2 - Foresight Ventures
 
-Date:: November 12th, 2024
+Date:: 2024-11-12
 
 Time:: 13:16
 
@@ -59,7 +59,7 @@ Amount Stolen:: $278,000
 
 - 0x984300B6aB98215C48ac8087B8d342ef3f6a0D07 - Consolidation 2025-09-17
 
-- 0xa185661ed3aebfdd29be04318eea5938137dae41 - Dust 2026-04-24, Overlaps with [Unknown Sept 29, 2025 Theft](2025-09-29_unknown.md)
+- 0xa185661ed3aebfdd29be04318eea5938137dae41 - Dust 2026-04-24, Overlaps with [Unknown 2025-09-29 Theft](2025-09-29_unknown.md)
 
 
 ---

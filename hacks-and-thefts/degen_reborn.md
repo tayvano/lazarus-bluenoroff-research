@@ -1,6 +1,6 @@
 # Degen Reborn
 
-Date:: December 10th, 2023
+Date:: 2023-12-10
 
 Amount Stolen:: $164,000
 
@@ -11,7 +11,7 @@ Tags:: 🔑
 
 ## Details
 
-- December 24, 2023
+- 2023-12-24
 
 - https://twitter.com/DegenReborn/status/1739170544833212679
 
@@ -77,9 +77,9 @@ See more: [SquidSquad Dust Collectors](./sqsq-dust-collector-c0b.md)
 
 ### Intersting
 
-- December 11th, 2023: BSC 0x1abf7302b09a093db401833a7ff20a1dbf09eda5 -> BTC bc1qpajkrtwkjc9tf862arz7dzgyq2dfunh7mpjv9e -> Wasabi
+- 2023-12-11: BSC 0x1abf7302b09a093db401833a7ff20a1dbf09eda5 -> BTC bc1qpajkrtwkjc9tf862arz7dzgyq2dfunh7mpjv9e -> Wasabi
 
-- April 8th, 2024: bc1qpajkrtwkjc9tf862arz7dzgyq2dfunh7mpjv9e receives another $750k
+- 2024-04-08: bc1qpajkrtwkjc9tf862arz7dzgyq2dfunh7mpjv9e receives another $750k
 
 - is still holding this position today 
 

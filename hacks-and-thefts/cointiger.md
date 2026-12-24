@@ -1,8 +1,8 @@
 #  CoinTiger
 
-Date:: July 1st, 2019
+Date:: 2019-07-01
 
-Amount Stolen:: $272k in PTT, PlayGame, IHT Real Estate Protocol
+Amount Stolen:: $272,000 (PTT, PlayGame, IHT Real Estate Protocol)
 
 Attribution:: US v. 280 Virtual Currency Accounts
 
@@ -65,7 +65,7 @@ The timing of the deposits and TargetActor1’s modus operandi of converting cry
 
 Other Tokens: YEE, SOC, SNT, CTXC
 
-### On July 2nd, 2019 at 10:29, 22:32, 10:42, and 07:13 respectively
+### On 2019-07-02 at 10:29, 22:32, 10:42, and 07:13 respectively
 
 4,342,294.43 YEE, 171,145.04 All Sports Coin SOC
 
@@ -95,7 +95,7 @@ The USDT at 0x2DBC0f6B71e341C7Eca01c5287Eb57AF3038A9c5 was sent to HitBTC, conve
 
 The stolen REP at 0x2DBC0f6B71e341C7Eca01c5287Eb57AF3038A9c5 was then sent to Exchange9-Binance, converted to BTC, and also withdrawn to cluster 1BHnp77MqZGGFaCGQ9J4GhLstPUeBshVcc.
 
-### July 1st, 2019: HitBTC -> cluster 1BHnp77MqZGGFaCGQ9J4GhLstPUeBshVcc
+### 2019-07-01: HitBTC -> cluster 1BHnp77MqZGGFaCGQ9J4GhLstPUeBshVcc
 
 TargetActor1 then used his HitBTC to convert the various forms of stolen virtual currency received into BTC.
 
@@ -105,7 +105,7 @@ TargetActor1 sent the BTC successfully withdrawn from his HitBTC account to a cl
 
 TargetActor1 then attempted to withdraw an additional approximately 9.53868454 BTC from HitBTC, but HitBTC blocked this transaction.
 
-### July 1st, 2019 through October 23rd, 2019
+### 2019-07-01 through 2019-10-23
 
 BTC cluster 1BHnp77MqZGGFaCGQ9J4GhLstPUeBshVcc received approximately 80.86041444 BTC via 119 transactions between 
 
@@ -113,7 +113,7 @@ DefendantProperty8 also received approximately 15 BTC from accounts at CoinTiger
 
 BTC from cluster 1BHnp77MqZGGFaCGQ9J4GhLstPUeBshVcc, containing DefendantProperty8 through DefendantProperty22, was sent primarily to three intermediary BTC clusters and then to 1DXbMUZwLea1jiYay1CaCNvYwR3chmVfvf
 
-### October 11th, 2019 through December 9th, 2019
+### 2019-10-11 through 2019-12-09
 
 1DXbMUZwLea1jiYay1CaCNvYwR3chmVfvf-DefendantProperty23 sent approximately 441.791834 BTC to approximately 14 different accounts at Exchange 6 (Huobi)
 
@@ -127,7 +127,7 @@ From the period of the opening of TargetActor1’s account at HitBTC to October 
 
 Additionally, an IP address utilized to log into TargetActor1’s account at HitBTC matched the IP address utilized by the same DPRK cyber actors to log into a malicious website created by them.  The website appears to target owners of cryptocurrency and solicit information from them.
 
-### December 20th, 2019
+### 2019-12-20
 
 HitBTC received approximately 8.65658 ETH that was converted to 0.15012721 BTC and sent to a BTC address starting with bc1qxsafg-DefendantProperty24 
 

@@ -1,6 +1,6 @@
 # Eterbase
 
-Date:: September 7th, 2020
+Date:: 2020-09-07
 
 Amount Stolen:: $5,400,000
 

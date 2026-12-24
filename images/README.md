@@ -866,7 +866,7 @@ Various Reports:
 
 ![](./2024-10-02_Protected_Potential-Risks-of-Multisig-in-Stablecoin-(Solana).jpg)
 
-- October 2nd, 2024
+- 2024-10-02
 
 - Sent Wed, 02 Oct 2024 10:15:31 -0700 (PDT)
 

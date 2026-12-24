@@ -1,6 +1,6 @@
 # Coinrail
 
-Date:: June 9th, 2018
+Date:: 2018-06-09
 
 Amount Stolen:: $37,000,000 (1927 ETH)
 

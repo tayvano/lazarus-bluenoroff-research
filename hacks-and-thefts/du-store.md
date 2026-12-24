@@ -1,6 +1,6 @@
 # Malicious Du Store Repo
 
-Date:: April 25th, 2025
+Date:: 2025-04-25
 
 Amount Stolen:: $217,190
 

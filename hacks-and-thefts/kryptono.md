@@ -1,8 +1,8 @@
 # Kryptono 
 
-Amount Stolen:: $270k (1,270 ETH)
+Date:: 2018-11-04
 
-Date:: November 4th, 2018
+Amount Stolen:: $270,000 (1,270 ETH)
 
 Tags:: CEX Hack
 

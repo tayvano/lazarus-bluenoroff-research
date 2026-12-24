@@ -1,8 +1,8 @@
 # Duelbits
 
-Amount Stolen:: $4,600,000
+Date:: 2024-02-13
 
-Date:: February 13th, 2024
+Amount Stolen:: $4,600,000
 
 Tags:: 🔐 Dangerous Password
 
@@ -32,7 +32,7 @@ Capital One Technical Interview - Python Skills test
 
 - 0x0428eEfB47fB6ffb870C6b9608dA4C72bC7645f5
 
-- 0x07a0594bd0b05c6e11053aec4eec72b4f9306e38 - May 29th, 2024: 1760 ETH in 23 deposits to Tornado Cash. 1 more txn to TC on June 7, 2024
+- 0x07a0594bd0b05c6e11053aec4eec72b4f9306e38 - 2024-05-29: 1760 ETH in 23 deposits to Tornado Cash. 1 more txn to TC on 2024-06-07
 
 
 

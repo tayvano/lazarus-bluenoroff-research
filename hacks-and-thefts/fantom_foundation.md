@@ -1,8 +1,8 @@
 # Theft from Fantom Foundation C-Level
 
-Amount Stolen:: $7,624,588
+Date:: 2023-10-17
 
-Date:: October 17, 2023
+Amount Stolen:: $7,624,588
 
 --
 

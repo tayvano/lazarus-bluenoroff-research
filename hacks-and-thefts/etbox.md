@@ -1,6 +1,6 @@
 # Etbox
 
-Date:: March 23rd, 2019
+Date:: 2019-03-23
 
 Amount Stolen:: $132,000
 

@@ -1,6 +1,6 @@
 # Malware Delivered by Fake Hack VC
 
-Date:: October 18th, 2024
+Date:: 2024-10-18
 
 Tags:: 🔑
 
@@ -8,13 +8,13 @@ Tags:: 🔑
 
 
 
-## May 23 2024
+## 2024-05-23
 
 - foundationcap.regular-meet.online/roundtable-talk-with-foundationcap-team/roomID=3570947&meetingID=6481277
 
 
 
-## July 6th, 2024 & October 23rd, 2024
+## 2024-07-06 & 2024-10-23
 
 - [Theft from Individual M4](../hacks-and-thefts/m4.md)
 

@@ -1,6 +1,6 @@
 # Gamma Strategies
 
-Date:: January 5th, 2024
+Date:: 2024-01-05
 
 Amount Stolen:: $6,100,000
 

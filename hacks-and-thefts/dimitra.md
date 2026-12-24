@@ -8,7 +8,7 @@ Amount Stolen:: $6,910,484
 
 Tags:: 🔑 MESSYMESS
 
-G:: 
+G::
 
 ---
 

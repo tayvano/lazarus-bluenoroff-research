@@ -1,6 +1,6 @@
 # Derbit
 
-Date:: November 2nd, 2022
+Date:: 2022-11-02
 
 Amount Stolen:: $28,000,000
 
@@ -36,7 +36,7 @@ Client assets and cold addresses were not affected, and the loss will be paid by
 - bc1qw5g8lw4kzltpdcraehy2dt6dqda8080xd6vhl4kg4wwsypwerg9s3x6pvk
 - bc1qntnzayma2rg2l28e8469dgxrjz2sym2dhqh3gk
 - bc1qxuc07a52s36x3z638pysgp0m4dr0fyj3e95rmh95j42dexmrvp2srr4y3t
-- bc1qywkvwnwd4hm4qsxc44qzyxmt3eetw5d6ka6x09 (Sinbad, Oct 30 2023)
+- bc1qywkvwnwd4hm4qsxc44qzyxmt3eetw5d6ka6x09 (Sinbad, 2023-10-30)
 - bc1qxvkkl39xjfg7qvcqyf7qknpkctpn95r3n9kftm (Sinbad)
 
 ### Tornado Cash Withdrawals

@@ -1,8 +1,8 @@
 # LayerZero / KelpDAO / rsETH
 
-Amount Stolen:: $293,720,000 (116,500 rsETH)
-
 Date:: 2026-04-18
+
+Amount Stolen:: $293,720,000 (116,500 rsETH)
 
 Tags:: 👛
 

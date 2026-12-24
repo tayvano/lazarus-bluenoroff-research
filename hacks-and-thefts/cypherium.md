@@ -1,6 +1,6 @@
 # Cypherium
 
-Date:: March 18th, 2018
+Date:: 2018-03-18
 
 Amount Stolen:: $8,500,000 (17,000 ETH)
 

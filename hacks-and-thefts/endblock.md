@@ -1,8 +1,8 @@
 # Endblock
 
-Date:: April 11, 2024
+Date:: 2024-04-11
 
-Amount Stolen:: $72k from 0x090c4d36ded5ee2a72bfc5f084725b850717b01a on Polygon 
+Amount Stolen:: $72,000 (from 0x090c4d36ded5ee2a72bfc5f084725b850717b01a on Polygon)
 
 Tags:: 🎙️ Contagious Interview
 

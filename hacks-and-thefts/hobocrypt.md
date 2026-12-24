@@ -1,6 +1,6 @@
 # Hobocrypt
 
-Date:: August 18, 2020
+Date:: 2020-08-18
 
 Amount Stolen:: $134,000
 

@@ -1,6 +1,6 @@
 # Bitbucket Dev Scam "gglab-mvp-v1"
 
-Date:: October 30th, 2024
+Date:: 2024-10-30
 
 Tags:: 🎙️ Contagious Interview
 

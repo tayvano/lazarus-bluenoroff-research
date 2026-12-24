@@ -1,6 +1,6 @@
 # Theft from Indodax User
 
-Date:: January 22, 2021
+Date:: 2021-01-22
 
 Amount Stolen:: $2,830,000 (88 BTC)
 

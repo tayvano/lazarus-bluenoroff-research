@@ -1,7 +1,7 @@
 # Hiring-Support/Defi-Exchange-Test
 
 
-Date:: July 24th, 2024
+Date:: 2024-07-24
 
 🎙️ Contagious Interview "Defi-Exchange-Test"   
     

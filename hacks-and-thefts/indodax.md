@@ -1,6 +1,6 @@
 # Indodax
 
-Date:: September 2018
+Date:: 2018-09
 
 Amount Stolen:: $24,900,000
 

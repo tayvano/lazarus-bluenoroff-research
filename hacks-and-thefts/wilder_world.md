@@ -1,6 +1,6 @@
 # Wilder World
 
-Date:: March 16, 2024
+Date:: 2024-03-16
 
 Amount Stolen:: $2,314,583
 
@@ -8,7 +8,7 @@ Tags:: 🎙️ Contagious Interview
 
 ---
 
-## Details - March 16
+## Details - 2024-03-16
 
 > On 16 March Wilder World had an unauthorized breach that involved 9 legacy vesting contracts. At 3:07 AM UTC 0x37358Aa5D051B434C23Bad744E56E6A484107272 (Zero Name Service: Deployer) transferred ownership of contract 0x6cA959fbc8e3df1fBeA5d9791De0047E1B3a57C6 (proxy) to 0x6584A486F711eB8aC47aBf78A5C8e218Ee758fa9 (attacker).
 
@@ -25,7 +25,7 @@ Tags:: 🎙️ Contagious Interview
 –[Cerik](https://certik.com/resources/blog/private-key-compromises)
 
 
-## Details - April 2, 2024
+## Details - 2024-04-02
 
 While investigating the GNUS Token Exploit, I traced back 63.47 ETH string of funds to the address 0xa75587029b13632dda5dc40711ebdfc5ddc6bfb5 which exclusively transacts on April 2, 2024. It receives from 0x7829afa127494ca8b4ceef4fb81b78fee9d0e471 ("Zer0 Name 1") and a few other addresses. 
 
@@ -34,7 +34,7 @@ Also on April 2, 2024 0x7829afa127494ca8b4ceef4fb81b78fee9d0e471 transfers the o
 Also on April 2, 2024 0xee2e4fbe10a437e1b1561687d4e5133dd397ab96 (which also receives funds from both the Cloud AI and Murall exploits) receives $276k MEOW Token from 0xc33f704415384d63765e9200cbcfccf3536fe137
 
 
-## Onchain - March 16
+## Onchain - 2024-03-16
 
 - 0xd393224e6ebbfb46c6a09a6fd8acc596f6392402 - Compromised Contract
 - 0x956234670110d154abb591fb46fc3b5a455a3c97 - Compromised Contract
@@ -100,7 +100,7 @@ Also on April 2, 2024 0xee2e4fbe10a437e1b1561687d4e5133dd397ab96 (which also rec
     - 0xa6ba9a87f75d86449b76ff110ecd4a88e5996ff7 - Polygon, Laundry $150k USDT to BSC
 
 - 0xbb823caa668b9de2317cf3c7be5277519f2ff257 - Laundry
-- 0xe02a6d10ea3ef73fec6c87697e0ec07a8021617d - Polygon, from MEXC Apr 5 2024
+- 0xe02a6d10ea3ef73fec6c87697e0ec07a8021617d - Polygon, from MEXC 2024-04-05
 - 0x3e2c1b98277fc061f8ca4868eee9309c61f33a1c - Polygon
 - 0xda581fdf12df38c5281ef73fcb7cf3b4d55e2f1b - Polygon
 - 0xf318d71541a072583ee2f3720b757afb604b4eca - Polygon, Laundry $70k USDT to BSC
