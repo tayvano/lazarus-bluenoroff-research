@@ -2,9 +2,9 @@
 
 Date:: 2020-12-16
 
-Amount Stolen:: $14,000,000
+Date of Laundry:: 2021-07, 2022-05
 
-Laundered:: 2021-07, 2022-05
+Amount Stolen:: $14,000,000
 
 Tags:: 🍎 Applejeus
 

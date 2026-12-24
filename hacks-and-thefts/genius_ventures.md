@@ -2,16 +2,14 @@
 
 Date:: 2024-05-05
 
-Token Exploit Date:: 2024-05-05
-
-Original Key Compromise Date:: 2024-01-25
-
 Amount Stolen:: $1,262,630
 
 Tags:: 🎙️ Contagious Interview
 
 ---
 
+
+# Details
 
 On January 25th, 2024, 0xcfa7db433f7af2fe5902d5f6246f6cb7b92d90e6 was compromised and funds were sent and co-mingled with stolen funds from various known incidents including OKX DEX, CloudAI, Murall, and Linkedin Job Dev Scams.
 
@@ -58,6 +56,11 @@ The Founder/CEO and project spoke about the exploit a bit on Twitter/X, though g
 – [X:SuperGeniusEth (CEO/Founder) - 2024-05-05 19:09 UTC](https://twitter.com/SuperGeniusEth/status/1787197943524810994 )
 
 
+## Timeline
+
+- Token Exploit Date: 2024-05-05
+
+- Original Key Compromise Date: 2024-01-25
 
 
 

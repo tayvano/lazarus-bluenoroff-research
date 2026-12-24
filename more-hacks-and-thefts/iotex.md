@@ -18,6 +18,8 @@ WISDOM: JUST BECAUSE PEOPLE LIE DOESNT MEAN THAT PEOPLE LIE ABOUT **THIS THING.*
 
 The following are the notes I took at the time of the investigation (the above is writen before pushing this up, no idea if i ever finished taking all my notes)
 
+
+
 ## Details
 
 
@@ -132,17 +134,17 @@ Amount Stolen:: $50,000,000
 - 0xad4722240d5f7250bb679dff26386e6de18178f43b51bc97b7b4301e2edd8b46
 - From: 0xc49b5e5b9da66b9126c1a62e9761e6b2147de3e1 - Infini Dev Team
 - To: 0x90210001ffdc5c90645c347a583922c1b9fe8e44 - Sweeper Bot (Mar 2025)
-- Date:: 2025-02-25 07:30
+- Date: 2025-02-25 07:30
 
 - 0x40c1b9d3f386daa18e75366a3dc16a237b13406ad23f5a18062f898bbc870d67
 - From: 0xc49b5e5b9da66b9126c1a62e9761e6b2147de3e1 - Infini Dev Team
 - To: 0xc98963115fd7062a408974d801ca7f2963787687 - Sweeper Bot (Feb 2025)
-- Date:: 2025-02-24 02:16
+- Date: 2025-02-24 02:16
 
 - 0xf44080bcde9784364ad6ed53fd5e4a1dbb47bc6e2a1dc490fe5ece4bbe887815
 - From: 0xc49b5e5b9da66b9126c1a62e9761e6b2147de3e1 - Infini Dev Team
 - To: 0xabcde69d995a1ae7d976f5bcde00050de809ca08 - Sweeper Bot 
-- Date:: 2025-07-24 07:49
+- Date: 2025-07-24 07:49
 
 
 > sweeper script, mark him please my address - 0xc2e810EF34593EfEF14460fBC673845978B1181d

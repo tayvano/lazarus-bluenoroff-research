@@ -18,7 +18,7 @@ G:: 382627
 
 > hey [Victim], see you in 15 mins.
 
-- Persona:: Fake Luca
+- Persona = Fake Luca
 
 - https://x.com/LucaMossini/status/1930257505273229668
 
