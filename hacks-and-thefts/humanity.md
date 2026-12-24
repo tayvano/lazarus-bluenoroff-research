@@ -57,6 +57,58 @@ G:: 529676
 
 - https://x.com/Humanityprot/status/2064281691016048761
 
+### Quantstamp Investigation
+
+- Entry was a phishing email impersonating Bithumb, sent to two people at Humanity. A director clicked and downloaded the attachment on 2026-06-05 02:00 UTC on a Windows machine.
+
+- The attacker copied the MetaMask extension store and the private keys on that machine. That one device held the Ethereum account key, three BSC Safe signer keys, and ~150 operational wallets.
+
+- The hidden `GuestUser` profile was created 2026-06-07 16:56 UTC. The onchain attack ran for ~8 hours on 2026-06-08. Neither Sophos nor Windows Defender caught anything.
+
+- Quantstamp calls the Hancom-signed loader characteristic of DPRK intrusions. The summary doesn't name a group.
+
+- Indicators:
+  - `celuweb[.]com`
+  - `Bithumb_Circulating_Supply_Lockup_Schedule.zip`
+  - `hncagent.exe` (loader, signed with a South Korean Hancom certificate)
+  - `SETALLBROWSERINFO_260209.EXE`
+  - `nissrvs.exe` + `nissrvsu.exe` (posing as Microsoft Defender)
+  - Stas'm RDP Wrapper
+
+- The phishing links use the same skimresources redirect ID (`71026X1587439`) and the same `/wp-includes/js/common/inc/` path as the [2026-03-19](#2026-03-19) lure below.
+
+- [Source: Quantstamp](https://www.humanity.org/hincidentupdate), 2026-06-11
+
+
+### After the Hack
+
+- On 2026-06-27 funds from this theft commingled with funds from the [KelpDAO](./layerzero-kelpdao.md) theft, in tx `5d31655a905b1b39ce1a477268b5084cc821157371860b792e60a3fa4aa24931`. ZachXBT says this suggests a possible overlap between the attackers and rules out the insider theory.
+
+- [Source: ZachXBT](https://t.me/investigations/347), 2026-06-27
+
+- The old H token was sunset on all chains. A new one was airdropped 1:1 from a snapshot taken at 2026-06-08 17:25:35 UTC, leaving out attacker addresses.
+
+- [Source: Humanity](https://x.com/Humanityprot/status/2066825020530127313), 2026-06-16
+
+
+## Further Reading
+
+- https://www.humanity.org/hincidentupdate
+
+- https://drive.google.com/file/d/1QgZvK6GiyrC3XEwe_H8FIU4rMQzJMzXP/view (full Quantstamp report)
+
+- https://x.com/Humanityprot/status/2066825020530127313
+
+- https://t.me/investigations/347
+
+- https://t.me/specterinvestigation/201
+
+- https://cointelegraph.com/news/humanity-protocol-hack-linked-north-korean-actors-quantstamp
+
+- https://rekt.news/humanity-protocol-rekt
+
+
+
 ## Onchain
 
 - 0x576412843c35af26a16cff903363f6dc429f8a2a - Victim ETH Gnosis Safe

@@ -18,6 +18,43 @@ Tags:: 🍆
 
 - bridgers finance again
 
+- Blockaid traced it to one compromised signer key on the minting multisig, which only needed 1 of 3 signatures. The attacker made themselves admin, removed the other owners, and minted. ~$10.4M face value was dumped on DEXs, but thin liquidity left only ~$2.8M – $3.15M in actual proceeds.
+
+- The attacker also used the admin rights to blacklist and burn ~2.7M EURR held by a counterparty.
+
+- [Source: The Block](https://www.theblock.co/news/regulation/2026-05-24-stablrs-eurr-and-usdr-depeg-after-attacker-mints-13-5-million-in-unbacked-tokens-through-multisig-exploit-402429), 2026-05-24
+
+- The attacker address was funded through CCTP on Noble. ZachXBT helped freeze six figures while the attack was still running.
+
+- [Source: ZachXBT](https://t.me/investigations/329), 2026-05-24
+
+- StablR's later count of unauthorized tokens is higher than first reported: ~6.41M EURR + ~14.33M USDR.
+
+- [Source: StablR](https://www.stablr.com/insights/notification-update-25-08-2026), 2026-08-25
+
+- Minting and redemption were still suspended as of 2026-12-17. On 2026-11-06 the shareholders applied to the Maltese court to wind the company up.
+
+- [Source: StablR](https://www.stablr.com/insights/notification-update-06-11-2026), 2026-11-06
+
+
+## Further Reading
+
+- https://t.me/investigations/329
+
+- https://t.me/investigations/330
+
+- https://www.stablr.com/insights/stablr-discloses-cybersecurity-incident-affecting-usdr-and-eurr-token-operations
+
+- https://www.stablr.com/insights/notification-update-25-08-2026
+
+- https://www.stablr.com/insights/notification-update-06-11-2026
+
+- https://www.stablr.com/insights/notification-update-17-12-2026
+
+- https://www.theblock.co/news/regulation/2026-05-24-stablrs-eurr-and-usdr-depeg-after-attacker-mints-13-5-million-in-unbacked-tokens-through-multisig-exploit-402429
+
+
+
 ## Onchain
 
 - 0xea480c23d7b29a515856aafe0dc86f7519965a04 - Attacker

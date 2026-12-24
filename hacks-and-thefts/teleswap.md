@@ -25,6 +25,16 @@ S::
 
 – [Source: zachxbt](https://t.me/investigations/356)
 
+- The BTC was swapped to ETH through Chainflip, consolidated at 0xf870, then sent to Tornado Cash.
+
+
+- [IndagoLabs](https://indagolabs.eu/tracing-the-teleswap-exploit-deanonymizing-tornado-cash-outflows-with-our-tool-multichain-detective/) probable Tornado withdrawal wallets:
+
+- 0x0c43012C3F3c6617E30B848D50f619098B45465A
+
+- 0x039D037000593a65f45193e96bD2e73c7fDF043e
+
+- I have NOT personally confirmed this trail. IF it's them it should connect to all sorts of obviously them shit, icnluding other 🍆 thefts.
 
 
 
@@ -49,6 +59,10 @@ S::
 ## Further Reading
 
 - https://t.me/investigations/356
+
+- https://indagolabs.eu/tracing-the-teleswap-exploit-deanonymizing-tornado-cash-outflows-with-our-tool-multichain-detective/
+
+- https://protos.com/across-allbridge-teleswap-lost-5-7m-to-bridge-hacks-in-past-week/
 
 
 

@@ -10,13 +10,10 @@ G:: 561367
 
 ---
 
-## Details
 
-- https://medium.com/@AFXTrade/afx-bridge-incident-what-happened-what-we-learned-and-what-comes-next-d97387746012
+# Details
 
-- https://x.com/AFX_XYZ/status/2080126901205770734
-
-- https://x.com/blockaid_/status/2080080240265621680
+- AFX attributes the attack to UNC4899 / TraderTraitor
 
 - The malicious withdrawal was authorized by a quorum of hot-validator signatures and then finalized after the dispute period.
 
@@ -158,7 +155,43 @@ We hope that openly sharing this investigation can help strengthen the resilienc
 **Transparency does not undo what happened. But we believe it is the first step toward rebuilding trust. We remain committed to learning from this incident, strengthening our infrastructure, and earning back the confidence of our community through actions — not words.**
 
 
-## Onchain
+
+# Timeline
+
+- 2026-07-09: Someone from a fake company, "Oddium Lab", offered a developer part-time work and had them clone the repo. Its `.git/config` set `core.hooksPath=./app`, so the `git switch` ran a malicious `post-checkout` hook that fetched the first stage, `nvm-init`.
+
+- 2026-07-14: Internal source code downloaded.
+
+- 2026-07-16 02:27 UTC: Malicious Groovy plugin uploaded to JFrog. The attacker also swapped `/usr/sbin/gssproxy` for a trojanized version.
+
+- 2026-07-21 06:46 UTC: The attacker used an API token found in environment files to get into the operations bastion.
+
+- 2026-07-22 18:17 UTC: They ran an Ansible task from the bastion that made a subset of validators download and run the payload from 23.27[.]48.177.
+
+- 2026-07-22 21:27 UTC: The affected validators co-signed the bridge call and the funds left. The trojanized daemon then tried to delete `/var/log/secure`.
+
+- [Source: AFX](https://medium.com/@AFXTrade/a-detailed-post-mortem-on-the-afx-security-incident-57d564ef812f), 2026-07-31
+
+
+# Further Reading
+
+- https://medium.com/@AFXTrade/a-detailed-post-mortem-on-the-afx-security-incident-57d564ef812f
+
+- https://radar.securityalliance.org/3q-2026-threat-intel-summary-2/
+
+- https://www.halborn.com/blog/post/explained-the-afxbridge-hack-july-2026
+
+- https://medium.com/@AFXTrade/afx-bridge-incident-what-happened-what-we-learned-and-what-comes-next-d97387746012
+
+- https://x.com/AFX_XYZ/status/2080126901205770734
+
+- https://x.com/blockaid_/status/2080080240265621680
+
+
+
+
+
+# Onchain
 
 - https://arkm.com/explorer/entity/f5e5fdea-d613-4163-9b71-5414b564199a
 

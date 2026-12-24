@@ -121,3 +121,12 @@ To everyone who has stood by us, thank you. The best is yet to come.
 Yours,
 
 ORO
+
+
+## Further Reading
+
+- https://x.com/oroagents/status/2079371018880041257
+
+- https://x.com/MsftSecIntel/status/2066900551854330340
+
+- https://protos.com/ai-firm-oro-says-north-korean-hacker-stole-600k-worth-of-crypto/

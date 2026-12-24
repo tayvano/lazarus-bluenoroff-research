@@ -43,6 +43,19 @@ G:: 440885
 - cctxtools[.]com               2025-07-23
 - hiring-intellipro[.]com       2025-07-23
 
+- SOCRadar ties 9 of the domains above to the "ClickFake Interview" campaign, which it attributes to Famous Chollima: survicate[.]us, ziggeo[.]tech, insighboard[.]com, spiralboard[.]com, kaltura[.]studio, paxos-video-interviews[.]com, paxos-video-recording[.]com, videohirepro[.]com, video-hiring[.]com
+
+- Fake recruiters send targets to a bogus skills assessment that ends in a copy-paste command. It installs PylangGhost on Windows or GolangGhost on macOS.
+
+- C2: 95.216.92[.]207:8080. Fake driver download: nvidiadriver[.]net
+
+- [Source: SOCRadar](https://socradar.io/research/dprk-clickfake-pylangghost-golangghost-rats/), 2026-07-20
+
+
+## Further Reading
+
+- https://socradar.io/research/dprk-clickfake-pylangghost-golangghost-rats/
+
 
 
 ## Onchain

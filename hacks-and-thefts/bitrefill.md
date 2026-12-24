@@ -18,8 +18,25 @@ Tags:: 🍆
 
 - I need to finish this shit
 
+- Initial access was a compromised employee laptop. A legacy credential was taken from it, which opened a snapshot containing production secrets, which then led to parts of the database and some hot wallets.
+
+- Bitrefill first noticed odd purchasing patterns at suppliers: the attackers were abusing gift card stock and supply lines while also draining hot wallets.
+
+- ~18,500 purchase records were accessed (emails, crypto payment addresses, IPs). ~1,000 of those had encrypted customer names, treated as exposed because the keys may have been taken too.
+
+- Bitrefill attributes it to Lazarus / Bluenoroff based on MO, malware, onchain tracing, and reused IPs and email addresses. It did not disclose the amount lost. zeroShadow, SEAL, Recoveris, and fearsoff helped with the response.
+
+- [Source: Bitrefill](https://x.com/bitrefill/status/2033931580352221656), 2026-03-17
+
+
+
+## Further Reading
+
 - https://www.reversinglabs.com/blog/graphalgo-campaign-respawned
 
+- https://x.com/bitrefill/status/2033931580352221656
+
+- https://www.theblock.co/news/regulation/2026-03-17-crypto-ecommerce-bitrefill-discloses-cyberattack-north-koreas-lazarus-potential-suspect-393974
 
 
 

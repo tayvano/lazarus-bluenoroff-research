@@ -9,6 +9,32 @@ G:: 559978
 
 ---
 
+## Details
+
+- PolinRider poisons the GitHub repos of real developers. From an infected machine it force-pushes malware into every repo the developer can write to, keeping the original author, message, and date so the history looks normal.
+
+- Payloads sit in build configs (tailwind, postcss, next, hardhat, etc.), fake font files, and `.vscode/tasks.json` entries set to `runOn: folderOpen`. The loaders read their C2 address from blockchain transactions.
+
+- It was first flagged publicly by OpenSourceMalware in March 2026. By November, Apiiro counted at least 7,609 infected repos across 2,330 accounts. Researchers link it to Contagious Interview.
+
+- [Source: Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/), 2026-11-29
+
+
+## Further Reading
+
+- https://labs.cloudsecurityalliance.org/research/csa-research-note-polinrider-github-repo-poisoning-20261129/
+
+- https://socket.dev/blog/polinrider-north-korea-linked-supply-chain-campaign-expands
+
+- https://socket.dev/blog/polinrider-github-packagist
+
+- https://threats.wiz.io/all-incidents/polinrider-campaign-dprk-linked-supply-chain-attack-infects-github-repositories
+
+- https://x.com/omeragoldberg/status/2052500464370123195
+
+
+---
+
 
 
 ## Wildcat
@@ -19,6 +45,12 @@ G:: 559978
 
 
 - https://github.com/laurenceday/wildcat-git-incident
+
+- On 2026-04-27 between 17:55 and 18:05 UTC, a Wildcat developer's stolen GitHub credentials were used to force-push malware to seven Wildcat repos. Two were public: `v2-protocol` and `subgraph`.
+
+- The developer's personal wallet was then drained of ~7,000 USDC. No user funds, live services, contracts, or multisig signers were affected.
+
+- Wildcat attributes it to UNC5342 / Contagious Interview / Famous Chollima. The TRON address `TMfKQEd7TJJa5xNZJZ2Lep838vrzrs7mAP` also appears in Ransom-ISAC's October 2025 "Cross-Chain TxDataHiding" writeup.
 
 ## Onchain
 
@@ -43,6 +75,12 @@ G:: 559978
 ## Chaos Labs
 
 Date:: 2026-05-01
+
+- Chaos Labs says the attack only reached operational wallets used for routine onchain operations, and that its oracle network was never breached. It rotated all keys.
+
+- It says authorities and responders described the activity as consistent with a nation-state attack. The post doesn't name DPRK, PolinRider, or an amount.
+
+- [Source: Omer Goldberg](https://x.com/omeragoldberg/status/2052500464370123195), 2026-05-07
 
 - 0x5d49dbcdd300aecc2c311cfb56593e71c445d60d - Victim
 - 0x5c76d66c2a4a9e59d78f7d7011731bb70b364894

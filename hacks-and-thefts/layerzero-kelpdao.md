@@ -10,25 +10,76 @@ Tags:: 👛
 ----
 
 
-## Details
+# Details
 
-- https://x.com/josefabregab/status/2045645837527564445
-- https://x.com/banteg/status/2045614712381923530
-- https://x.com/lilbagscientist/status/2045621121098174798
-- https://x.com/stonecoldpat0/status/2045626587123679427
-- https://x.com/ImperiumPaper/status/2045883103105737006
-- https://x.com/LayerZero_Core/status/2046081551574983137
-- https://x.com/KelpDAO/status/2046332070277091807
-- https://radar.securityalliance.org/initial-takeaways-layerzero-dvn-incident/
+### LayerZero Incident Report
+
+- 2026-03-06 12:59 UTC: A LayerZero Labs developer on the RPC team was socially engineered into cloning a malicious GitHub repo. It dropped FLATROOF and ROOFDECK on their Mac. EDR missed it.
+
+- 2026-03-30 – 2026-04-16: The attacker used the developer's stolen session keys to get into GCP and GitHub, through ExpressVPN, NordVPN, and Mullvad.
+
+- 2026-04-16 – 2026-04-18: They moved through GKE and patched the running `op-geth` process in memory on two clusters. The poisoned nodes lied to the DVN and gave correct answers to LayerZero's own monitoring.
+
+- 2026-04-18 16:30 UTC: They DoS'd the external RPC providers, which forced failover to the poisoned internal nodes.
+
+- 2026-04-18 17:35 UTC: 116,500 rsETH unlocked. It worked because the rsETH channel was set to a 1-of-1 DVN. DVN signing keys were not compromised.
+
+- CrowdStrike and Mandiant attribute it to DPRK with high confidence, and to UNC4899 / TraderTraitor with medium confidence.
+
+- Indicators:
+  - `github[.]com/pi2infra-can-4/gtn-candidate-repo.git`
+  - `registry.hashicorp-aws[.]com` + `diagnose.hashicorp-aws[.]com` (fake Terraform registry)
+  - `io.caiai[.]net` + `technicais.sytes[.]net` (FLATROOF C2, also uses Telegram)
+  - `commsouthindia[.]com` (ROOFDECK C2, also uses Nostr relays)
+  - `f1df3737c972c5caf070d21a86f132648e6fe1ca07ba541c73eb30f1e4e96390` (terraform-provider-awsbeta_v1.0.0)
+  - `6328567511d88fdc2ae0939c5ef17b7a63d2a833881900de018a4f12f4982525` (FLATROOF, SystemUpdate)
+  - `61a110681a70af3dc21634558e12b1c00964f0cf48e90c89896eb0fda1e60b2d` (ROOFDECK, iSync)
+  - `ce8a08a888457dd6f44041acbef5db011edf5c6cda29fe603f653087d62f4a5f` (op-geth launcher, carved from memory)
+  - `5a90ae020ae40965848b7a344cd6e1439b63ab6c56489d4a16c2cfb97ecb034b` (op-geth monitor, librpcmon.so, carved from memory)
+
+- [Source: LayerZero](https://layerzero.network/publications/kelpdao-incident-report.pdf), 2026-05-18
+
+
+### After the Hack
+
+- By 2026-06-01 the attacker had laundered nearly all of the ~$220M that wasn't frozen, going through Wasabi and then Tornado Cash.
+
+- [Source: Cointelegraph](https://cointelegraph.com/news/kelp-dao-recovery-hacker-launders-most-funds-293m-exploit), 2026-06-01
+
+- The 30,766 ETH frozen on Arbitrum got tied up in court. On 2026-05-01 people holding unpaid judgments against North Korea got an SDNY order blocking the DAO from moving it. On 2026-05-08 the judge allowed a transfer to an Aave-controlled wallet, with ownership still to be decided. *I found no report of a final ruling.*
+
+- [Source: BeInCrypto](https://finance.yahoo.com/markets/crypto/articles/arbitrum-kelpdao-freeze-backfires-us-160122096.html), 2026-05-02 + [Source: Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/arbitrum-dao-granted-liability-reprieve-210148365.html), 2026-05-11
+
+- On 2026-06-27 funds from this theft commingled with funds from the [Humanity](./humanity.md) theft.
+
+- [Source: ZachXBT](https://t.me/investigations/347), 2026-06-27
+
+
+# Further Reading
+
+- https://gist.github.com/banteg/705d0284513b74ad20f61d90f5b5de62
 - https://governance.aave.com/t/rseth-incident-report-april-20-2026/24580
-- https://x.com/OAK_Res/status/2046637948205170813
+- https://layerzero.network/blog/kelpdao-incident-statement
+- https://layerzero.network/blog/layerzero-labs-kelpdao-incident-report
+- https://layerzero.network/publications/kelpdao-incident-report.pdf
+- https://radar.securityalliance.org/initial-takeaways-layerzero-dvn-incident/
+- https://t.me/investigations/314
+- https://t.me/investigations/316
+- https://t.me/investigations/347
+- https://x.com/banteg/status/2045614712381923530
+- https://x.com/ImperiumPaper/status/2045883103105737006
+- https://x.com/josefabregab/status/2045645837527564445
+- https://x.com/KelpDAO/status/2046332070277091807
 - https://x.com/KelpDAO/status/2051754226351771772
+- https://x.com/LayerZero_Core/status/2046081551574983137
 - https://x.com/LayerZero_Core/status/2052876712653013173
+- https://x.com/lilbagscientist/status/2045621121098174798
+- https://x.com/OAK_Res/status/2046637948205170813
+- https://x.com/stonecoldpat0/status/2045626587123679427
 - https://x.com/tayvano_/status/2046691431390327151
 
 
-
-## Rugging DPRK
+### Rugging DPRK
 
 - https://arbiscan.io/tx/0x5618044241dade84af6c41b7d84496dc9823700f98b79751e257608dac570f6b
 - https://x.com/arbitrum/status/2046435443680346189

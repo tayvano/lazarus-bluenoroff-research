@@ -27,8 +27,32 @@ G:: 490104
 
 > We will share further updates as more information is confirmed .
 
-[Source: @zignaly](https://x.com/zignaly/status/2041506978036404235)
+- [Source: @zignaly](https://x.com/zignaly/status/2041506978036404235)
 
+- 2026-04-09: Zignaly said the incident looked contained, with no sign of a wider platform compromise, and that all funds would be made whole.
+
+- [Source: @zignaly](https://x.com/zignaly/status/2042203477288579131)
+
+- 2026-04-17: Account reconciliation was finished, all balances verified, and the platform set to reopen on April 21.
+
+- [Source: @zignaly](https://x.com/zignaly/status/2045196423382344132)
+
+- 2026-10-15: Zignaly announced it is closing down to focus on ZIG Finance. The announcement doesn't mention the hack.
+
+- [Source: @zignaly](https://x.com/zignaly/status/2110784805474546034)
+
+- No root cause or amount was ever published in these statements.
+
+
+## Further Reading
+
+- https://x.com/zignaly/status/2041506978036404235
+
+- https://x.com/zignaly/status/2042203477288579131
+
+- https://x.com/zignaly/status/2045196423382344132
+
+- https://x.com/zignaly/status/2110784805474546034
 
 
 

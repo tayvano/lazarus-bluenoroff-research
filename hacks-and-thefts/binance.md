@@ -2,7 +2,7 @@
 
 Date:: 2026-10-29
 
-Time:: 20:05 (EVM 20:20)
+Time:: 20:05 UTC (EVM 20:20)
 
 Amount Stolen:: $6,360,000,000
 
@@ -11,27 +11,66 @@ Amount Stolen:: $6,360,000,000
 
 ## Details
 
-- https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history
 
+### Binance Initial Report
+
+- September 2026: Engineer B was recruited on a job platform by a fake company. After two interviews, B cloned a malicious "assignment" repo onto a work computer. It swapped the real `pyenv` for a malicious one, and endpoint protection missed it.
+
+- October 20: From B's machine, the attacker used an internal AI tool to take over Engineer A and Engineer C. A's computer had a container deployment token.
+
+- October 29 17:15 – 19:56: The attacker logged into C's computer, used A's credentials to deploy a container, and ran the script that reached the wallet signing service.
+
+- 20:05 UTC: Transfers begin. The attacker also used the signing service to approve EIP-7702 delegations on a hot wallet, so halting withdrawals didn't stop the drain. The last transfer landed at 23:56 UTC and the delegation was cleared at 00:10 UTC.
+
+- Binance puts it at ~$6.34B taken and ~$2.85B frozen or intercepted, and is covering the loss itself.
+
+- [Source: Binance](https://x.com/binance/status/2117626126214504729), 2026-11-03
+
+
+### Attribution
+
+- 2026-10-31: The FBI attributed the theft to TraderTraitor and published 628 addresses.
+- [Source: FBI](https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack)
+
+- 2026-11-05: SEAL releases various IOCs associated with TraderTraitor, including CITA Labs.
+- [Source: SEAL](https://radar.securityalliance.org/tradertraitor-vs-contagious-interview-a-look-at-binances-initial-incident-report/)
+
+- 2026-11-12: The DOJ said more than $2.7B was frozen, with court approval to seize or restrain over $1.2B of it.
+- [Source: DOJ](https://www.justice.gov/usao-cdca/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency)
+
+- 2026-12-17: The FBI warned that TraderTraitor had run CITA Lab as a front since at least late July. The notice doesn't name Binance. Domains: citalab[.]com, citalab[.]net, git.citalab[.]com, git.citalab[.]net
+- [Source: FBI / IC3](https://www.ic3.gov/PSA/2026/PSA261217)
+
+- 2026-12-21: The fake company was "CITA Lab". Binance confirmed this to Bloomberg. The recruiter first reached the engineer on MaiMai.
+- [Source: Bloomberg](https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance)
+
+
+
+
+## Further Reading
+
+- https://radar.securityalliance.org/tradertraitor-vs-contagious-interview-a-look-at-binances-initial-incident-report/
+- https://t.me/specterinvestigation/237
+- https://therecord.media/fbi-blames-tradertraitor-for-binance-hack
+- https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance
 - https://www.elliptic.co/insights/binance-largest-hack-in-history/
-
+- https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack
+- https://www.ic3.gov/PSA/2026/PSA261217
+- https://www.insurancejournal.com/news/international/2026/12/21/896612.htm
+- https://www.justice.gov/usao-cdca/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency
+- https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history
 - https://www.wsj.com/finance/currencies/binance-founder-says-exchange-may-be-victim-of-biggest-ever-crypto-heist-24a82e5f
-
-- https://x.com/binance/status/2115993361517891592
-
+- https://x.com/_RichardTeng/status/2116072080525656150
 - https://x.com/banteg/status/2115913787714712043
-
-- https://x.com/tanuki42_/status/2115997720980902014
-
+- https://x.com/binance/status/2115993361517891592
+- https://x.com/binance/status/2116089661408108712
+- https://x.com/binance/status/2117626126214504729
+- https://x.com/jessicasmw/status/2116052716132970889
 - https://x.com/jony_levin/status/2116020833227587637
-
+- https://x.com/tanuki42_/status/2115997720980902014
 - https://x.com/tanuki42_/status/2116030971925475471
 
-- https://x.com/_RichardTeng/status/2116072080525656150
 
-- https://x.com/jessicasmw/status/2116052716132970889
-
-- https://x.com/binance/status/2116089661408108712
 
 ## Onchain
 

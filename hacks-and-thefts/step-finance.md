@@ -32,6 +32,15 @@ Tags:: 🔑
 
 - [Step Finance](https://x.com/StepFinance_/status/2018379876642804213), 2026-02-02
 
+- On 2026-02-23 Step Finance, SolanaFloor, and Remora Markets all shut down for good. They had looked for financing or a buyer after the hack and found neither. STEP holders were promised a buyback based on a pre-hack snapshot, and Remora rToken holders a redemption process.
+
+- [Source: Step Finance](https://x.com/StepFinance_/status/2025986934112145849), 2026-02-23
+
+- On 2026-07-04 the attacker deposited 15,998 ETH (~$28.2M) into Tornado Cash, in the same five hours that the UXLINK attacker deposited 6,000 ETH.
+
+- [Source: Specter](https://t.me/specterinvestigation/213), 2026-07-04
+
+
 
 ## Further Reading
 
@@ -47,6 +56,11 @@ Tags:: 🔑
 
 - https://rekt.news/step-finance-rekt
 
+- https://x.com/StepFinance_/status/2025986934112145849
+
+- https://t.me/specterinvestigation/213
+
+- https://therecord.media/step-finance-cryptocurrency-theft-shutdown
 
 
 

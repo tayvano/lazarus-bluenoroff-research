@@ -157,6 +157,29 @@ Tags:: 🍎
 
 ## Details
 
+### [Source: Drift](https://x.com/DriftProtocol/status/2040611161121370409), 2026-04-05
+
+- This was a six-month operation. In fall 2025 a group posing as a quant trading firm approached Drift contributors at a major crypto conference, then kept meeting them in person at conferences in several countries.
+
+- From December 2025 to January 2026 they onboarded an Ecosystem Vault on Drift and deposited over $1M of their own money.
+
+- Possible ways in: one contributor cloned a repo the group shared as a vault frontend, possibly triggering the VSCode / Cursor open-folder code execution issue. Another installed a TestFlight app presented as the group's wallet product.
+
+- Their Telegram chats and malware were wiped right as the exploit happened.
+
+- The people who showed up in person were not North Korean nationals.
+
+- With SEAL 911's help, Drift linked it at medium-high confidence to the actors behind the [Radiant](./radiant.md) hack (UNC4736 / AppleJeus / Citrine Sleet), from fund flows and overlapping personas. Mandiant had not attributed it at that point.
+
+
+### [Source: Drift Foundation](https://x.com/DriftFDN/status/2105301927865237620), 2026-09-30
+
+- Mandiant has since identified the attacker as **UNC6862**, a North Korean group.
+
+- Total taken: ~$295.4M, bridged to ~130,259 ETH across four wallets. Three of them have not moved and hold 107,165 ETH.
+
+- The fourth sent ~23,094 ETH to Tornado Cash on 2026-07-23. ~$9.2M has been frozen since the attacker moved funds through Tornado in August.
+
 
 ### [Source: trentdotsol](https://x.com/trentdotsol/status/2039573012069150992)
 
@@ -326,8 +349,23 @@ then launderer transferred funds to an eth address via @wormhole which was funde
 
 
 
+## Further Reading
 
-
+- https://app.squads.so/squads/AiLGdNitMjv8n5HMS7HAdV2kaeJZZFd4jdfn5xp1PKrW/transactions
+- https://github.com/drift-labs/protocol-v2/blob/27e0e0535a72b66d450968532f0f2b148bc5fef7/programs/drift/src/instructions/admin.rs#L5269
+- https://therecord.media/drift-crypto-theft-post-mortem-north-korea
+- https://www.lazarusbounty.com/en/DRIFT
+- https://x.com/_0xaryan/status/2039405262034059375
+- https://x.com/armaniferrante/status/2039411306806284520
+- https://x.com/DriftFDN/status/2105301927865237620
+- https://x.com/DriftProtocol/status/2040611161121370409
+- https://x.com/Neodyme/status/2039463440197251093
+- https://x.com/Neodyme/status/2039463457045545366
+- https://x.com/r0bre/status/2039462223165161611
+- https://x.com/r0bre/status/2039515142560367027
+- https://x.com/tanuki42_/status/1905256574773321913
+- https://x.com/TheSoftwareJedi/status/2039464884371652852
+- https://x.com/trentdotsol/status/2039573012069150992
 
 
 

@@ -25,6 +25,10 @@ S:: 4347
 
 - http://216.250.251.187:1224/api/checkStatus
 
+- Public teardown of this same repo and C2: the payload is hidden at line 17 of `routes/api/auth.js`, behind hundreds of spaces. It runs as soon as the server starts, sends all of `process.env` to the C2, and evals whatever the C2 returns every 5 seconds. The author describes it as a BeaverTail-style loader leading to an InvisibleFerret stealer.
+
+- [Source: Francesco Oghabi](https://github.com/francesco-oghabi/lazarus-contagious-interview) + [writeup](https://oghabi.it/en-us/blog/lazarus-contagious-interview-fake-job-malware/)
+
 - https://www.linkedin.com/in/taylor-martin-7a7a69132/
 
 - 0x3804350421370D47Ff3B74A1a83fA19cA75ecF7C

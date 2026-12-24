@@ -23,6 +23,24 @@ Tags:: 💼
 
 - [Source: Elliptic](https://www.elliptic.co/blog/bybit-exploit-12-months-on-the-dprk-threat-continues)
 
+- Tenexium's site went offline on 2026-01-01, at the same time as ~$2.5M in liquidity left the project's treasury wallet. The site and GitHub page now return errors and the team never made a public statement.
+
+- The domain and the X account were only set up in September 2025. Elliptic thinks DPRK operatives likely pulled the liquidity and laundered it, but says it's *not confirmed* that the whole project was a DPRK front from the start.
+
+- [Source: Elliptic](https://www.elliptic.co/insights/bybit-exploit-12-months-on-the-dprk-threat-continues/), 2026-02-16
+
+- Subnet Edge puts the loss at ~$2.8M.
+
+- [Source: Subnet Edge](https://subnetedge.substack.com/p/exploit), 2026-01-02
+
+
+## Further Reading
+
+- https://www.elliptic.co/insights/bybit-exploit-12-months-on-the-dprk-threat-continues/
+
+- https://subnetedge.substack.com/p/exploit
+
+- https://x.com/bax1337/status/2006773324769276030
 
 
 ## Onchain

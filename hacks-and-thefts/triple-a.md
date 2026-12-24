@@ -69,7 +69,27 @@ S::
 
 - Source: https://x.com/TripleAHQ/status/2081622020932948328
 
+- Entry was social engineering of someone on the engineering team, across several channels, with impersonation and a live call.
 
+- From there the attacker escalated privileges, deployed more malware, got into production databases, and used legitimate API credentials to push withdrawals.
+
+- Triple-A detected it at ~02:39 GMT on 2026-07-25 and restored services at ~05:15. The wallets belonged to its Singapore entity. It has not published a loss figure or an attribution.
+
+- Sygnia is running forensics and zeroShadow the tracing, alongside MAS and the Singapore Police Force.
+
+- [Source: Triple-A](https://www.triple-a.io/newsroom/incident-post-mortem), 2026-08-21
+
+
+
+## Further Reading
+
+- https://www.triple-a.io/newsroom/incident-post-mortem
+
+- https://x.com/TripleAHQ/status/2081622020932948328
+
+- https://t.me/specterinvestigation/218
+
+- https://t.me/specterinvestigation/220
 
 
 

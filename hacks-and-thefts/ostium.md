@@ -32,6 +32,34 @@ S:: 4442
 
 - google[.]meet[.]us[.]org/krq-exar-svp
 
+- 14:18:23 – 14:23:52 UTC: 23,752,746 USDC was taken from the public OLP vault in eight transactions. The attacker first tested with 100 USDC, then took ~11.86M in one batch 25 seconds later.
+
+- The attacker had access to Ostium's offchain price infrastructure and submitted fake BTC-USD reports, opening at $5,000 and closing at $60,000. They used forwarders the protocol already trusted. Ostium found no evidence of a contract bug or multisig compromise.
+
+- The vault circuit breaker stopped further withdrawals. Contracts were frozen by 15:14 UTC. Trader collateral was not touched. Trading resumed July 23.
+
+- Forwarder contract used: `0xfE12F6360000dE49D5506d52eE5aC4bC9Dd5bd2E`
+
+- [Source: Ostium](https://x.com/Ostium/status/2082540358219747422), 2026-07-29
+
+- The recovery portal opened 2026-09-30. 3,321 of 3,666 affected wallets get repaid in full (losses of $1,000 or less). ~649,967 USDC has been recovered.
+
+- [Source: TokenPost](https://www.tokenpost.com/news/technology/25878)
+
+- `team.live.us[.]org` (see [2026-04-03 Overlap](#2026-04-03-overlap)) is in Wiz's IOC list for JINX-0164. Wiz notes similarities to UNC1069 / Sapphire Sleet, but no infrastructure overlap with publicly tracked North Korean groups. *The Wiz report predates this theft and doesn't mention Ostium.*
+
+- [Source: Wiz](https://www.wiz.io/blog/threat-actors-target-crypto-orgs), 2026-05-27
+
+
+## Further Reading
+
+- https://x.com/Ostium/status/2082540358219747422
+
+- https://www.halborn.com/blog/post/explained-the-ostium-hack-july-2026
+
+- https://thedefiant.io/news/hacks/ostium-recovery-plan-repays-3321-wallets-in-full-leaves-345-to-choose
+
+
 
 ## Onchain
 
