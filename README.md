@@ -45,18 +45,18 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 
 |      | Tay's Totals       | Tay's Count | Chain's Totals     | Chain's Count | TRM's Totals       | TRM's Counts | UN Totals          | UN Counts |
 | ---- | ------------------ | ----------- | ------------------ | ------------- | ------------------ | ------------ | ------------------ | --------- |
-| 2016 | $      1,500,000   |     1       | $     1,500,000    |     1         | 0                  | n/a          | 0                  |  0        |
-| 2017 | $     88,784,000   |     6       | $    29,200,000    |     4         | $100,000,000       | n/a          | $ 88,640,000       |  6        |
-| 2018 | $    456,265,000   |    18       | $   522,300,000    |    10         | $400,000,000       | n/a          | $447,600,000       | 11        |
-| 2019 | $    207,814,000   |    11       | $   271,100,000    |     9         | $200,000,000       | n/a          | $209,272,000       |  8        |
-| 2020 | $    327,443,000   |    15       | $   300,900,000    |     5         | $290,000,000       | n/a          | $300,200,000       |  4        |
-| 2021 | $    534,565,330   |    22       | $   506,000,000    |    11         | $250,000,000       | n/a          | $175,600,000       |  6        |
-| 2022 | $    805,068,882   |    16       | $ 1,100,000,000    |    14         | $850,000,000       | n/a          | $991,700,000       |  5        |
-| 2023 | $    647,242,180   |    27       | $   660,000,000    |    20         | $600,000,000       | n/a          | $753,019,000       | 17        |
-| 2024 | $    990,531,667   |    61       | $ 1,300,000,000    |    49         |                    |              |                    |           |
-| 2025 | $  2,057,395,756   |    82       | $ 2,020,000,000    |               |                    |              |                    |           |
-| 2026 | $  7,603,439,472   |    41       | $ 8,000,000,000    |    41         |                    |              |                    |           |
-|      |**$13,720,049,287** | **300**     | **$6,711,000,000** | **123**       | **$2,690,000,000** | n/a          | **$2,966,031,000** | **57**    |
+| 2016 | $      1,500,000   |     1       | $       1,500,000  |     1         | 0                  | n/a          | 0                  |  0        |
+| 2017 | $     88,784,000   |     6       | $      29,200,000  |     4         | $100,000,000       | n/a          | $ 88,640,000       |  6        |
+| 2018 | $    456,265,000   |    18       | $     522,300,000  |    10         | $400,000,000       | n/a          | $447,600,000       | 11        |
+| 2019 | $    207,814,000   |    11       | $     271,100,000  |     9         | $200,000,000       | n/a          | $209,272,000       |  8        |
+| 2020 | $    327,443,000   |    15       | $     300,900,000  |     5         | $290,000,000       | n/a          | $300,200,000       |  4        |
+| 2021 | $    534,565,330   |    22       | $     506,000,000  |    11         | $250,000,000       | n/a          | $175,600,000       |  6        |
+| 2022 | $    805,068,882   |    16       | $   1,100,000,000  |    14         | $850,000,000       | n/a          | $991,700,000       |  5        |
+| 2023 | $    647,242,180   |    27       | $     660,000,000  |    20         | $600,000,000       | n/a          | $753,019,000       | 17        |
+| 2024 | $    990,531,667   |    61       | $   1,300,000,000  |    49         |                    |              |                    |           |
+| 2025 | $  2,057,395,756   |    82       | $   2,020,000,000  |               |                    |              |                    |           |
+| 2026 | $  7,603,439,472   |    41       | $   7,900,000,000  |    41         |                    |              |                    |           |
+|      |**$13,720,049,287** | **300**     |**$14,611,000,000** | **164**       |**$2,690,000,000**  | n/a          | **$2,966,031,000** | **57**    |
 
 
 
@@ -866,25 +866,39 @@ Used to just be all the Bluenoroff hacks. Back when I was not insane. Now it's a
 
 ### Chainalysis
 
+2022:
+
 - [Chainalysis: 2022 Biggest Year Ever For Crypto Hacking with $3.8 Billion Stolen, Primarily from DeFi Protocols and by North Korea-linked Attackers](https://www.chainalysis.com/blog/2022-biggest-year-ever-for-crypto-hacking/)
 
+
+2023:
+
+- ![](./images/chainalysis-2016_2023_01.png)
+
 - [Chainalysis: Funds Stolen from Crypto Platforms Fall More Than 50% in 2023, but Hacking Remains a Significant Threat as Number of Incidents Rises](https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2024/)
+
+
+2024:
+
+- ![](./images/chainalysis-2016_2024_01.png)
+
+
+2025:
+
+- ![](./images/chainalysis-2016_2025_01.jpg)
 
 - [Chainalysis: $2.2 Billion Stolen from Crypto Platforms in 2024, but Hacked Volumes Stagnate Toward Year-End as DPRK Slows Activity Post-July](https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2025/)
 
 - [Chainalysis: North Korea Drives Record $2 Billion Crypto Theft Year, Pushing All-Time Total to $6.75 Billion](https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2026/)
 
-2025:
 
-![](./images/chainalysis-2016_2025_01.jpg)
+2026:
 
-2024:
+- ![](./images/chainalysis-2016_2026_01.png)
 
-![](./images/chainalysis-2016_2024_01.png)
+- [Chainalysis: Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats](https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/)
 
-2023:
 
-![](./images/chainalysis-2016_2023_01.png)
 
 
 ### TRM
