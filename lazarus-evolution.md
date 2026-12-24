@@ -41,12 +41,98 @@
 - Slow Pisces (aka [Jade Sleet](https://github.blog/security/vulnerability-research/security-alert-social-engineering-campaign-targets-technology-industry-employees/), [UNC4899](https://cloud.google.com/blog/topics/threat-intelligence/north-korea-supply-chain/)): This group has targeted blockchain and cryptocurrency companies. It was also involved in a supply chain attack targeting a U.S.-based software platform and is known for distributing a series of malicious applications called [TraderTraitor](https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-108a).
 - Sparkling Pisces (aka [APT43 [PDF]](https://services.google.com/fh/files/misc/apt43-report-en.pdf), [Emerald Sleet](https://www.microsoft.com/en-us/security/security-insider/intelligence-reports/digital-threats-from-east-asia-increase-in-breadth-and-effectiveness), [Kimsuky](https://thehackernews.com/2024/03/n-korea-linked-kimsuky-shifts-to.html), [THALLIUM](https://blogs.microsoft.com/on-the-issues/2019/12/30/microsoft-court-action-against-nation-state-cybercrime/)): This group conducts intelligence collection and has used cybercrime to fund espionage.
 
+
+
 ---
+
+
 
 # Clusters
 
 
-## 🔑 Fake VC Shit: SquidSquad / DPRK-SQ / SQSQ / Bluenoroff / Sapphire Sleet / DangerousPassword 
+
+## 👛 The Big Boys: TraderTraitor / DPRK-TR / TRTR / Jade Sleet / Slow Pisces / UNC4899
+- The big boys, the insane on-chain laundry sessions. Targets technical / backend guys with fake job offers or requests for help.
+- Targets blockchain companies through spear-phishing messages, fake job offers
+- It was also involved in a supply chain attack targeting a U.S.-based software platform and is known for distributing a series of malicious applications called TraderTraitor.
+- Messages employees, particularly those in system administration or software development roles, on various communication platforms, intended to gain access to these start-up and high-tech companies
+- Today: Job offers and/or skills tests in python, sql, etc. Github, malicious npm packages are utilized. Personas on Linkedin usually white and impersonating/cloned legit profile. Github repos may be private. Conversation style usually more casual, conversational, adaptable? 
+- Before: Same except ultimately deliverered malicious electron trading apps
+- More time passes between compromise and theft (at times 6+ months) making it especially hard to identify intiial social engineering that led to compromise.
+- May be the work of operators previously responsible for broader APT38 activity
+- On-chain Observations: Express VPN, occasional leak of Ryugyong-dong IPs
+- Example applications (all designed to appear as legitimate cryptocurrency trading or portfolio management tools): TokenAIS, CryptAIS, CreAI Deck, AlticGO, and Esilet
+- Past Attacks: Binance, AFX, LayerZero/KelpDAO, Bybit/Safe, Phemex, XT, Indodax, WazriX, DMM Bitcoin, Poloniex, HTX/Heco, Stake, Coinex, Alphapo, Coinspaid, Atomic Wallet, Harmony, Ronin
+- [Dec 2026 | The Mystery Firm Behind a Record $6.3 Billion Heist at Binance](https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance)
+- [Dec 2026 | North Korean TraderTraitor Operated Fictitious Company "CITA Lab" to Target Blockchain and Cryptocurrency Company DevOps Employees](https://www.ic3.gov/PSA/2026/PSA261217)
+- [Nov 2026 | TraderTraitor vs Contagious Interview - A Look at Binance's Initial Incident Report](https://radar.securityalliance.org/tradertraitor-vs-contagious-interview-a-look-at-binances-initial-incident-report/)
+- [Nov 2026 | Binance: Initial Findings and Response Update](https://x.com/binance/status/2117626126214504729)
+- [Oct 2026 | FBI: North Korea Responsible for $6 Billion+ Binance Attack](https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack)
+- [Oct 2026 | ZScaler: Suspected TraderTraitor Group Uses Trojanized Terraform Provider to Deliver Cross-Platform Malware](https://www.zscaler.com/blogs/security-research/suspected-tradertraitor-group-uses-trojanized-terraform-provider-deliver)
+- [Sep 2026 | Bitget: Timeline, Impact and Security Response](https://www.bitget.com/academy/bitget-security-incident-what-happened-timeline-impact-response)
+- [Sep 2026 | Bitget: Incident Report by SlowMist](https://github.com/slowmist/Knowledge-Base/blob/master/open-report-V2/incident-response/SlowMist%20Investigation%20Progress%20Report%20-%20Bitget_en-us.pdf)
+- [Sep 2026 | SentinelOne: Don’t Call Us, We’ll Call Your APIs | TraderTraitor Backdoors Resurface on Victim With No Crypto Ties](https://www.sentinelone.com/labs/dont-call-us-well-call-your-apis-tradertraitor-backdoors-resurface-on-victim-with-no-crypto-ties/#weaponized-terraform-coding-projects)
+- [Jul 2026 | AFX: A Detailed Post-Mortem on the AFX Security Incident](https://medium.com/@AFXTrade/a-detailed-post-mortem-on-the-afx-security-incident-57d564ef812f)
+- [May 2026 | LayerZero: KelpDAO Incident Report](https://layerzero.network/publications/kelpdao-incident-report.pdf)
+- [May 2025 | Bit ByBit - emulation of the DPRK's largest cryptocurrency heist](https://www.elastic.co/security-labs/threat-command/bit-bybit#malicious-python-application)
+- [Feb 2025 | Cryptocurrency APT Intelligence: Unveiling Lazarus Group’s Intrusion Techniques](https://slowmist.medium.com/cryptocurrency-apt-intelligence-unveiling-lazarus-groups-intrusion-techniques-a1a6efda7d34)
+- [Jul 2024 | TraderTraitor Lure Examples (2024)](https://x.com/tayvano_/status/1810455269404819630)
+- [Jun 2024 | North Korean Government-Backed Groups Targeting Brazil](https://cloud.google.com/blog/topics/threat-intelligence/cyber-threats-targeting-brazil#:~:text=In%20early%202024%2C%20PUKCHONG%20(UNC4899)%20targeted%20cryptocurrency%20professionals%20in%20multiple%20regions)
+- [Jul 2023 | Social engineering campaign targets technology industry employees](https://github.blog/2023-07-18-security-alert-social-engineering-campaign-targets-technology-industry-employees/)
+- [Jul 2023 | The CoinsPaid Hack Explained: We Know Exactly How Attackers Stole and Laundered $37M USD](https://coinspaid.com/company-updates/the-coinspaid-hack-explained/#:~:text=Fake%20Linkedin%20recruiting%2C%20bribing%20and%20manipulating%20employees)
+- [Jul 2023 | North Korea Leverages SaaS Provider in a Targeted Supply Chain Attack](https://cloud.google.com/blog/topics/threat-intelligence/north-korea-supply-chain/)
+- [Jun 2023 | Phylum Discovers Sophisticated Ongoing Attack on NPM](https://blog.phylum.io/sophisticated-ongoing-attack-discovered-on-npm/)
+- [Apr 2022 | TraderTraitor: North Korean State-Sponsored APT Targets Blockchain Companies (PDF)](https://cisa.gov/sites/default/files/publications/AA22-108A-TraderTraitor-North_Korea_APT_Targets_Blockchain_Companies.pdf)
+
+
+
+
+## 🍎 Applejeus / DPRK-AJ / AJ / Citrine Sleet / Gleaming Pisces / UNC4736
+
+- aka: Gleaming Pisces, Labyrinth Chollima, Hidden Cobra, DEV-0139
+- Has been active since at least 2018. Today they aren't seen hacking as much. They seem to sometimes have a relationship with ITW or Contagious Interview guys? They also have shitcoin farms but we don't talk about that.
+- The weirdest/worst launderers since...always. Used to be responsible for a lot of the CEX hacks. Today it's all TRTR.
+- This group performed attacks targeting the cryptocurrency industry and is known for its association with the AppleJeus campaign.
+- Primarily targets: financial institutions, particularly organizations and individuals managing cryptocurrency, for financial gain.
+- The FudModule rootkit described in [this blog](https://microsoft.com/en-us/security/blog/2024/08/30/north-korean-threat-actor-citrine-sleet-exploiting-chromium-zero-day/) has now been tied to Citrine Sleet as shared tooling with Diamond Sleet.
+- Has conducted extensive reconnaissance of the cryptocurrency industry and individuals associated with it
+- Creates fake websites masquerading as legitimate cryptocurrency trading platforms and uses them to distribute fake job applications or lure targets into downloading a weaponized cryptocurrency wallet or trading application based on legitimate applications
+- Most commonly infects targets with the unique trojan malware it developed, AppleJeus, which collects information necessary to seize control of the targets’ cryptocurrency assets
+- Like TraderTraitor, this crypto-focused group appeared to emerge after the notoriety that came with the Bangladesh heist and issues with stealing and laundering traditional currency. 
+- This group’s tools overlap with TEMP.Hermit, but is not focused on the same targeting profiles, potentially indicating shared resources.
+> "One of the most successful fake personas used by the Lazarus Group was Waliy Darwish—a man who supposedly worked for a cryptocurrency company, based in Michigan, called Celas L.L.C." 
+— [Source: The Incredible Rise of North Korea’s Hacking Army](https://newyorker.com/magazine/2021/04/26/the-incredible-rise-of-north-koreas-hacking-army)
+
+- [Apr 2026 | ‘It reads like a spy novel’: $280 million theft from Drift involved North Korean fake companies, cutouts](https://therecord.media/drift-crypto-theft-post-mortem-north-korea)
+- [Jan 2026 | LABYRINTH CHOLLIMA Evolves into Three Adversaries](https://www.crowdstrike.com/en-us/blog/labyrinth-chollima-evolves-into-three-adversaries/)
+- [Mar 2025 | Nick Franklin attempts to hit 1inch Team Member](https://hackmd.io/@pcaversaccio/1inch-analysis-app-a-dprk-trojan-horse)
+- [Dec 2024 | Radiant Hacker uses Hyperliquid](https://x.com/tayvano_/status/1870960207842701358)
+- [Sep 2024 | Gleaming Pisces Poisoned Python Packages Campaign Delivers PondRAT Linux and MacOS Backdoors](https://unit42.paloaltonetworks.com/gleaming-pisces-applejeus-poolrat-and-pondrat/)
+- [Aug 2024 | CVE-2024-7971: North Korean threat actor Citrine Sleet exploiting Chromium zero-day](https://microsoft.com/en-us/security/blog/2024/08/30/north-korean-threat-actor-citrine-sleet-exploiting-chromium-zero-day/)
+- [Mar 2022 | CVE-2022-1096: Chrome Update Released - type confusion V8](https://thehackernews.com/2022/12/google-rolls-out-new-chrome-browser.html)
+- [Apr 2023 | Linux malware strengthens links between Lazarus and the 3CX supply-chain attack](https://www.welivesecurity.com/2023/04/20/linux-malware-strengthens-links-lazarus-3cx-supply-chain-attack/)
+- [Dec 2022 | DEV-0139 launches targeted attacks against the cryptocurrency industry](https://microsoft.com/en-us/security/blog/2022/12/06/dev-0139-launches-targeted-attacks-against-the-cryptocurrency-industry/)
+- [Dec 2022 | ₿uyer ₿eware: Fake Cryptocurrency Applications Serving as Front for AppleJeus Malware](https://volexity.com/blog/2022/12/01/buyer-beware-fake-cryptocurrency-applications-serving-as-front-for-applejeus-malware/)
+- [Mar 2022 | Countering threats from North Korea](https://blog.google/threat-analysis-group/countering-threats-north-korea/)
+- [Oct 2021 | Multi-Universe Of Adversary: Multiple Campaigns Of Lazarus Group](https://vblocalhost.com/uploads/VB2021-Park.pdf)
+- [Apr 2021 | AppleJeus](https://cisa.gov/news-events/cybersecurity-advisories/aa21-048a)
+- [Feb 2021 | CISA: AppleJeus: Celas Trade Pro](https://cisa.gov/news-events/analysis-reports/ar21-048a)
+- [Feb 2021 | AppleJeus – Celas Trade Pro](https://us-cert.gov/ncas/analysis-reports/ar21-048a)
+- [Feb 2021 | AppleJeus – JMT Trading](https://us-cert.gov/ncas/analysis-reports/ar21-048b)
+- [Feb 2021 | AppleJeus – Union Crypto](https://us-cert.gov/ncas/analysis-reports/ar21-048c)
+- [Feb 2021 | AppleJeus – Kupay Wallet](https://us-cert.gov/ncas/analysis-reports/ar21-048d)
+- [Feb 2021 | AppleJeus – CoinGoTrade](https://us-cert.gov/ncas/analysis-reports/ar21-048e)
+- [Feb 2021 | AppleJeus – Dorusio](https://us-cert.gov/ncas/analysis-reports/ar21-048f)
+- [Feb 2021 | AppleJeus – Ants2Whale](https://us-cert.gov/ncas/analysis-reports/ar21-048g)
+- [Jan 2021 | New campaign targeting security researchers](https://blog.google/threat-analysis-group/new-campaign-targeting-security-researchers/)
+- [Aug 2020 | Operation Dream Job](https://www.clearskysec.com/wp-content/uploads/2020/08/Dream-Job-Campaign.pdf)
+- [Jan 2020 | Operation AppleJeus Sequel](https://securelist.com/operation-applejeus-sequel/95596/)
+- [Oct 2019 | AppleJeus - JMT Trading](https://www.bleepingcomputer.com/news/security/attackers-create-elaborate-crypto-trading-scheme-to-install-malware/)
+- [Aug 2018 | Operation AppleJeus: Lazarus hits cryptocurrency exchange with fake installer and macOS malware](https://securelist.com/operation-applejeus/87553/)
+
+
+
+## 🔑 Fake VC Shit: SquidSquad / UNC1069 / Bluenoroff / Sapphire Sleet / DangerousPassword 
 
 - CryptoCore, APT38, Bluenoroff, Alluring Pisces, Leery Turtle, SnatchCrypto, CryptoMimic, UNC1069, Black Alicanto, CageyChameleon
 - VC impersonating, Telegram messagers, fake video meet calls, Fake Google Drive links, RustBucket, Mac malware, Applescript, malicious PDFs, "Fast changes to stablecoin risk.pdf"
@@ -59,7 +145,12 @@
 - Revenue generation priority, like its overarching APT38 subunits, however on a much smaller financial scale.
 - May include individuals or units previously tracked as APT38. Has minor overlaps with APT43 but operates distinctly
 - UNC1069 has targeted a variety of financial services firms and cryptocurrency exchanges, commonly employing spear-phishing techniques that result in LONEJOGGER (and other) malware infections
-- [2026 | Lots of screenshots and links to victim reports](./images/readme.md)
+
+- [Nov 2026 | North Korean Hackers Use Secretly Recorded Webcam Library of 900+ Tech Workers in $400M “FaceStealer” Crypto Theft Scheme](https://www.ic3.gov/CSA/2026/261112.pdf)
+- [Nov 2026 | Justice Department Announces Actions to Disrupt North Korea’s Massive Theft of Cryptocurrency](https://www.justice.gov/usao-cdca/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency)
+- [Mar 2026 | North Korea-Nexus Threat Actor Compromises Widely Used Axios NPM Package in Supply Chain Attack](https://cloud.google.com/blog/topics/threat-intelligence/north-korea-threat-actor-targets-axios-npm-package)
+- [Feb 2026 | UNC1069 Targets Cryptocurrency Sector with New Tooling and AI-Enabled Social Engineering](https://cloud.google.com/blog/topics/threat-intelligence/unc1069-targets-cryptocurrency-ai-social-engineering)
+- [Jan 2026 | Lots of screenshots and links to victim reports](./images/readme.md)
 - [Dec 2025 | 🚨 WARNING (AGAIN) - DPRK threat actors are still rekting way too many of you via their fake Zoom / fake Teams meets.](https://x.com/tayvano_/status/1999942459368104073)
 - [Oct 2025 | BlueNoroff’s ghost mirage of funding and jobs](https://securelist.com/bluenoroff-apt-campaigns-ghostcall-and-ghosthire/117842/)
 - [Oct 2025 | "CryptoCore"](https://msmt.info/Publications/detail/MSMT%20Report/4221)
@@ -98,7 +189,7 @@
 - 🔑 [Dust Collector c0b (0xc0b635fb9dc28dea84db150b89d4578ff9859877)](./hacks-and-thefts/sqsq-dust-collector-c0b.md)
 
 
-## 🔐 Other Job Shit: CryptoCore / DangerousPassword
+## 🔐 CryptoCore / DangerousPassword
 
 - Apparently also like the DangerousPassword shit above but is completely separate onchain so we keep it off to the side a bit.
 - Does leak Ryugyong-dong IPs though lol
@@ -110,74 +201,13 @@
 - [Aug 2024 | VMConnect: Malicious PyPI packages imitate popular open source modules](https://www.reversinglabs.com/blog/vmconnect-malicious-pypi-packages-imitate-popular-open-source-modules)
 
 
+## 🍆 Dangerous Interview
+- Another spin off / subcluster of the OG DangerousPassword / Bluenoroff shit
+- Begins mid-2025. Very distinct and connected onchain. Links back to very OG 2017 era shit. But current campaigns are all current.
+- VALR, Request / Singularity, Garden Finance, Bitrefill, Zignaly, Stablr, Teleswap, Triple-A, Bitazza
+- [Apr 2026 | Graphalgo fake recruiter campaign returns](https://www.reversinglabs.com/blog/graphalgo-campaign-respawned)
+- [Feb 2026 | Graphalgo: Fake recruiter campaign targets crypto devs](https://www.reversinglabs.com/blog/fake-recruiter-campaign-crypto-devs)
 
-
-## 👛 The Big Boys: TraderTraitor / DPRK-TR / TRTR / Jade Sleet / Slow Pisces / UNC4899
-- The big boys, the insane on-chain laundry sessions. Targets technical / backend guys with fake job offers or requests for help.
-- Targets blockchain companies through spear-phishing messages, fake job offers
-- It was also involved in a supply chain attack targeting a U.S.-based software platform and is known for distributing a series of malicious applications called TraderTraitor.
-- Messages employees, particularly those in system administration or software development roles, on various communication platforms, intended to gain access to these start-up and high-tech companies
-- Today: Job offers and/or skills tests in python, sql, etc. Github, malicious npm packages are utilized. Personas on Linkedin usually white and impersonating/cloned legit profile. Github repos may be private. Conversation style usually more casual, conversational, adaptable? 
-- Before: Same except ultimately deliverered malicious electron trading apps
-- More time passes between compromise and theft (at times 6+ months) making it especially hard to identify intiial social engineering that led to compromise.
-- May be the work of operators previously responsible for broader APT38 activity
-- On-chain Observations: Express VPN, occasional leak of Ryugyong-dong IPs
-- Example applications (all designed to appear as legitimate cryptocurrency trading or portfolio management tools): TokenAIS, CryptAIS, CreAI Deck, AlticGO, and Esilet
-- Past Attacks: Bybit/Safe, Phemex, XT, Indodax, WazriX, DMM Bitcoin, Poloniex, HTX/Heco, Stake, Coinex, Alphapo, Coinspaid, Atomic Wallet, JumpCloud, 3CX, Harmony, Ronin
-- [Oct 2026 | The Mystery Firm Behind a Record $6.3 Billion Heist at Binance](https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance)
-- [Oct 2026 | North Korean TraderTraitor Operated Fictitious Company "CITA Lab" to Target Blockchain and Cryptocurrency Company DevOps Employees](https://www.ic3.gov/PSA/2026/PSA261217)
-- [Feb 2025 | Cryptocurrency APT Intelligence: Unveiling Lazarus Group’s Intrusion Techniques](https://slowmist.medium.com/cryptocurrency-apt-intelligence-unveiling-lazarus-groups-intrusion-techniques-a1a6efda7d34)
-- [Jul 2024 | Recent Social Engineering - Raw Convos, Takeaways](https://twitter-thread.com/t/1810455262320570416)
-- [Jun 2024 | North Korean Government-Backed Groups Targeting Brazil](https://cloud.google.com/blog/topics/threat-intelligence/cyber-threats-targeting-brazil#:~:text=In%20early%202024%2C%20PUKCHONG%20(UNC4899)%20targeted%20cryptocurrency%20professionals%20in%20multiple%20regions)
-- [Jul 2023 | Social engineering campaign targets technology industry employees](https://github.blog/2023-07-18-security-alert-social-engineering-campaign-targets-technology-industry-employees/)
-- [Jul 2023 | The CoinsPaid Hack Explained: We Know Exactly How Attackers Stole and Laundered $37M USD](https://coinspaid.com/company-updates/the-coinspaid-hack-explained/#:~:text=Fake%20Linkedin%20recruiting%2C%20bribing%20and%20manipulating%20employees)
-- [Jul 2023 | North Korea Leverages SaaS Provider in a Targeted Supply Chain Attack](https://cloud.google.com/blog/topics/threat-intelligence/north-korea-supply-chain/)
-- [Jun 2023 | Phylum Discovers Sophisticated Ongoing Attack on NPM](https://blog.phylum.io/sophisticated-ongoing-attack-discovered-on-npm/)
-- [Apr 2022 | TraderTraitor: North Korean State-Sponsored APT Targets Blockchain Companies (PDF)](https://cisa.gov/sites/default/files/publications/AA22-108A-TraderTraitor-North_Korea_APT_Targets_Blockchain_Companies.pdf)
-- [Apr 2022 | TraderTraitor: North Korean State-Sponsored APT Targets Blockchain Companies (Web)](https://cisa.gov/news-events/cybersecurity-advisories/aa22-108a)
-
-
-
-
-## 🍎 Applejeus / DPRK-AJ / AJ / Citrine Sleet / Gleaming Pisces / UNC4736
-
-- aka: Gleaming Pisces, Labyrinth Chollima, Hidden Cobra, DEV-0139
-- Has been active since at least 2018. Today they aren't seen hacking as much. They seem to sometimes have a relationship with ITW or Contagious Interview guys? They also have shitcoin farms but we don't talk about that.
-- The weirdest/worst launderers since...always. Used to be responsible for a lot of the CEX hacks. Today it's all TRTR.
-- This group performed attacks targeting the cryptocurrency industry and is known for its association with the AppleJeus campaign.
-- Primarily targets: financial institutions, particularly organizations and individuals managing cryptocurrency, for financial gain.
-- The FudModule rootkit described in [this blog](https://microsoft.com/en-us/security/blog/2024/08/30/north-korean-threat-actor-citrine-sleet-exploiting-chromium-zero-day/) has now been tied to Citrine Sleet as shared tooling with Diamond Sleet.
-- Has conducted extensive reconnaissance of the cryptocurrency industry and individuals associated with it
-- Creates fake websites masquerading as legitimate cryptocurrency trading platforms and uses them to distribute fake job applications or lure targets into downloading a weaponized cryptocurrency wallet or trading application based on legitimate applications
-- Most commonly infects targets with the unique trojan malware it developed, AppleJeus, which collects information necessary to seize control of the targets’ cryptocurrency assets
-- Like TraderTraitor, this crypto-focused group appeared to emerge after the notoriety that came with the Bangladesh heist and issues with stealing and laundering traditional currency. 
-- This group’s tools overlap with TEMP.Hermit, but is not focused on the same targeting profiles, potentially indicating shared resources.
-> "One of the most successful fake personas used by the Lazarus Group was Waliy Darwish—a man who supposedly worked for a cryptocurrency company, based in Michigan, called Celas L.L.C." 
-— [Source: The Incredible Rise of North Korea’s Hacking Army](https://newyorker.com/magazine/2021/04/26/the-incredible-rise-of-north-koreas-hacking-army)
-- [Mar 2025 | Nick Franklin attempts to hit 1inch Team Member](https://hackmd.io/@pcaversaccio/1inch-analysis-app-a-dprk-trojan-horse)
-- [Dec 2024 | Radiant Hacker uses Hyperliquid](https://x.com/tayvano_/status/1870960207842701358)
-- [Sep 2024 | Gleaming Pisces Poisoned Python Packages Campaign Delivers PondRAT Linux and MacOS Backdoors](https://unit42.paloaltonetworks.com/gleaming-pisces-applejeus-poolrat-and-pondrat/)
-- [Aug 2024 | CVE-2024-7971: North Korean threat actor Citrine Sleet exploiting Chromium zero-day](https://microsoft.com/en-us/security/blog/2024/08/30/north-korean-threat-actor-citrine-sleet-exploiting-chromium-zero-day/)
-- [Mar 2022 | CVE-2022-1096: Chrome Update Released - type confusion V8](https://thehackernews.com/2022/12/google-rolls-out-new-chrome-browser.html)
-- [Apr 2023 | Linux malware strengthens links between Lazarus and the 3CX supply-chain attack](https://www.welivesecurity.com/2023/04/20/linux-malware-strengthens-links-lazarus-3cx-supply-chain-attack/)
-- [Dec 2022 | DEV-0139 launches targeted attacks against the cryptocurrency industry](https://microsoft.com/en-us/security/blog/2022/12/06/dev-0139-launches-targeted-attacks-against-the-cryptocurrency-industry/)
-- [Dec 2022 | ₿uyer ₿eware: Fake Cryptocurrency Applications Serving as Front for AppleJeus Malware](https://volexity.com/blog/2022/12/01/buyer-beware-fake-cryptocurrency-applications-serving-as-front-for-applejeus-malware/)
-- [Mar 2022 | Countering threats from North Korea](https://blog.google/threat-analysis-group/countering-threats-north-korea/)
-- [Oct 2021 | Multi-Universe Of Adversary: Multiple Campaigns Of Lazarus Group](https://vblocalhost.com/uploads/VB2021-Park.pdf)
-- [Apr 2021 | AppleJeus](https://cisa.gov/news-events/cybersecurity-advisories/aa21-048a)
-- [Feb 2021 | CISA: AppleJeus: Celas Trade Pro](https://cisa.gov/news-events/analysis-reports/ar21-048a)
-- [Feb 2021 | AppleJeus – Celas Trade Pro](https://us-cert.gov/ncas/analysis-reports/ar21-048a)
-- [Feb 2021 | AppleJeus – JMT Trading](https://us-cert.gov/ncas/analysis-reports/ar21-048b)
-- [Feb 2021 | AppleJeus – Union Crypto](https://us-cert.gov/ncas/analysis-reports/ar21-048c)
-- [Feb 2021 | AppleJeus – Kupay Wallet](https://us-cert.gov/ncas/analysis-reports/ar21-048d)
-- [Feb 2021 | AppleJeus – CoinGoTrade](https://us-cert.gov/ncas/analysis-reports/ar21-048e)
-- [Feb 2021 | AppleJeus – Dorusio](https://us-cert.gov/ncas/analysis-reports/ar21-048f)
-- [Feb 2021 | AppleJeus – Ants2Whale](https://us-cert.gov/ncas/analysis-reports/ar21-048g)
-- [Jan 2021 | New campaign targeting security researchers](https://blog.google/threat-analysis-group/new-campaign-targeting-security-researchers/)
-- [Aug 2020 | Operation Dream Job](https://www.clearskysec.com/wp-content/uploads/2020/08/Dream-Job-Campaign.pdf)
-- [Jan 2020 | Operation AppleJeus Sequel](https://securelist.com/operation-applejeus-sequel/95596/)
-- [Oct 2019 | AppleJeus - JMT Trading](https://www.bleepingcomputer.com/news/security/attackers-create-elaborate-crypto-trading-scheme-to-install-malware/)
-- [Aug 2018 | Operation AppleJeus: Lazarus hits cryptocurrency exchange with fake installer and macOS malware](https://securelist.com/operation-applejeus/87553/)
 
 
 
@@ -189,7 +219,10 @@
 - Deployed both domestically and abroad to generate revenue and finance the country's weapons of mass destruction and ballistic missile programs
 - Acquire freelance contracts from clients around the world and sometimes pretend to be based in the US or other countries to secure employment.
 - Mainly engage in legitimate IT work, they have misused their access to enable malicious cyber intrusions.
+- [Oct 2026 | Justice Department Announces Coordinated Actions to Combat North Korean Remote IT Worker Schemes Affecting More than 70 U.S. Companies](https://www.justice.gov/opa/pr/justice-department-announces-coordinated-actions-combat-north-korean-remote-it-worker)
 - [Aug 2026 | The North Korean Operatives Hiding Inside U.S. Companies | WSJ Documentary](https://www.youtube.com/watch?v=RUhdmIFpb-w)
+- [Jul 2026 | Alert to Countries, Companies, and Other Entities Regarding North Korean IT Workers](https://www.ic3.gov/CSA/2026/260731.pdf)
+- [Jul 2026 | From Payroll to Pyongyang: The DPRK IT Worker Money Trail](https://www.dtex.ai/blog/dprk-it-worker-money-trail/)
 - [Nov 2025 | DPRK IT Workers Team Page](https://www.lazarus.group/team)
 - [Oct 2025 | Interview with the Chollima III](https://quetzal.bitso.com/p/interview-with-the-chollima-iii)
 - [Jun 2025 | US v. Joshua Palmer, Bryan Cho, Bong Chee, Peter Xiao](./pdfs/2025-06-30_DPRK-IT_jin_et_al_indictment.pdf)
@@ -229,6 +262,10 @@
 - Public reporting and first-hand victim reports often make these incidents sound like a malicious employee or insider or new hire is responsible and thus leads to them being tagged as DPRK IT Workers. However, more often it is simply that an employee’s device was compromised and their access was used. The key difference in victim reports is whether they actually hired and paid. For IT Workers, often the team will have and mention resumes, payroll, etc.
 - 2024 Linkedins from the on-chain cluster of activity include: “Lucas Sousa Santos” “Maria Mercedes Gonzalez” “Juan D Suareza” “Eduardo Morales Cortés”
 - Astrill, Russia TTK observed.
+- [Nov 2026 | PolinRider: North Korea-Linked Worm Forges GitHub Commits (7,600+ repos)](https://apiiro.com/blog/polinrider-north-korea-worm-forged-github-commits)
+- [Sep 2026 | North Korean "WaterPlum," commonly referred to as “Contagious Interview,” Cyber Actor Group Targeting IT Professionals](https://www.ic3.gov/CSA/2026/260918.pdf)
+- [Feb 2026 | GitLab Threat Intelligence Team reveals North Korean tradecraft](https://about.gitlab.com/blog/gitlab-threat-intelligence-reveals-north-korean-tradecraft/)
+- [Jan 2026 | PurpleBravo’s Targeting of the IT Software Supply Chain](https://www.recordedfuture.com/research/purplebravos-targeting-it-software-supply-chain)
 - [Jan 2026 | VS Code Tasks Abuse by Contagious Interview](https://radar.securityalliance.org/vs-code-tasks-abuse-by-contagious-interview-dprk/)
 - [Jan 2026 | Hunting Lazarus: Inside the Contagious Interview C2 Infrastructure](https://redasgard.com/blog/hunting-lazarus-contagious-interview-c2-infrastructure)
 - [Jan 2026 | The finest (and largest?) collection of malicious npm packages attributed to North Korea on the internet](https://dprk-research.kmsec.uk/)
