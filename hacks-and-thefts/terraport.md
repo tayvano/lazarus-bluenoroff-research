@@ -1,6 +1,6 @@
 # Terraport
 
-Date:: April 10th, 2023
+Date:: 2023-04-10
 
 Amount Stolen:: $3,900,000
 

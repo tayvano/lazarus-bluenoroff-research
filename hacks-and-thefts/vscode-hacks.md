@@ -1,6 +1,6 @@
 # Thefts via VSCode `runOn: folderOpen`
 
-Date:: 2026-01-06 2026-01-09
+Date:: 2026-01-06, 2026-01-09
 
 Amount Stolen:: $40,000
 

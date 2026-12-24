@@ -1,6 +1,6 @@
 # Munchables
 
-Date:: March 26th, 2024
+Date:: 2024-03-26
 
 Amount Stolen:: $62,500,000
 

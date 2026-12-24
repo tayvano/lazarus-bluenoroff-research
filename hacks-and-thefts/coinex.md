@@ -1,6 +1,6 @@
 #  CoinEx 
 
-Date:: September 12th, 2023
+Date:: 2023-09-12
 
 Amount Stolen:: $54,000,000
 

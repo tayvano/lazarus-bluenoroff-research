@@ -1,6 +1,6 @@
 # Zigcoin / Zignaly
 
-Date::  2024-12-17, 2025-01-12
+Date:: 2024-12-17, 2025-01-12
 
 Amount Stolen:: $400,000
 

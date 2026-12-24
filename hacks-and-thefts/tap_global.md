@@ -1,6 +1,6 @@
 # Tap.global
 
-Date:: August 29th, 2020
+Date:: 2020-08-29
 
 ## Details
 

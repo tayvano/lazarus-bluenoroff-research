@@ -1,8 +1,8 @@
 # Polynetwork July 2023
 
-Date:: July 1, 2023
+Date:: 2023-07-01
 
-Amount Stolen:: ~$10,000,000 (shitcoins theoretical value puts this theft at about $34 billion though lol)
+Amount Stolen:: $10,000,000 (approx; shitcoins theoretical value puts this theft at about $34 billion though lol)
 
 Tags:: 🍎 Applejeus
 

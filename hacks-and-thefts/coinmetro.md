@@ -30,7 +30,7 @@ On October 6, 2020 the CoinMetro team observed unauthorized transfers of $750K w
 
 ### Tornado Cash
 
-- 0x0864b5ef4d8086cd0062306f39adea5da5bd2603 - TC Deposit - 3000 ETH January 11, 2021
+- 0x0864b5ef4d8086cd0062306f39adea5da5bd2603 - TC Deposit - 3000 ETH 2021-01-11
 - 0x1031ffaf5d00c6bc1ee0978eb7ec196b1d164129 - TC Deposit - 1812.1 ETH January 14-16, 2021
 - 0x05492cbc8fb228103744ecca0df62473b2858810 - TC Withdrawal - 4500 January 11-14, 2021
 - 0x246569f8b420c8d850c475c53d0d59973b3f08fc - Paxful deposit address

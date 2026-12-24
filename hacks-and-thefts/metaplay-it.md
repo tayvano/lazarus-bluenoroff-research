@@ -4,7 +4,7 @@ Date:: 2022-01-11
 
 Amount Stolen:: $2,700,000
 
-Tags:: 💼 DPRK IT
+Tags:: 💼 IT Workers
 
 ---
 
@@ -13,7 +13,7 @@ Tags:: 💼 DPRK IT
 
 - Jikun Liao
 
-- Worked at MetaPlay (Jan 11, 2022), Gameswap, Obytes, Iotex.io
+- Worked at MetaPlay (2022-01-11), Gameswap, Obytes, Iotex.io
 
 - altpl
 

@@ -1,10 +1,10 @@
 # NFT Phishing 
 
-Date:: November 7th, 2023
+Date:: 2023-11-07
 
 Amount Stolen:: $1,077,186 (570 stETH)
 
-Tags:: ⁉️
+Tags:: ❓
 
 ---
 

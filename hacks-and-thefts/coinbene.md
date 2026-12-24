@@ -1,6 +1,6 @@
 # Coinbene
 
-Date:: March 25th, 2019
+Date:: 2019-03-25
 
 Amount Stolen:: $105,000,000
 

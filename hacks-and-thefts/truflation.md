@@ -2,7 +2,7 @@
 
 Date:: 2024-09-25
 
-Amount Stolen:: ~$5,125,000
+Amount Stolen:: $5,125,000 (approx)
 
 Tags:: 🔑 MESSYMESS
 
@@ -89,7 +89,7 @@ However there has not (yet) been any indication of them being used to do anythin
 - 0x8c1095ea10ede36baee350ad778c4d2d8cc2318d ETH Laundry (2024-10-28)
 - 0xd0f3186878fa3aeaad4b1ac7fff7847255d01608 ETH Laundry (2024-10-30)
 
-- 0x7ae828001ec0870e4a44c11c31aebbb572b9e4ea ETH Laundry (Apr 23 2025 -> Tornado Cash)
+- 0x7ae828001ec0870e4a44c11c31aebbb572b9e4ea ETH Laundry (2025-04-23 -> Tornado Cash)
 
 #### eXch
 - 0xcb457733091651e1f794e7768fc886226daa40d8 eXch 2024-10-21

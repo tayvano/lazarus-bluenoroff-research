@@ -6,7 +6,7 @@ Time:: 04:42
 
 Amount Stolen:: $1,710,991
 
-Tags:: 🔑 
+Tags:: 🔑
 
 
 --

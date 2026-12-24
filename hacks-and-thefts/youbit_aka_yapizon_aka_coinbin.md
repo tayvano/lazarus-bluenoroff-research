@@ -2,13 +2,13 @@
 
 ## Incident 1
 
-Date:: April 22nd, 2017
+Date:: 2017-04-22
 
 Amount Stolen:: $7,450,000 ($4,800,000 on 2017-04-22 + $2,650,000 on 2017-12-19)
 
 ## Incident 2
 
-Date:: December 19th, 2017
+Date:: 2017-12-19
 
 Amount Stolen:: $2,650,000
 

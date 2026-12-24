@@ -1,6 +1,6 @@
-# Nov 14 2024 Theft from Individual
+# 2024-11-14 Theft from Individual
 
-Date:: November 15, 2024
+Date:: 2024-11-15
 
 Amount Stolen:: $42,000
 

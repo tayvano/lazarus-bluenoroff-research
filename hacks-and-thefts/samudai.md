@@ -1,6 +1,6 @@
 # Samudai / kushh.eth
 
-Date:: November 10th, 2023
+Date:: 2023-11-10
 
 Amount Stolen:: $1,100,000
 

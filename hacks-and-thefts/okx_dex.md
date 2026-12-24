@@ -1,6 +1,6 @@
 # OKX Dex
 
-Date:: December 12, 2023
+Date:: 2023-12-12
 
 Amount Stolen:: $2,390,976 (142k USDT + 475k USDC + 799.77 WETH)
 

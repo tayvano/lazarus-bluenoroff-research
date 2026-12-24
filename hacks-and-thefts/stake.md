@@ -1,7 +1,7 @@
 
 # Stake.com
 
-Date:: September 4th, 2023
+Date:: 2023-09-04
 
 Amount Stolen:: $41,000,000
 
@@ -123,6 +123,6 @@ An attack in which approximately $41 million in virtual currency was stolen, pos
 
 - June 2022 - $105m - COMPANY-3, a U.S.-based company ([Harmony Bridge](./harmony_horizon_bridge.md))
 
-- September 4, 2023 - $41m from COMPANY-4 ([Stake](./stake.md))
+- 2023-09-04 - $41m from COMPANY-4 ([Stake](./stake.md))
 
-- [US Forfeiture - Oct 4 2024](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)
+- [US Forfeiture - 2024-10-04](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)

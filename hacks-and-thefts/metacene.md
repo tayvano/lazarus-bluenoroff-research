@@ -1,8 +1,8 @@
 # MAK / Metacene Theft 
 
-Date:: November 29th, 2024
+Date:: 2024-11-29
 
-Time:: 12:16 PM UTC
+Time:: 12:16 UTC
 
 Amount Stolen:: $2,056,995
 

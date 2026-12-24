@@ -2,9 +2,9 @@
 
 Date:: 2025-06-22
 
-Time:: 10:03 00:59 00:22
+Time:: 10:03, 00:59, 00:22
 
-Amount Stolen:: more than $963,000
+Amount Stolen:: $963,000 (at least)
 
 Tags:: 🔑 MESSYMESS
 

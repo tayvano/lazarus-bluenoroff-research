@@ -6,7 +6,7 @@ Time:: 06:19 UTC – 14:48 UTC
 
 Amount Stolen:: $230,000,000
 
-Tags:: 👛 Trader Traitor, Keys Not Compromised
+Tags:: 👛 TraderTraitor, Keys Not Compromised
 
 --
 
@@ -755,7 +755,7 @@ This suggests a significant failure in Liminal's verification process, a vulnera
 - bc1q2y5xkmx97g67egd24rx4em7lmeu2npfny2dlad - 143.05 BTC - 2024-10-11 7:07
 - bc1qgmmfwgeu2570ym8xadpy0lfxqpnhjs55yd6etg - 606.35 BTC - 2024-10-10 0:47
 - bc1qtr5adjvfvt2e7l3n0hkvypdcfglt5st43y6ylu - 26.410703 BTC - 2024-10-14 9:09
-- bc1qp25qmkf683mdpwva7lpv7fyehwgkzlj9tnp5wv - 23.17 BTC - Oct 15, 2024 5:02:00 AM
+- bc1qp25qmkf683mdpwva7lpv7fyehwgkzlj9tnp5wv - 23.17 BTC - 2024-10-15 5:02:00 AM
 
 
 ### Victim Addresses
@@ -788,7 +788,7 @@ see: https://safe-transaction-mainnet.safe.global/api/v1/safes/0x3B5f13799f71c10
 
 successful eth transfer:
 
-- 2024-Jul-09 14:44
+- 2024-07-09 14:44
 - txn hash: 0x655f8bee055161881c13997df3a805ad2a8efd5bbd6ec25b375fdfea4f69dfd9
 - 0xB20eAAc8053a8CCF0e6F57E6Bf831249A15Df26F
 - 0x6C9Ca04775ED2862043456Ed12851F4b592d77bd
@@ -797,14 +797,14 @@ successful eth transfer:
 
 failed txn:
 
-- 2024-Jul-09 15:07
+- 2024-07-09 15:07
 - txn hash: 0x397b80fa4a57fd22b17ba498a060aa1cab89d1c0de6ba15e87e1cc9e18e4582c
 - 0x28B5C75C030CbD640D0f396bF35dE71ba766b574
 - 0x6C9Ca04775ED2862043456Ed12851F4b592d77bd
 
 test delegate txn:
 
-- 2024-Jul-09 15:07
+- 2024-07-09 15:07
 - txn hash: 0xfecfee98519dcaeecb839ffaf33225f732ef02f1d0ea0a9a32fed37be08aba13
 - 0x6C9Ca04775ED2862043456Ed12851F4b592d77bd
 - 0xB20eAAc8053a8CCF0e6F57E6Bf831249A15Df26F
@@ -821,7 +821,7 @@ test delegate txn:
 
 - https://safe-transaction-mainnet.safe.global/api/v1/multisig-transactions/0x4e82121a3bc2fb62c0b06ab5fff5ca965ceab4f51cc949c6e50d85ed63e6aa70/confirmations/
 
-### Example of a good / legit transaction from Jul 15 2024
+### Example of a good / legit transaction from 2024-07-15
 
 - txn hash: 0xfa377a00729d54d167ebbc37a42f040c9237c56ade00843f1cc24421e2bf2d81
 - 0xfA54B4085811aef6ACf47D51B05FdA188DEAe28b - Wazirx Team Member 1/4
@@ -833,14 +833,14 @@ test delegate txn:
 ### Partially Signed GALA Txn
 
 - safe txn hash: 0x79ded740c0521bebc7449312de37cf7f9de27e2d95b7e6e57e9ecb620360b7cb
-- 2024-Jul-18 05:15
+- 2024-07-18 05:15
 - 0xD83b89E261D02B0f2f9E384B44907f8d380E9AF0 - Wazirx Team Member 1/4
 - 0x9AF78003CecC2383d9D576A49c0C6b17fc34Ae34 - Wazirx Team Member 2/4
 
 
 ### Partially Signed USDT Txn
 - safe txn hash: 0xfe1d20734698cb8f8fc21e70a797db518063bc5d059cba41d1f220cec1e4529a
-- 2024-Jul-18 05:15
+- 2024-07-18 05:15
 - 0xD83b89E261D02B0f2f9E384B44907f8d380E9AF0 - Wazirx Team Member 1/4
 - 0x9AF78003CecC2383d9D576A49c0C6b17fc34Ae34 - Wazirx Team Member 2/4
 

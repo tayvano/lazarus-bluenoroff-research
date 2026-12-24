@@ -1,6 +1,6 @@
 # Wonderhero
 
-Date:: April 7, 2022
+Date:: 2022-04-07
 
 Amount Stolen:: $1,025,000
 

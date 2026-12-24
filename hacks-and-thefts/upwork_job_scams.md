@@ -1,6 +1,6 @@
 # Upwork Crypto Developer Job Scams
 
-Date:: December 28, 2023
+Date:: 2023-12-28
 
 Amount Stolen:: $550
 

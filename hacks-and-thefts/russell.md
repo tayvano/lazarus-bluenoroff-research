@@ -2,7 +2,7 @@
 
 Date:: 2025-02-04
 
-Time:: 2:30 AM
+Time:: 02:30
 
 Amount Stolen:: $1,125,700 (minus the $390k they paid themselves for the open loan?)
 

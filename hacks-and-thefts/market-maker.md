@@ -74,7 +74,7 @@ Tags:: 🔑
 ---
 
 
-# Adjacent June 16 2021 Theft
+# Adjacent 2021-06-16 Theft
 
 Date:: 2021-06-16
 
@@ -91,7 +91,7 @@ Amount Stolen:: $690,000
 ---
 
 
-# Adjacent April 25 2021 Theft / Laundry
+# Adjacent 2021-04-25 Theft / Laundry
 
 Date:: 2021-04-25
 

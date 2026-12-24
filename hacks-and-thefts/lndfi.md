@@ -1,10 +1,10 @@
 # LND FI
 
-Date:: May 8, 2025
+Date:: 2025-05-08
 
 Amount Stolen:: $500,000
 
-Tags:: 💼 DPRK IT Workers
+Tags:: 💼 IT Workers
 
 --
 
@@ -54,11 +54,11 @@ Malicious Developers
 
 - TG-ID 5089966453
 
-- Feb 21 2024 -> Dеvеlорer @full_dev09
+- 2024-02-21 -> Dеvеlорer @full_dev09
 
-- Mar 16 2024 -> Solаna Dеvеlopеr @Solana_crazy 
+- 2024-03-16 -> Solаna Dеvеlopеr @Solana_crazy 
 
-- Mar 16 2024 -> Sol Crаzy @MaoDan007
+- 2024-03-16 -> Sol Crаzy @MaoDan007
 
 
 ### Alek806

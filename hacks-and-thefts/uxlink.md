@@ -1,6 +1,6 @@
 # UXLINK
 
-Date:: September 22nd, 2025
+Date:: 2025-09-22
 
 Time:: 14:45
 

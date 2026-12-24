@@ -1,6 +1,6 @@
 # Noya AI
 
-Date:: June 27th, 2025
+Date:: 2025-06-27
 
 Amount Stolen:: $236,000
 

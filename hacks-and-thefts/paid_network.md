@@ -1,6 +1,6 @@
 # Paid Network
 
-Date:: March 5th, 2021
+Date:: 2021-03-05
 
 Amount Stolen:: $160,000,000
 
@@ -98,8 +98,8 @@ From:: 0x18738290af1aaf96f0acfa945c9c31ab21cd65be
 To::  0x8c8687fc965593dfb2f0b4eaefd55e9d8df348df (PAID Network: Old Contract) 
 Txn:: 0x4bb10927ea7afc2336033574b74ebd6f73ef35ac0db1bb96229627c9d77555a0
 Day:: Friday
-Date:: March 5th, 2021
-Time:: 06:03 PM +UTC
+Date:: 2021-03-05
+Time:: 18:03 UTC
 Function:: mint(address _owner, uint256 _amount)
 
 

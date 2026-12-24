@@ -1,8 +1,8 @@
 # Fake UltraX Dex Job Scam
 
-Amount Stolen:: $110,000 + $256,000
-
 Date:: 2024-12-05
+
+Amount Stolen:: $110,000 + $256,000
 
 Tags:: 🎙️ Contagious Interview
 
@@ -10,9 +10,9 @@ Tags:: 🎙️ Contagious Interview
 
 # Report 1
 
-Date:: December 2nd, 2024 – December 30th, 2024
+Date:: 2024-12-02 – 2024-12-30
 
-Amount Stolen:: ~$100k from numerous victims
+Amount Stolen:: $100,000 (approx, from numerous victims)
 
 ### 0x505b8abf47bbc62d4f51d67ce8dcd0e20d26d43a
 
@@ -138,7 +138,7 @@ https://ultrax.io
 
 # Report 2
 
-Date:: December 16th, 2023
+Date:: 2023-12-16
 
 Amount Stolen:: $9,582
 

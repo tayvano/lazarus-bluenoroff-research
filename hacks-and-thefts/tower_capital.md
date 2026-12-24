@@ -1,8 +1,8 @@
 # Tower Capital
 
-Date:: July 13th, 2021
+Date:: 2021-07-13
 
-Tags:: Applejues
+Tags:: Applejeus
 
 ---
 
@@ -54,6 +54,6 @@ Overlaps with Advcash, and 990.1 BTC Theft.
 
 ### Dormant
 
-- bc1q4kreejzmqk9la0vp5fpg3lj2ged5xj2muwd0mse7vx4t53zhpryqr6wq5p (4.981397 BTC, July 13th, 2021)
-- bc1q3vydvvcfej4h58ey5wrtul25rapsa3ul65xzdayarm2sk6yzg7aqqrutw7 (39.080331 BTC, July 13th, 2021)
-- bc1q3reafk9zxmsh2felrvxhhvcetsy23tz8s47guknuc6s3cw3lecds9rg2y9 (29.895808 BTC, July 13th, 2021)
+- bc1q4kreejzmqk9la0vp5fpg3lj2ged5xj2muwd0mse7vx4t53zhpryqr6wq5p (4.981397 BTC, 2021-07-13)
+- bc1q3vydvvcfej4h58ey5wrtul25rapsa3ul65xzdayarm2sk6yzg7aqqrutw7 (39.080331 BTC, 2021-07-13)
+- bc1q3reafk9zxmsh2felrvxhhvcetsy23tz8s47guknuc6s3cw3lecds9rg2y9 (29.895808 BTC, 2021-07-13)

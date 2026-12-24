@@ -1,6 +1,6 @@
 # New York Financial Services Company
 
-Date:: August 7, 2020
+Date:: 2020-08-07
 
 Amount Stolen:: $11,800,000
 

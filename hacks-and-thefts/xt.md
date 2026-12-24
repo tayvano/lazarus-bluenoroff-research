@@ -1,6 +1,6 @@
 # XT
 
-Date:: November 28th, 2024
+Date:: 2024-11-28
 
 Amount Stolen:: $1,700,000
 

@@ -1,8 +1,8 @@
 # Uno Re DAO
 
-Date:: November 14th, 2023
+Date:: 2023-11-14
 
-Amount Stolen:: $219,000 + 32.4M UNO
+Amount Stolen:: $219,000 (+ 32.4M UNO)
 
 Tags:: 🎙️ Contagious Interview
 
@@ -182,7 +182,7 @@ Similarly the team does not recall and has not identified receiving one of the i
 
 ## IoCs
 
-November 15, 2023:
+2023-11-15:
 
 - IP 85.255.176.177
 - en-CA,en;q=0.9

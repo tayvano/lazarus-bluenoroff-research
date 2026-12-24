@@ -1,10 +1,10 @@
 # Scallop
 
-Date:: October 31, 2024
-
-Tags:: 🎙️ Contagious Interview
+Date:: 2024-10-31
 
 Amount Stolen:: $165,000
+
+Tags:: 🎙️ Contagious Interview
 
 
 ---

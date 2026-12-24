@@ -2,7 +2,7 @@ Theft from serejandmyself.eth
 
 Date:: 2019-08-26
 
-Amount Stolen:: $20,000 on EVM
+Amount Stolen:: $20,000 (on EVM)
 
 Tags:: 🔑
 

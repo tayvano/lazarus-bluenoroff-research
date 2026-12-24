@@ -1,6 +1,6 @@
 # Merlin DEX
 
-Date:: April 26th, 2023
+Date:: 2023-04-26
 
 Amount Stolen:: $1,800,000
 

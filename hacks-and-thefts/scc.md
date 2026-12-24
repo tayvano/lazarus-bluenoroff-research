@@ -4,7 +4,7 @@ Date:: 2021-11-26
 
 Amount Stolen:: $60,862
 
-Tags:: 🔑 
+Tags:: 🔑
 
 G:: 389587
 

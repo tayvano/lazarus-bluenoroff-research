@@ -1,8 +1,8 @@
 # Theft via Linkedin Job Test
 
-Date:: February 1st, 2024
+Date:: 2024-02-01
 
-Amount Stolen:: 
+Amount Stolen:: $200,000
 
 Tags:: 🎙️ Contagious Interview
 
@@ -31,7 +31,7 @@ Tags:: 🎙️ Contagious Interview
 
 # Lucid Chess Malware
 
-Date:: March 1st, 2024
+Date:: 2024-03-01
 
 - ETH/BSC
 

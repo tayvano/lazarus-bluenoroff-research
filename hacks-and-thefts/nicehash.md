@@ -1,6 +1,6 @@
 # NiceHash
 
-Date:: December 6th, 2017
+Date:: 2017-12-06
 
 Amount Stolen:: $65,000,000 (4,736.42 BTC)
 

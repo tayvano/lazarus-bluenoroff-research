@@ -65,7 +65,7 @@ https://elliptic.co/blog/540-million-stolen-from-the-ronin-defi-bridge
 
 
 
-## April 14th, 2022 - Report: The FBI attributed North Korea based Lazarus Group to the Ronin Bridge -  Addresses added to OFAC list
+## 2022-04-14 - Report: The FBI attributed North Korea based Lazarus Group to the Ronin Bridge -  Addresses added to OFAC list
 
 According to the FBI, the infamous cybercrime group Lazarus has been implicated in the March Axie Infinity exploit that saw $625 million taken from the game's blockchain bridge.
 
@@ -108,9 +108,9 @@ Validator Security Breach US Treasury Department has sanctioned the address that
 
 - June 2022 - $105m - COMPANY-3, a U.S.-based company ([Harmony Bridge](./harmony_horizon_bridge.md))
 
-- September 4, 2023 - $41m from COMPANY-4 ([Stake](./stake.md))
+- 2023-09-04 - $41m from COMPANY-4 ([Stake](./stake.md))
 
-- [US Forfeiture - Oct 4 2024](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)
+- [US Forfeiture - 2024-10-04](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)
 
 
 ## Commentary

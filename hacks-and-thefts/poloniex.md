@@ -1,6 +1,6 @@
 #  Poloniex
 
-Date:: November 10, 2023
+Date:: 2023-11-10
 
 Amount Stolen:: $130,000,000
 

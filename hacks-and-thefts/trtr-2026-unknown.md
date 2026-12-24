@@ -2,13 +2,13 @@
 
 Date:: 2026-08-28
 
-Time:: 
+Time::
 
 Amount Stolen:: $18,000,000
 
 Tags:: 👛
 
-G:: 
+G::
 
 S::
 

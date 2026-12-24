@@ -2,7 +2,7 @@
 
 Date:: 2018-08-07
 
-Amount Stolen:: $3.5m (10,039 ETH)
+Amount Stolen:: $3,500,000 (10,039 ETH)
 
 Tags:: CEX Hack, Unreported
 

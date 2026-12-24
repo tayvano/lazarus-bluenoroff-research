@@ -1,6 +1,6 @@
 # Serenity Shield
 
-Date:: February 27th, 2024
+Date:: 2024-02-27
 
 Amount Stolen:: $586,000
 

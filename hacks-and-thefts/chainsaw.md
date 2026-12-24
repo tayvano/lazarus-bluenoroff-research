@@ -1,10 +1,10 @@
 # ChainSaw
 
-Date:: June 18th, 2025
+Date:: 2025-06-18
 
 Amount Stolen:: $350,000
 
-Tags:: 💼 
+Tags:: 💼
 
 
 ---

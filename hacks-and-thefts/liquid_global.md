@@ -1,6 +1,6 @@
 # Liquid Global
 
-Date:: August 18, 2021
+Date:: 2021-08-18
 
 Amount Stolen:: $91,000,000 (107 BTC, 9M TRON, 11M XRP, $60M in ERC-20s)
 
@@ -97,6 +97,6 @@ Whoever hacked Liquid seems to have had a thorough plan in place prior to acting
 
 - June 2022 - $105m - COMPANY-3, a U.S.-based company ([Harmony Bridge](./harmony_horizon_bridge.md))
 
-- September 4, 2023 - $41m from COMPANY-4 ([Stake](./stake.md))
+- 2023-09-04 - $41m from COMPANY-4 ([Stake](./stake.md))
 
-- [US Forfeiture - Oct 4 2024](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)
+- [US Forfeiture - 2024-10-04](../pdfs/2024-10-04_24-cv-02826_Ronin-Hack.pdf)

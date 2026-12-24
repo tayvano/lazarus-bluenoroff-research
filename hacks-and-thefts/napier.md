@@ -1,6 +1,6 @@
 # Napier
 
-Date:: December 30th, 2024
+Date:: 2024-12-30
 
 Amount Stolen:: $500,000
 
@@ -15,9 +15,9 @@ Tags:: 🔑 XMR POS
 
 Found onchain because I'm insane and wanted to know when SQSQ first started fucking around with PT/YT and instead found a SQSQ theft. Whoops.
 
-- Access was gained by October 4th, 2024
+- Access was gained by 2024-10-04
 
-- Hack was executed December 30th, 2024 (when positions were ready)
+- Hack was executed 2024-12-30 (when positions were ready)
 
 
 
@@ -100,19 +100,19 @@ Even more intersting is his resume also lists ANKR as a prior employer. LOLRIP.
 
 ### Payroll Dates
 
-- 2023-Aug-30 - $4,072
-- 2023-Sep-30 - $4,204
-- 2023-Oct-31 - $6,204
-- 2023-Nov-30 - $7,039
-- 2023-Dec-28 - $6,982
-- 2024-Jan-31 - $7,049
-- 2024-Feb-29 - $7,030
-- 2024-Mar-31 - $6,976
-- 2024-Apr-30 - $5,033
-- 2024-May-31 - $1,991
-- 2024-May-31 - $4,978
-- 2024-Jul-01 - $6,970
-- 2024-Jul-31 - $7,029
+- 2023-08-30 - $4,072
+- 2023-09-30 - $4,204
+- 2023-10-31 - $6,204
+- 2023-11-30 - $7,039
+- 2023-12-28 - $6,982
+- 2024-01-31 - $7,049
+- 2024-02-29 - $7,030
+- 2024-03-31 - $6,976
+- 2024-04-30 - $5,033
+- 2024-05-31 - $1,991
+- 2024-05-31 - $4,978
+- 2024-07-01 - $6,970
+- 2024-07-31 - $7,029
 
 
 ![](../images/2024-12-30_SQ_napier-hacker.png)

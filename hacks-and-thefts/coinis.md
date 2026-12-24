@@ -1,6 +1,6 @@
 # Coinis
 
-Date:: September 23rd, 2017
+Date:: 2017-09-23
 
 Amount Stolen:: $2,190,000
 

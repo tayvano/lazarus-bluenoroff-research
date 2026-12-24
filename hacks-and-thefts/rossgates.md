@@ -2,7 +2,7 @@
 
 Date:: 2025-09-19
 
-Time:: 5:12 UTC - 6:57 UTC
+Time:: 05:12 UTC – 06:57 UTC
 
 Amount Stolen:: $150,000
 

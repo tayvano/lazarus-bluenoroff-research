@@ -59,9 +59,9 @@ Tags:: 👛 TraderTraitor
 
 ### Podcasts
 
-- Unchained w/ Tay + Jonty (Feb 25 2025) - https://x.com/laurashin/status/1894432376870375694
+- Unchained w/ Tay + Jonty (2025-02-25) - https://x.com/laurashin/status/1894432376870375694
 
-- Unchained w/ Mudit Gupta (Feb 28 2025) - https://x.com/laurashin/status/1895474240813433094
+- Unchained w/ Mudit Gupta (2025-02-28) - https://x.com/laurashin/status/1895474240813433094
 
 
 ### Dune Dashboards

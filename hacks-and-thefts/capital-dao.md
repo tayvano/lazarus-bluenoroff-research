@@ -1,8 +1,8 @@
 # Capital DAO
 
-Amount Stolen:: $320,000
-
 Date:: 2025-10-27
+
+Amount Stolen:: $320,000
 
 Tags:: 🎙️
 

@@ -1,12 +1,12 @@
 # WOO X
 
-Date:: July 24th, 2025 
+Date:: 2025-07-24
 
-Time:: 11:55–14:29 UTC (Thursday)
+Time:: 11:55 – 14:29 UTC (Thursday)
 
-Time:: 20:55–23:29 KST (Thursday)
+Time:: 20:55 – 23:29 KST (Thursday)
 
-Time:: 13:50–15:40 UTC+8 (According to Woo X. The timezone on this is clearly wrong lol)
+Time:: 13:50 – 15:40 UTC+8 (According to Woo X. The timezone on this is clearly wrong lol)
 
 Amount Stolen:: $14,038,066
 
@@ -106,29 +106,29 @@ The incident originated from a targeted social engineering attack against our de
 
 ### Timeline of Events
 
-June 28, 2025
+2025-06-28
 - External party approaches WOO developer on open-source forum requesting collaboration on development tool debugging
 
-July 8, 2025
+2025-07-08
 - Developer downloads project file on mobile device
 - File AirDropped to company MacBook to access using development tools (Cursor)
 - Backdoor deploys undetected, establishing persistent access
 
-July 9, 2025
+2025-07-09
 - First evidence of threat actor accessing Google Cloud (GCP) environment via compromised developer's VPN session
 - Actor leverages existing 2FA-protected VPN connection from infected MacBook
 
-July 10, 2025
+2025-07-10
 - Threat actor accesses Google Kubernetes Engine (GKE) resources
 - Begins reconnaissance of Argo CD and Apollo deployment infrastructure
 
-July 11, 2025 - July 24, 2025
+2025-07-11 - 2025-07-24
 - Privilege escalation achieved: Actor deploys malicious POD revealing Kubernetes management service account token
 - Deploys backdoor in microservice POD for persistent access to production environment
 - For the two weeks after deploying the backdoor, no threat active behavior was observed
 - Persistent access validated but unused during this period
 
-July 24, 2025
+2025-07-24
 - 13:50 UTC+8: Threat actor returns via backdoor in node server
 - Uses previously extracted database credentials to access backend systems
 - Replaces user emails, passwords, and 2FA seeds for 9 high-value accounts

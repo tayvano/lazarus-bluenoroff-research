@@ -64,17 +64,17 @@ Our attribution is based on direct overlap between the indicators we recovered a
 
 Feb 2025: A team member meets a contact at an industry conference, a legitimate relationship. We exchanged messages on Telegram.
 
-May 28th, 2026 (19:05 PT): Sapphire Sleet hacker, using this legitimate Telegram contact, reaches out asking the team member if they would like to schedule a meeting asking to catch-up. They flag that they’re building synton.ai, AI for e-commerce, the exact industry that ORO AI is building in.
+2026-05-28 (19:05 PT): Sapphire Sleet hacker, using this legitimate Telegram contact, reaches out asking the team member if they would like to schedule a meeting asking to catch-up. They flag that they’re building synton.ai, AI for e-commerce, the exact industry that ORO AI is building in.
 
-Jun 18, 2026 (06:28 PT): The contact's compromised Telegram account is used to get the team member to run a malicious "software update" (an AppleScript) for a deceitful Microsoft teams meeting. Run manually, it bypasses macOS Gatekeeper, notarization, quarantine, and privacy (TCC) protections. A fake system password prompt captures the login password. Using this, the attacker establishes a foothold with elevated privileges. The original message that sends the malicious link is edited and corrected the “https://teams.live.com” meeting link.
+2026-06-18 (06:28 PT): The contact's compromised Telegram account is used to get the team member to run a malicious "software update" (an AppleScript) for a deceitful Microsoft teams meeting. Run manually, it bypasses macOS Gatekeeper, notarization, quarantine, and privacy (TCC) protections. A fake system password prompt captures the login password. Using this, the attacker establishes a foothold with elevated privileges. The original message that sends the malicious link is edited and corrected the “https://teams.live.com” meeting link.
 
-Jun 22, 2026 (17:52 PT): . A malicious browser extension was installed by the initial updater, across the team member's browsers, enabling theft of cookies, credentials, and keystrokes, plus remote command execution.
+2026-06-22 (17:52 PT): . A malicious browser extension was installed by the initial updater, across the team member's browsers, enabling theft of cookies, credentials, and keystrokes, plus remote command execution.
 
-~Jun 25, 2026: A second-stage implant is deployed to the laptop, maintaining a persistent, self-cleaning presence.
+~2026-06-25: A second-stage implant is deployed to the laptop, maintaining a persistent, self-cleaning presence.
 
-Jul 13, 2026 (10:27 AM PT): The ORO SN15 owner wallet is drained, selling 147K Alpha Tokens into the liquidity pool over the course of the next 10 hours.
+2026-07-13 (10:27 AM PT): The ORO SN15 owner wallet is drained, selling 147K Alpha Tokens into the liquidity pool over the course of the next 10 hours.
 
-Jul 13, 2026:  Within minutes of the drain, we detect and contain the intrusion. Over the next 24 hours, we kill the remote shell, quarantine the extension, and block the attacker infrastructure. Re-imaging and credential/key rotation begin.
+2026-07-13:  Within minutes of the drain, we detect and contain the intrusion. Over the next 24 hours, we kill the remote shell, quarantine the extension, and block the attacker infrastructure. Re-imaging and credential/key rotation begin.
 
 ### 5. The mistake we own
 

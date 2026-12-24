@@ -1,6 +1,6 @@
 # Braintrust Job Dev Scams aka freebling.io
 
-Date:: February 21, 2024 – February 28, 2024
+Date:: 2024-02-21 – 2024-02-28
 
 Tags:: 🎙️ Contagious Interview
 

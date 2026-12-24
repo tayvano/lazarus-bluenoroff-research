@@ -1,8 +1,8 @@
 # Unknown Oct 18 2025 Theft
 
-Amount Stolen:: $120,000
-
 Date:: 2025-10-18
+
+Amount Stolen:: $120,000
 
 Tags:: 🎙️
 

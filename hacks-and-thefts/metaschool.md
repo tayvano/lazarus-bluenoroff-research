@@ -1,6 +1,6 @@
 # Metaschool
 
-Date:: August 30, 2024
+Date:: 2024-08-30
 
 Time:: 14:58
 
@@ -12,10 +12,10 @@ Tags:: 🔑
 
 ## Timeline
 
-- 2024-Aug-30 14:58 - First Theft Transaction
-- 2024-Sep-02 02:51 - Consolidation
-- 2024-Sep-13 00:26 - Consolidation
-- 2024-Oct-18 08:39 - to eXch
+- 2024-08-30 14:58 - First Theft Transaction
+- 2024-09-02 02:51 - Consolidation
+- 2024-09-13 00:26 - Consolidation
+- 2024-10-18 08:39 - to eXch
 
 ## Onchain
 

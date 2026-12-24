@@ -1,12 +1,12 @@
 # Bunzz
 
-Date:: 2022-2025
+Date:: 2022 – 2025
 
-Date of Theft:: June 19th, 2025
+Date of Theft:: 2025-06-19
 
 Amount Stolen:: $5,500
 
-Tags:: 💼 🎙️ DPRK IT Workers + Theft
+Tags:: 💼 🎙️ IT Workers + Theft
 
 ---
 

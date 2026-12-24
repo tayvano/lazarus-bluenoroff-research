@@ -2,9 +2,9 @@
 
 Date:: 2025-09-01
 
-Time:: 6:52 UTC
+Time:: 06:52 UTC
 
-Amount Stolen:: $2,206,525 / 32 million AIO tokens
+Amount Stolen:: $2,206,525 (32 million AIO tokens)
 
 Tags:: 🔑 MESSYMESS
 

@@ -1,10 +1,10 @@
 # Taylor ICO
 
-Date:: May 29th, 2018
+Date:: 2018-05-29
 
 Amount Stolen:: $1,700,000 (2,578.98 ETH)
 
-Laundered Via:: IDEX 
+Laundered Via:: IDEX
 
 Tags:: 🔑 Account Takeover, Private Key Compromise, "Inside Job", 1Password, ICO Theft
 
@@ -55,7 +55,7 @@ The only tokens that were not stolen are the ones from the Founders’ and Advis
 
 - Eventually goes to 16QKc9QC7wQoMyhf2DjWfSYapvLTsktWe4 and then 1G3Qj4Y4trA8S64zHFsaD5GtiSwX19qwFv
 
-- 0xd954908489aba1da95eba7e3747b7f6a48901f6a - Adjacent Theft??? May 22nd, 2018
+- 0xd954908489aba1da95eba7e3747b7f6a48901f6a - Adjacent Theft??? 2018-05-22
 
 - 0xbc3175b1054214acea52127f3de1b7b243844670 - Taylor Theft Address 0x94f2 sends and receives from 0xbc3 prior to the Taylor ICO Hack
 

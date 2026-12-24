@@ -1,8 +1,8 @@
 # Trade.io
 
-Date:: October 20th, 2018
+Date:: 2018-10-20
 
-Amount Stolen:: $9m-$11m
+Amount Stolen:: $9,000,000 – $11,000,000
 
 Tags:: CEX Hack, "Inside Job"
 

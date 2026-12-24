@@ -1,6 +1,6 @@
 # Openfabric AI
 
-Date:: July 17th, 2025
+Date:: 2025-07-17
 
 Amount Stolen:: $241,000
 

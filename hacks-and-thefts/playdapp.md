@@ -1,6 +1,6 @@
 # PlayDapp
 
-Date:: 2024-02-09 and 2024-02-12
+Date:: 2024-02-09, 2024-02-12
 
 Amount Stolen:: $36,000,000 (typically reported as $290,000,000)
 

@@ -1,6 +1,6 @@
 # Unknown Canadian Victim
 
-Date:: August 11, 2025
+Date:: 2025-08-11
 
 Amount Stolen:: $250,000
 

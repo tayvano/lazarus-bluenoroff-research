@@ -1,14 +1,14 @@
 # Zaif
 
-Date:: September 14th, 2018
+Date:: 2018-09-14
+
+Time:: 08:00 – 10:00 UTC
 
 Amount Stolen:: $59,000,000
 
+Attribution:: High Confidence
+
 Tags:: CEX Hack, Japan, ChipMixer, Binance
-
-Attribution: High Confidence
-
-Time: 8:00-10:00 UTC
 
 
 ---
@@ -62,7 +62,7 @@ The amount of damages is relatively small for Binance, which is reported to have
 
 ## Onchain
 
-- BTC 1FmwHh6pgkf4meCMoqo8fHH3GNRF571f9w (5960 BTC / $40m) Sep 14, 2018 8:33 AM
+- BTC 1FmwHh6pgkf4meCMoqo8fHH3GNRF571f9w (5960 BTC / $40m) 2018-09-14 8:33 AM
 
 - 3MyE8PRRitpLxy54chtf9pdpjf5NZgTfbZ
 
@@ -70,7 +70,7 @@ The amount of damages is relatively small for Binance, which is reported to have
 
 - 1DGsZgFTPbQ8PmuMucRa8shasWBkFXpDu9
 
-- BCH: qpyh6tw42h5pyl84py4c3ukqamsz0ucyly04nyz8u7 (42k BCH / $19m) Sep 14, 2018 11:10 AM
+- BCH: qpyh6tw42h5pyl84py4c3ukqamsz0ucyly04nyz8u7 (42k BCH / $19m) 2018-09-14 11:10 AM
 
 - qz8yltmsl2temttutmzlkt7yqk3gaq9nwcfjz8sdtw
 

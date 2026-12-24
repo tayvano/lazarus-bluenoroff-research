@@ -1,6 +1,6 @@
 # Spacem Hack
 
-Date:: June 3rd, 2025
+Date:: 2025-06-03
 
 Amount Stolen:: $187,090
 
@@ -42,7 +42,7 @@ SpaceM Announcement channel, [6/3/25 2:40 AM]
 
 SpaceM Announcement channel, [6/3/25 3:46 AM]
 
-> 🚨 Community UpDate:: Platform Actions for Security
+> 🚨 Community Update: Platform Actions for Security
 > In response to the recent security breach, we have taken additional urgent steps to protect the ecosystem:
 > 🔒 Trading, deposits, and withdrawals of $SPACEM have been temporarily suspended on both LBank and MEXC
 > 🛠 Access to dapp.spacem.world is also suspended as a precaution

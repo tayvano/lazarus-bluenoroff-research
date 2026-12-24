@@ -341,7 +341,7 @@ https://intel.arkm.com/explorer/entity/90690fb4-6a4a-4c84-a851-3b0e63159612
 
 ## Indicators
 
-- 2024-Jul-12 - Express VPN, Tokyo - KO language - Mac - Shanghai Timezone
+- 2024-07-12 - Express VPN, Tokyo - KO language - Mac - Shanghai Timezone
 
 
 

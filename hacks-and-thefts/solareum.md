@@ -1,11 +1,11 @@
 
 # Solareum
 
-Date:: March 29th, 2024
+Date:: 2024-03-29
 
 Amount Stolen:: $1,114,813
 
-Amount Frozen::  $942,462.85 (Tether) + ~$50,000 (FixedFloat)
+Amount Frozen:: $942,462.85 (Tether) + ~$50,000 (FixedFloat)
 
 Tags:: 💼 IT Workers
 
@@ -47,7 +47,7 @@ The FBI attributed the U.S. Company 1 theft to North Korean IT workers based on,
 
 ## Onchain
 
-### March 29 Theft Addresses
+### 2024-03-29 Theft Addresses
 
 - 6AZpMspmfdpA7jKCzHpypy18szmgh9sPTvxz6vcPY22a
 
@@ -121,7 +121,7 @@ The FBI attributed the U.S. Company 1 theft to North Korean IT workers based on,
 
 - 9kU1QETxpCPgHGSUspUXJwwEchBR4q2ZieDw1Y8tiYJP
 
-### March 29 Theft Addresses - Ethereum
+### 2024-03-29 Theft Addresses - Ethereum
 
 - 0x84Ad3Ad89CC96e82EE1D57151fDbDcaA823e6aCc  $40,104 USDT
 

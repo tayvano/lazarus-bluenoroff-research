@@ -1,8 +1,8 @@
 ## Misc CI Thefts 2025
 
-Date:: Q1 2025
+Date:: 2025-Q1
 
-Amount Stolen:: 
+Amount Stolen:: Unknown
 
 Tags:: 🎙️ Contagious Interview
 

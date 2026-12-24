@@ -12,7 +12,7 @@ Tags:: 🔑 DUSTYDUST
 
 ### Details
 
-- Asked for meeting the week of Dec 10th, 2024
+- Asked for meeting the week of 2024-12-10
 
 - TAs deleted chrome data and attempted to take over Telegram
 
@@ -54,15 +54,15 @@ Tags:: 🔑 DUSTYDUST
 
 - 0x59E6Ae9457B56622f44Afd22931688beD20b89f3 - Consolidation ($1.9m, 0.6 ETH and 15.5 wBTC)
 
-- 0xa2f9e8548375322c94f146d9144c5348c2661628 - Laundry, April 7 2025
+- 0xa2f9e8548375322c94f146d9144c5348c2661628 - Laundry, 2025-04-07
 
-- 0xca6e5ea77fa493987c52a49f1f6ea56f45412725 - Laundry, April 7 2025, Tornado Cash
+- 0xca6e5ea77fa493987c52a49f1f6ea56f45412725 - Laundry, 2025-04-07, Tornado Cash
 
-- 0x6371b3aae626e38ada268fe5d99d1d41442dba30 - Laundry, April 7 2025, eXch
+- 0x6371b3aae626e38ada268fe5d99d1d41442dba30 - Laundry, 2025-04-07, eXch
 
-- 0x913e6229b2458466298c7aa4ab03c7f931bdc93a - Dust, May 21 2025 (Also Syfu Theft)
+- 0x913e6229b2458466298c7aa4ab03c7f931bdc93a - Dust, 2025-05-21 (Also Syfu Theft)
 
-- 0xbf414ed376467b32d4f81b6f61de79e19b995c28 - Dust, May 23 2025 (Also Syfu Theft)
+- 0xbf414ed376467b32d4f81b6f61de79e19b995c28 - Dust, 2025-05-23 (Also Syfu Theft)
 
 - 0xc8ae7776a0d2d34edf6de3e217b62f06b68d438e - Dust (May 2025 Dust Collector - Syfu, Rainfi, MarketAcross, Jan 20, B3, M6)
 
@@ -77,28 +77,28 @@ Tags:: 🔑 DUSTYDUST
 
 
 
-- Dec 10 2024 - Fake Ian from Foresight Ventures messages + asks for call
+- 2024-12-10 - Fake Ian from Foresight Ventures messages + asks for call
 
-- Dec 18 2024 - Call was schedueled for Dec 18th, 2024
+- 2024-12-18 - Call was schedueled for 2024-12-18
 
-- Dec 18 2024 15:11 - Theft
+- 2024-12-18 15:11 - Theft
 
-- Dec 19 2024 8:00 - More SOL Thefts + Bridges
+- 2024-12-19 8:00 - More SOL Thefts + Bridges
 
-- Dec 20, 2024 8:36 - Dust sent to 0x913e6229b2458466298c7aa4ab03c7f931bdc93a 
+- 2024-12-20 8:36 - Dust sent to 0x913e6229b2458466298c7aa4ab03c7f931bdc93a 
 
-- Dec 21 2024 03:04 - More consolidation
+- 2024-12-21 03:04 - More consolidation
 
-- Jan 20 2025 7:15:35 - 0x59e6ae9457b56622f44afd22931688bed20b89f3 swaps wBTC for DAI
+- 2025-01-20 7:15:35 - 0x59e6ae9457b56622f44afd22931688bed20b89f3 swaps wBTC for DAI
 
-- Apr 7 2025 14:38 - 13x100 ETH to TC
+- 2025-04-07 14:38 - 13x100 ETH to TC
 
-- May 23, 2025 - 0xcdfaa7eb4380be43fe15f2cd7ffe28501dedae91 sends to 0xbf414ed376467b32d4f81b6f61de79e19b995c28 - Overlaps with MarketAcross (May 21) and Syfu Theft (Dec 16)
-
-
+- 2025-05-23 - 0xcdfaa7eb4380be43fe15f2cd7ffe28501dedae91 sends to 0xbf414ed376467b32d4f81b6f61de79e19b995c28 - Overlaps with MarketAcross (May 21) and Syfu Theft (Dec 16)
 
 
-**February 7th, 2025** 
+
+
+**2025-02-07** 
 
 - Was DM'd by TG @shotaisoda 
 

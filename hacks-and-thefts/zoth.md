@@ -2,9 +2,9 @@
 
 Date:: 2025-03-21
 
-Amount Stolen:: $8,361,915
-
 Time:: 08:46 UTC
+
+Amount Stolen:: $8,361,915
 
 Tags:: 🔑
 

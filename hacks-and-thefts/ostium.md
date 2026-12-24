@@ -4,7 +4,7 @@ Date:: 2026-07-15
 
 Amount Stolen:: $23,000,000
 
-Tags:: JINX-0164 UNC6836
+Tags:: JINX-0164, UNC6836
 
 G:: 555769
 
@@ -191,14 +191,14 @@ S:: 4442
 - 0xc92f36ecdf2c2a9f83f5f806634e4144fc4728d4
 
 
-##  Apr 3 2026 Overlap
+##  2026-04-03 Overlap
 
 - 0x907cB3c788D608DbF4D6561B8C4cd950A4f8E9F7
 
 - team.live.us[.]org
 
 
-## Balances as of July 20 2026
+## Balances as of 2026-07-20
 
 - Total: $20,652,512
 

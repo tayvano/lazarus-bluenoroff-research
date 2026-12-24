@@ -1,6 +1,6 @@
 # Willo
 
-Date:: December 12th, 2024
+Date:: 2024-12-12
 
 Amount Stolen:: $64,020
 

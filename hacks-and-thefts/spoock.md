@@ -1,6 +1,6 @@
 # Theft from Individual SPooCK
 
-Date:: August 17th, 2023
+Date:: 2023-08-17
 
 Amount Stolen:: $38,362
 

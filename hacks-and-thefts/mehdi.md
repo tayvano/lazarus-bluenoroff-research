@@ -56,7 +56,7 @@ Tags:: 🔑
 
 Persona: Alex Lin 
 
-- Seems to have had their Telegram taken over May 29, 2025
+- Seems to have had their Telegram taken over 2025-05-29
 
 - https://x.com/linfluence/status/1928111789180395720
 

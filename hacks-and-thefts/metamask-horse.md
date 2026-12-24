@@ -1,8 +1,8 @@
 # MetaMask Horse
 
-Amount Stolen:: $16,500 
-
 Date:: 2025-10-20
+
+Amount Stolen:: $16,500
 
 Tags:: 🎙️
 

@@ -1,8 +1,8 @@
 # TON Dude
 
-Date:: November 25th, 2024
+Date:: 2024-11-25
 
-Time:: 12:54 UTC–17:52 UTC
+Time:: 12:54 UTC – 17:52 UTC
 
 Amount Stolen:: $14,000,000
 
@@ -31,18 +31,18 @@ Our best guess is they don't know how @usernames, anon phone numbers work.
 
 ### To eXch by day
 
-- Dec 07 2024:   $400,000
-- Dec 08 2024:   $900,000
-- Dec 09 2024:   $800,000
-- Dec 11 2024: $1,300,000
-- Dec 12 2024: $2,200,000
-- Dec 13 2024: $1,000,000
-- Jan 10 2025:   $630,000
-- Jan 11 2025:   $360,000
-- Jan 12 2025: $1,710,000
-- Jan 13 2025:   $540,000
-- Jan 14 2025: $1,980,000
-- Jan 15 2025:   $630,000
+- 2024-12-07:   $400,000
+- 2024-12-08:   $900,000
+- 2024-12-09:   $800,000
+- 2024-12-11: $1,300,000
+- 2024-12-12: $2,200,000
+- 2024-12-13: $1,000,000
+- 2025-01-10:   $630,000
+- 2025-01-11:   $360,000
+- 2025-01-12: $1,710,000
+- 2025-01-13:   $540,000
+- 2025-01-14: $1,980,000
+- 2025-01-15:   $630,000
 
 
 ### Addresses
@@ -73,18 +73,18 @@ Our best guess is they don't know how @usernames, anon phone numbers work.
 - 0x899f2252444dcf3c7c3361bcfa76eddb1e2022d3 - Theft
 - 0x7b1ca308a44732ef697af1a5fda5e39ac833d933 - Theft
 - 0x2200261efe946b8016ce27ba042f2ce92e8532c8 - Theft
-- 0x8a21a38af1fa4d680c5a0c79afe634b4b4a3a630 - Consolidation Dec 3 2024 - ETH (12.96 WBTC + 32.6 ETH = $1.36m) 
-- 0xdc9c657b6fd3bd1bd75b26734c3f0b858da80276 - Int. Dec 11 2024
+- 0x8a21a38af1fa4d680c5a0c79afe634b4b4a3a630 - Consolidation 2024-12-03 - ETH (12.96 WBTC + 32.6 ETH = $1.36m) 
+- 0xdc9c657b6fd3bd1bd75b26734c3f0b858da80276 - Int. 2024-12-11
 
 - TC4fg2ixohpUhAh9e2zADni2VmRCMZSLF4 - Theft
 - TQ84kkNYBpC8atmtpWdP7SCKkf2ggJycor - Theft
 - 0x06a4ab31c0ed12683224b3e9a52da2728fb20b23 - Theft
 - 0xf0f684e16abf11802425121de4a0885d8605a8f1 - Theft
-- 0xad5dee8f6e38c1083c103b40cf2e4d919d6f763b - Consolidation Nov 25 2024 (28.99 WBTC + 3.4 ETH = $2.78m)
+- 0xad5dee8f6e38c1083c103b40cf2e4d919d6f763b - Consolidation 2024-11-25 (28.99 WBTC + 3.4 ETH = $2.78m)
 
 - 0x6d594626f3a91f6c69d7b97bb92425eebdec216c - Theft ($170k Kucoin, $1m Bitget)
 - 0x5b3e6d55ba1e24e3b5625b105b0ca24d3b379315 - Theft ($267k Kucoin, $211k Gate)
-- 0x616204e08de3d29e4363728f93f72cee78732aae - Consolidation Nov 25 2024 (408.95 ETH + 3.26 BTC = $1.8m)
+- 0x616204e08de3d29e4363728f93f72cee78732aae - Consolidation 2024-11-25 (408.95 ETH + 3.26 BTC = $1.8m)
 
 - 0xd042d78592e9459e45d8f10dc48111266eccc2ae - Theft ($395k Gate, $303k Bitget, $237k MEXC)
 - 0x0885a39a9044114a24fc4a65ac113ab1da95913c - Theft ($300k Gate)

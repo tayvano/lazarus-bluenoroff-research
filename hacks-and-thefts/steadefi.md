@@ -1,6 +1,6 @@
 # Steadefi
 
-Date:: August 7th, 2023
+Date:: 2023-08-07
 
 Amount Stolen:: $1,140,000
 
